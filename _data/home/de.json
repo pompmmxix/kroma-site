@@ -18,7 +18,7 @@
  "features": [
   {
    "h": "Finde deine Farben",
-   "p": "Mach ein Selfie, und die KI bestimmt deinen Farbtyp in drei Systemen: dem westlichen 12-Typen-System, Korean Tonal und Wu Xing (China). Die Jahreszeiten-Kalender Ritu (Indien) und Shikisai (Japan) zeigen, welche deiner Farben zur Jahreszeit passen. Dazu Körperanalyse nach Kibbe und nach Proportionen – wähle das Modell, das zu dir passt."
+   "p": "Mach ein Selfie, und die KI bestimmt deinen Farbtyp in drei Systemen: dem westlichen 12-Typen-System, Korean Tonal und Wu Xing (China). Sieh den genauen Ton jeder Farbe, der dir steht, und zeig deinen besten Ton bildschirmfüllend, um ihn im Laden neben den Stoff zu halten. Die Jahreszeiten-Kalender Ritu (Indien) und Shikisai (Japan) zeigen, welche deiner Farben zur Jahreszeit passen. Dazu Körperanalyse nach Kibbe, Kitchener-Essenzen oder Proportionen. Licht kann ein einzelnes Foto täuschen – teile deine Farben für eine zweite Meinung oder lade die Ergebnisse deiner Farbberaterin."
   },
   {
    "h": "Wissen, was dir steht – vor dem Kauf",
@@ -26,19 +26,19 @@
   },
   {
    "h": "Outfits für das Wetter und deinen Tag",
-   "p": "Tägliche Vorschläge aus deiner eigenen Kleidung – für Alltag, Arbeit, schick oder zum Ausgehen. Das Wetter tippst du standardmäßig selbst an, ganz ohne Netz, oder du aktivierst Open-Meteo einmal morgens für eine Stadt deiner Wahl. Eine persönliche Wohlfühl-Kalibrierung, damit dein „warm“ nicht das von jemand anderem ist."
+   "p": "Tägliche Vorschläge aus deiner eigenen Kleidung – für Alltag, Arbeit, schick oder zum Ausgehen, passend zum Wetter, das du antippst, oder zu einer Vorhersage für eine Stadt deiner Wahl. Oder stell selbst einen Look zusammen: Wische dich von Kopf bis Fuß durch jede Reihe und sieh, wie sich der Passt-Wert ändert – mit dem Grund, wenn er sinkt. Speichere Lieblingslooks, plane sie im Kalender und packe für Reisen mit der Vorhersage für dein Ziel."
   },
   {
    "h": "Dein Kleiderschrank, erfasst",
-   "p": "Fotografiere jedes Kleidungsstück, und die KI erkennt Art, Farbe, Muster, Webart und Stoff, soweit sichtbar – über 120 Kleidungsarten aus Traditionen der ganzen Welt. Fotografiere dein Outfit, und kroma trägt ein, was du anhattest: echte Kosten pro Tragen statt Schätzungen."
+   "p": "Fotografiere jedes Kleidungsstück, vorne und hinten, und die KI erkennt Art, Farbe und Farbton, Muster, Webart und Stoff, soweit sichtbar – über 180 Kleidungsarten aus Traditionen der ganzen Welt. Oder fang mit dem an, was du gekauft hast: Teile einen Screenshot deiner Bestellbestätigung. Du wechselst von einer anderen App? Importiere eine CSV-Datei. Fotografiere dein Outfit, und kroma trägt ein, was du anhattest: echte Kosten pro Tragen und Statistiken dazu, was du wirklich trägst."
   },
   {
    "h": "Deine eigene KI",
-   "p": "Nutze deinen eigenen Schlüssel für Gemini, Claude, OpenAI, Mistral oder OpenRouter oder einen eigenen Ollama-Server. Fotos gehen direkt von deinem Handy an den Anbieter deiner Wahl, und kroma fragt, bevor das erste gesendet wird. Wir sehen sie nie."
+   "p": "Nutze deinen eigenen Schlüssel für Gemini oder Mistral (beide mit kostenlosem Kontingent), Claude, OpenAI oder OpenRouter oder einen eigenen Ollama-Server. Fotos gehen direkt von deinem Handy an den Anbieter deiner Wahl, und kroma fragt, bevor das erste gesendet wird. Wir sehen sie nie."
   },
   {
    "h": "Keine Konten, keine Server",
-   "p": "App öffnen und loslegen: keine Registrierung, keine E-Mail, kein Profil in fremden Datenbanken. Dein Kleiderschrank liegt verschlüsselt auf deinem Handy. Es gibt keinen Server, den wir für eine Löschanfrage abschalten müssten, weil es keinen Server gibt."
+   "p": "App öffnen und loslegen: keine Registrierung, keine E-Mail, kein Profil in fremden Datenbanken. Dein Kleiderschrank liegt privat auf deinem Handy, und eine Sicherungsdatei, die du in Drive, Dateien oder per E-Mail aufbewahrst, bringt ihn auf dein nächstes Handy. Es gibt keinen Server, den wir für eine Löschanfrage abschalten müssten, weil es keinen Server gibt."
   }
  ],
  "guides_h2": "Kostenlose Ratgeber",
@@ -100,7 +100,7 @@
   "Das ist keine Marketingaussage. Das ist die Architektur. Es gibt keinen Server, den wir für eine Löschanfrage abschalten müssten, weil es keinen Server gibt."
  ],
  "getapp_h2": "Die App holen",
- "getapp_p": "Die Android-App erscheint in Kürze, von Anfang an auf Deutsch. Die iOS-Version folgt.",
+ "getapp_p": "kroma ist als Beta für Android und iPhone verfügbar, schon auf Deutsch. Teste die App vor dem Start und gestalte sie mit.",
  "beta_cta": "Jetzt am Betatest teilnehmen (Seite auf Englisch) →",
  "footer_tag": "kroma – mit Sorgfalt gemacht",
  "footer_compare": "Apps vergleichen",
