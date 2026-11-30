@@ -18,7 +18,7 @@
  "features": [
   {
    "h": "Descubre tus colores",
-   "p": "Hazte un selfie y la IA analiza tu colorimetría en tres sistemas: 12 estaciones occidental, Tonal coreano y Wu Xing (chino). Los calendarios de temporada Ritu (India) y Shikisai (Japón) muestran qué colores tuyos van con la época del año. Además, análisis corporal Kibbe y por proporciones: elige el marco que te encaje."
+   "p": "Hazte un selfie y la IA analiza tu colorimetría en tres sistemas: 12 estaciones occidental, Tonal coreano y Wu Xing (chino). Mira el tono exacto de cada color que te favorece y pon tu mejor tono a pantalla completa para acercarlo a la tela en la tienda. Los calendarios de temporada Ritu (India) y Shikisai (Japón) muestran qué colores tuyos van con la época del año. Además, análisis corporal Kibbe, por esencias de Kitchener o por proporciones. La luz puede engañar a una sola foto: comparte tus colores para pedir una segunda opinión o carga los resultados de tu asesora de color."
   },
   {
    "h": "Sabe qué te queda antes de comprar",
@@ -26,19 +26,19 @@
   },
   {
    "h": "Looks para el tiempo y tu día",
-   "p": "Sugerencias diarias con tu propia ropa: para el día a día, el trabajo, ocasiones elegantes o salir. Por defecto eliges el tiempo tú, sin conexión, o activas Open-Meteo una vez por la mañana con la ciudad que escribas. Ajuste de confort personal para que tu «calor» no sea el de otra persona."
+   "p": "Sugerencias diarias con tu propia ropa: para el día a día, el trabajo, ocasiones elegantes o salir, según el tiempo que marques o una previsión para la ciudad que escribas. O crea tú el look: desliza fila a fila, de la cabeza a los pies, y mira cómo cambia la puntuación, con el motivo cuando baja. Guarda tus looks favoritos, planéalos en el calendario y haz la maleta con la previsión de tu destino."
   },
   {
    "h": "Tu armario, catalogado",
-   "p": "Haz una foto a cada prenda y la IA etiqueta tipo, color, estampado, tejido y material cuando se ven: más de 120 tipos de prenda de tradiciones de todo el mundo. Haz una foto a tu look y kroma registra lo que llevas: coste por uso real, no estimaciones."
+   "p": "Haz una foto a cada prenda, por delante y por detrás, y la IA etiqueta tipo, color y tono, estampado, tejido y material cuando se ven: más de 180 tipos de prenda de tradiciones de todo el mundo. O empieza por lo que has comprado: comparte una captura de la confirmación del pedido. ¿Vienes de otra app? Importa un CSV. Haz una foto a tu look y kroma registra lo que llevas: coste por uso real y estadísticas de lo que de verdad te pones."
   },
   {
    "h": "Usa tu propia IA",
-   "p": "Usa tu clave de Gemini, Claude, OpenAI, Mistral u OpenRouter, o un servidor Ollama propio. Las fotos van directamente de tu móvil al proveedor que elijas, y kroma te pregunta antes de enviar la primera. Nosotros nunca las vemos."
+   "p": "Usa tu clave de Gemini o Mistral (ambos con nivel gratuito), Claude, OpenAI u OpenRouter, o un servidor Ollama propio. Las fotos van directamente de tu móvil al proveedor que elijas, y kroma te pregunta antes de enviar la primera. Nosotros nunca las vemos."
   },
   {
    "h": "Sin cuentas ni servidores",
-   "p": "Abre la app y empieza a catalogar: sin registro, sin correo, sin un perfil esperando en la base de datos de otro. Tu armario vive en almacenamiento cifrado en tu móvil. No hay servidor que apagar para borrar tus datos, porque no hay servidor."
+   "p": "Abre la app y empieza a catalogar: sin registro, sin correo, sin un perfil esperando en la base de datos de otro. Tu armario se guarda de forma privada en tu móvil, y un archivo de copia que guardas en Drive, Archivos o el correo lo lleva a tu próximo móvil. No hay servidor que apagar para borrar tus datos, porque no hay servidor."
   }
  ],
  "guides_h2": "Guías gratuitas",
@@ -107,7 +107,7 @@
   "No es una postura de marketing. Es la arquitectura. No hay servidor que apagar para atender una solicitud de borrado, porque no hay servidor."
  ],
  "getapp_h2": "Consigue la app",
- "getapp_p": "La app para Android llegará muy pronto, en español desde el primer día. La versión para iOS vendrá después.",
+ "getapp_p": "kroma está en beta en Android y iPhone, ya en español. Pruébala antes del lanzamiento y ayúdanos a mejorarla.",
  "beta_cta": "Únete a la prueba beta (página en inglés) →",
  "footer_tag": "kroma — hecho con cariño",
  "footer_compare": "Comparar apps",

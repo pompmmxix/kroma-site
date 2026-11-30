@@ -18,7 +18,7 @@
  "features": [
   {
    "h": "Trouvez vos couleurs",
-   "p": "Prenez un selfie et l'IA analyse votre colorimétrie selon trois systèmes : 12 saisons occidental, Tonal coréen et Wu Xing (chinois). Les calendriers de saison Ritu (Inde) et Shikisai (Japon) montrent quelles couleurs vous vont selon la période de l'année. Plus l'analyse morphologique Kibbe et par proportions : choisissez le cadre qui vous ressemble."
+   "p": "Prenez un selfie et l'IA analyse votre colorimétrie selon trois systèmes : 12 saisons occidental, Tonal coréen et Wu Xing (chinois). Voyez la nuance exacte de chaque couleur qui vous va, et affichez votre meilleure nuance en plein écran pour la comparer au tissu en magasin. Les calendriers de saison Ritu (Inde) et Shikisai (Japon) montrent quelles couleurs vous vont selon la période de l'année. Plus l'analyse morphologique Kibbe, par essences de Kitchener ou par proportions. La lumière peut tromper une seule photo : partagez vos couleurs pour un deuxième avis, ou chargez les résultats de votre conseillère en couleurs."
   },
   {
    "h": "Sachez ce qui vous va avant d'acheter",
@@ -26,19 +26,19 @@
   },
   {
    "h": "Des tenues pour la météo et votre journée",
-   "p": "Des suggestions quotidiennes avec vos propres vêtements : au quotidien, au travail, en tenue habillée ou pour sortir. Par défaut, vous indiquez la météo vous-même, sans réseau, ou vous activez Open-Meteo une fois le matin pour la ville de votre choix. Un réglage de confort personnel pour que votre « chaud » ne soit pas celui d'un autre."
+   "p": "Des suggestions quotidiennes avec vos propres vêtements : au quotidien, au travail, en tenue habillée ou pour sortir, selon la météo que vous indiquez ou une prévision pour la ville de votre choix. Ou composez votre tenue : faites défiler chaque rangée, de la tête aux pieds, et regardez le score évoluer, avec la raison quand il baisse. Enregistrez vos tenues préférées, planifiez-les dans le calendrier et préparez vos valises avec la météo de votre destination."
   },
   {
    "h": "Votre garde-robe, cataloguée",
-   "p": "Photographiez chaque vêtement et l'IA note le type, la couleur, le motif, le tissage et la matière quand ils sont visibles : plus de 120 types de vêtements issus des traditions du monde entier. Photographiez votre tenue et kroma note ce que vous portez : un vrai coût par port, pas des estimations."
+   "p": "Photographiez chaque vêtement, devant et dos, et l'IA note le type, la couleur et sa nuance, le motif, le tissage et la matière quand ils sont visibles : plus de 180 types de vêtements issus des traditions du monde entier. Ou partez de vos achats : partagez une capture de confirmation de commande. Vous venez d'une autre appli ? Importez un CSV. Photographiez votre tenue et kroma note ce que vous portez : un vrai coût par port et des statistiques sur ce que vous portez vraiment."
   },
   {
    "h": "Votre propre IA",
-   "p": "Utilisez votre clé Gemini, Claude, OpenAI, Mistral ou OpenRouter, ou un serveur Ollama à vous. Les photos vont directement de votre téléphone au fournisseur choisi, et kroma vous demande avant d'envoyer la première. Nous ne les voyons jamais."
+   "p": "Utilisez votre clé Gemini ou Mistral (tous deux avec une offre gratuite), Claude, OpenAI ou OpenRouter, ou un serveur Ollama à vous. Les photos vont directement de votre téléphone au fournisseur choisi, et kroma vous demande avant d'envoyer la première. Nous ne les voyons jamais."
   },
   {
    "h": "Ni compte, ni serveur",
-   "p": "Ouvrez l'appli et commencez : pas d'inscription, pas d'e-mail, pas de profil dans la base de données de quelqu'un d'autre. Votre garde-robe vit dans un stockage chiffré sur votre téléphone. Pas de serveur à éteindre pour supprimer vos données, puisqu'il n'y a pas de serveur."
+   "p": "Ouvrez l'appli et commencez : pas d'inscription, pas d'e-mail, pas de profil dans la base de données de quelqu'un d'autre. Votre garde-robe est stockée en privé sur votre téléphone, et un fichier de sauvegarde que vous gardez dans Drive, Fichiers ou vos e-mails la transfère sur votre prochain téléphone. Pas de serveur à éteindre pour effacer vos données, puisqu'il n'y a pas de serveur."
   }
  ],
  "guides_h2": "Guides gratuits",
@@ -107,7 +107,7 @@
   "Ce n'est pas un argument marketing. C'est l'architecture. Il n'y a pas de serveur à éteindre pour honorer une demande de suppression, puisqu'il n'y a pas de serveur."
  ],
  "getapp_h2": "Obtenir l'appli",
- "getapp_p": "L'appli Android arrive très bientôt, en français dès le premier jour. La version iOS suivra.",
+ "getapp_p": "kroma est en bêta sur Android et iPhone, déjà en français. Essayez-la avant le lancement et aidez-nous à la façonner.",
  "beta_cta": "Rejoindre la bêta (page en anglais) →",
  "footer_tag": "kroma — fait avec soin",
  "footer_compare": "Comparer les applis",
