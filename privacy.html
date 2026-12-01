@@ -34,7 +34,7 @@ redirect_from:
   <main>
 
     <h1>Privacy Policy</h1>
-    <p class="muted"><em>Last updated: 30 November 2026</em></p>
+    <p class="muted"><em>Last updated: 1 December 2026</em></p>
     <p class="muted"><em>Applies to: kroma (the "app") and <a href="https://kroma.fit">kroma.fit</a> (the "site").</em></p>
 
     <p>kroma is a local-first wardrobe app. The short version: your wardrobe data lives on your phone. We don't run a server that stores it, we don't have user accounts, and the app doesn't track your usage. This page explains the details — including the few places where data does leave your device, and what we do with any email you choose to send us.</p>
@@ -57,7 +57,7 @@ redirect_from:
     <hr>
 
     <h2>Where data does leave your device</h2>
-    <p>There are five places where information can leave your phone. Four require a deliberate action on your part; the fifth is an automatic check that happens only when you use AI features and carries nothing about you. We list them here exhaustively.</p>
+    <p>There are six places where information can leave your phone. Four require a deliberate action on your part; the other two are automatic downloads of public files that carry nothing about you: a model list check when you use AI features, and exchange rates when you have prices in more than one currency. We list them here exhaustively.</p>
     <h3>1. The AI provider you choose (opt-in)</h3>
     <p>To use features that analyse photos (auto-tagging garments, identifying items in an outfit photo, colour analysis, body analysis, pattern detection), you provide your own API key for one of these providers:</p>
     <ul>
@@ -92,6 +92,9 @@ redirect_from:
     <h3>5. Model list check (automatic, when you use AI)</h3>
     <p>AI providers regularly retire model versions, sometimes without warning. So that AI features keep working without an app update, the app downloads a small public file from our website (<a href="https://kroma.fit/models.json">kroma.fit/models.json</a>) listing which model versions to use. This happens at most once a day, and only when you use an AI feature or check an API key in Settings.</p>
     <p>The request contains no identifiers, API key, photos or wardrobe data — it is a plain download of a public file. Like any web request, it reveals your device's IP address to our website host (GitHub Pages), which may keep standard server logs under its own privacy policy. We do not receive or keep those logs.</p>
+    <h3>6. Exchange rates (automatic, only if you have prices in another currency)</h3>
+    <p>If any price in kroma is in a currency other than your display currency, the app downloads the day's reference exchange rates from <strong>Frankfurter</strong> (<a href="https://frankfurter.dev">api.frankfurter.dev</a>), a free, no-account service that republishes the European Central Bank's rates, so it can convert prices. This happens at most once a day, and also when you tap Refresh in Settings → Display currency. If all your prices are in one currency, no request is made. (Versions up to 1.6 download the rates once a day whatever currencies you use; the next version only downloads them when they are needed.)</p>
+    <p>The request contains no identifiers, prices, wardrobe data or the currencies you use — it is a plain download of the same public rates table everyone gets. Like any web request, it reveals your device's IP address to Frankfurter's host.</p>
 
     <hr>
 
