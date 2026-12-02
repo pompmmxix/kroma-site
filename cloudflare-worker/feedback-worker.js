@@ -113,7 +113,10 @@ export default {
     if (typeof description !== 'string') {
       return jsonResponse({ error: 'Description is required' }, 400, corsHeaders);
     }
-    const desc = description.trim();
+    // Mask any email address or phone number before it reaches the public
+    // GitHub issue. The form warns people not to include personal details;
+    // this catches the ones who do anyway.
+    const desc = redactContact(description.trim());
     if (desc.length < DESC_MIN) {
       return jsonResponse({ error: `Description is too short (min ${DESC_MIN} characters)` }, 400, corsHeaders);
     }
@@ -247,4 +250,15 @@ async function verifyTurnstile(token, env) {
 function sanitiseSingleLine(s) {
   if (typeof s !== 'string') return '';
   return s.replace(/[\r\n\t]/g, ' ').trim().slice(0, 120);
+}
+
+/**
+ * Replace email addresses and phone numbers (9+ digits, with optional +,
+ * spaces, dashes or brackets) with a placeholder. Dots are not treated as
+ * phone separators, so version numbers and dates are left alone.
+ */
+function redactContact(s) {
+  return s
+    .replace(/[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}/g, '[email removed]')
+    .replace(/\+?\d[\d\s()-]{7,}\d/g, m => (m.replace(/\D/g, '').length >= 9 ? '[phone removed]' : m));
 }
