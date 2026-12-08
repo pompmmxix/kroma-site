@@ -12,7 +12,7 @@ redirect_from:
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Join the kroma beta: Android and iPhone</title>
 <link rel="canonical" href="https://kroma.fit/test/">
-<meta name="description" content="Try kroma before it launches. Join the free beta on Android or iPhone: DM TEST on Instagram or email us, and we'll send your invite.">
+<meta name="description" content="Try kroma before it launches. Join the free beta on Android or iPhone, straight from Google Play or TestFlight.">
 <meta property="og:title" content="Join the kroma beta">
 <meta property="og:description" content="Try kroma, the private wardrobe and colour app, before it launches. Android and iPhone.">
 <meta property="og:url" content="https://kroma.fit/test/">
@@ -46,24 +46,32 @@ redirect_from:
 
     <hr>
 
-    <h2>How to join</h2>
-    <p>Pick whichever is easier:</p>
+    {%- assign beta_android = site.beta_links.android | default: "" %}
+    {%- assign beta_ios = site.beta_links.ios | default: "" %}
+
+    <h2>Get the app</h2>
+
+    <h3>Android</h3>
+    {%- if beta_android != "" %}
+    <p><a class="cta-btn" href="{{ beta_android }}" rel="noopener" target="_blank" data-umami-event="join-android">Get kroma on Google Play</a></p>
+    <p>Open this on your Android phone and install kroma as you would any app. Google Play marks it as early access because it's a test version.</p>
+    {%- if site.beta_links.android_countries and site.beta_links.android_countries != "" %}
+    <p class="muted">The Android test is open in {{ site.beta_links.android_countries }}. Somewhere else? Email <a href="mailto:hello@kroma.fit?subject=kroma%20beta%20on%20Android">hello@kroma.fit</a> and tell us where you are.</p>
+    {%- endif %}
+    {%- else %}
+    <p>By invite for now. Send a DM that says <strong>TEST</strong> to <a href="https://www.instagram.com/kroma.fit.app" rel="noopener" target="_blank" data-umami-event="join-instagram">@kroma.fit.app</a>, or email <a href="mailto:hello@kroma.fit?subject=kroma%20beta%20on%20Android" data-umami-event="join-email">hello@kroma.fit</a>, with the Google account email you use on the Play Store. We'll send your link to join on Google Play, usually within a day.</p>
+    {%- endif %}
+
+    <h3>iPhone</h3>
+    {%- if beta_ios != "" %}
+    <p><a class="cta-btn" href="{{ beta_ios }}" rel="noopener" target="_blank" data-umami-event="join-ios">Get kroma on TestFlight</a></p>
     <ol>
-      <li><strong>On Instagram:</strong> send a DM that says <strong>TEST</strong> to <a href="https://www.instagram.com/kroma.fit.app" rel="noopener" target="_blank" data-umami-event="join-instagram">@kroma.fit.app</a>.</li>
-      <li><strong>By email:</strong> write to <a href="mailto:hello@kroma.fit?subject=kroma%20beta&amp;body=My%20phone%3A%20Android%20%2F%20iPhone%0AEmail%20for%20the%20invite%3A%20" data-umami-event="join-email">hello@kroma.fit</a>.</li>
+      <li>Install Apple's free <a href="https://apps.apple.com/app/testflight/id899247664" rel="noopener" target="_blank">TestFlight</a> app from the App Store.</li>
+      <li>Open the link above on your iPhone. TestFlight opens: tap <em>Accept</em>, then <em>Install</em>.</li>
     </ol>
-    <p>Either way, tell us two things:</p>
-    <ul>
-      <li><strong>Your phone:</strong> Android or iPhone.</li>
-      <li><strong>The email for your invite.</strong> On Android this must be the Google account you use on the Play Store. On iPhone any email works.</li>
-    </ul>
-
-    <hr>
-
-    <h2>What happens next</h2>
-    <p><strong>Android:</strong> we add your email to the test and send you a link to join on Google Play. Open it, tap to join, then install kroma from the Play Store. Please stay in the test for at least 14 days: updates and reinstalls are fine, but leaving the test means Google stops counting you.</p>
-    <p><strong>iPhone:</strong> you'll get an email invite from Apple's TestFlight (check spam if it's not there). Install the free TestFlight app, then tap <em>View in TestFlight</em> in the email to install kroma.</p>
-    <p>We're one person, so invites are sent by hand, usually within a day.</p>
+    {%- else %}
+    <p>By invite for now. Send a DM that says <strong>TEST</strong> to <a href="https://www.instagram.com/kroma.fit.app" rel="noopener" target="_blank" data-umami-event="join-instagram">@kroma.fit.app</a>, or email <a href="mailto:hello@kroma.fit?subject=kroma%20beta%20on%20iPhone" data-umami-event="join-email">hello@kroma.fit</a>, with the email address for your invite. You'll get an email from Apple's TestFlight (check spam if it's not there), usually within a day.</p>
+    {%- endif %}
 
     <hr>
 
@@ -73,12 +81,17 @@ redirect_from:
       <li>Add five things from your wardrobe.</li>
       <li>Plan one outfit.</li>
     </ol>
-    <p>Then tell us what confused you and what would make you open kroma every day. Reply to our DM or email, or use the <a href="/feedback/">feedback page</a>.</p>
+    <p>Then tell us what confused you and what would make you open kroma every day. Use Settings → Send feedback in the app, or the <a href="/feedback/">feedback page</a>.</p>
 
     <hr>
 
     <h2>Your details</h2>
+    {%- if beta_android != "" or beta_ios != "" %}
+    <p>Installing from the Google Play or TestFlight link gives us no details about you: we don't receive your name or your email address. Google and Apple show us anonymous figures, such as how many people installed kroma and whether it crashed, plus any feedback you choose to send through them.</p>
+    <p>If you email us or send a DM for an invite instead, we use your email only to invite you and send test updates, and delete it within 30 days of the test ending, or sooner if you ask. The details are in our <a href="/privacy/#beta-testers">privacy policy</a>.</p>
+    {%- else %}
     <p>We use your email only to invite you to the test and send test updates. It's shared with Google or Apple solely to send your invite, never sold or used for marketing, and deleted within 30 days of the test ending, or sooner if you ask. Reply <strong>STOP</strong> or email <a href="mailto:hello@kroma.fit">hello@kroma.fit</a> to leave. The details are in our <a href="/privacy/#beta-testers">privacy policy</a>.</p>
+    {%- endif %}
 
   </main>
 

@@ -52,6 +52,22 @@ app_links:
   android: ""
   ios: ""
 
+# ───────── Beta test links ─────────
+# Public links for the beta, shown as buttons on /test/ (test.html).
+# Leave a link empty and that platform falls back to "ask us for an
+# invite" on the page, so the site is safe to publish at any time.
+#   android: the Play listing, once the open testing release is live:
+#            https://play.google.com/store/apps/details?id=fit.kroma.app
+#   ios:     the TestFlight public link from App Store Connect →
+#            TestFlight → external group → Public Link
+#            (https://testflight.apple.com/join/...)
+#   android_countries: where the Play open test is available; keep in
+#            step with Play Console → Open testing → Countries / regions.
+beta_links:
+  android: ""
+  ios: ""
+  android_countries: "China, Ecuador, France, India, Japan, Oman, South Korea, Spain, the United Kingdom and the United States"
+
 # ───────── Website analytics ─────────
 # Umami Cloud (cookieless). Paste the Website ID from cloud.umami.is
 # → Settings → Websites → kroma.fit. Empty = no analytics script at all.
