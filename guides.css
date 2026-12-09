@@ -246,3 +246,8 @@ ul.checks li::before { content: "✓"; position: absolute; left: 0; color: var(-
 
 /* ── "Test the app" button under the guide heading ── */
 .test-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 18px 0 0; }
+
+/* ── season palette image ── */
+.palette-image { margin: 20px 0 28px; }
+.palette-image img { width: 100%; height: auto; display: block; border-radius: 10px; border: 1px solid var(--border); }
+.palette-image figcaption { font-size: 0.85rem; color: var(--text-mute); margin-top: 8px; }

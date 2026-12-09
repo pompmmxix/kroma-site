@@ -1,9 +1,9 @@
 ---
 layout: season
-title: 'Deep Autumn (Dark Autumn) Colour Palette: Clothes, Makeup and Neutrals'
+title: 'Deep Autumn Colour Palette: Best Colours & Swatches'
 short_title: Deep Autumn
 heading: Deep Autumn colour palette
-description: 'The Deep Autumn colour (color) palette (also called Dark Autumn): best colours, neutrals and makeup, how to tell if you''re Deep Autumn, and the seasons it''s often confused with.'
+description: 'The Deep Autumn colour (color) palette, also called Dark Autumn, with swatches: best colours, neutrals, makeup and metals, and how to tell it from Deep Winter.'
 image:
   path: /images/og/deep-autumn.jpg
   width: 1200
@@ -108,7 +108,7 @@ faq:
 cta_heading: Check your clothes against the Deep Autumn palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Deep Autumn pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/deep-autumn/
-last_modified_at: 2026-11-03
+last_modified_at: 2026-12-09
 ---
 
 Deep Autumn's leading trait is depth, so light pastels can look washed out next to it. Its second trait is warmth, which separates it from the cooler, icier Deep Winter.

@@ -33,6 +33,13 @@ layout: guide
 
 <h2>The {{ page.short_title }} palette</h2>
 <p class="muted">These are the same colours kroma uses when it scores your clothes as {{ page.short_title }}.</p>
+{%- if page.image.path %}
+{%- capture swatch_alt -%}{{ page.short_title }} colour palette swatches:{% for group in pal.colour_groups %}{% if group.role == 'primary' or group.role == 'foundation' %}{% for c in group.colours limit: 6 %} {{ c.colour }}{% unless forloop.last %},{% endunless %}{% endfor %}{% if group.role == 'primary' %};{% endif %}{% endif %}{% endfor %}{%- endcapture %}
+<figure class="palette-image">
+  <img src="{{ page.image.path }}" width="1200" height="630" loading="lazy" decoding="async" alt="{{ swatch_alt | strip | escape }}">
+  <figcaption>The {{ page.short_title }} colour palette: power colours (top) and neutrals (bottom).</figcaption>
+</figure>
+{%- endif %}
 {%- for group in pal.colour_groups %}
 <section class="palette-group palette-{{ group.role }}">
   <h3>{{ group.name }}</h3>

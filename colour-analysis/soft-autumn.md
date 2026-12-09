@@ -1,9 +1,9 @@
 ---
 layout: season
-title: 'Soft Autumn Colour Palette: Clothes, Makeup and Neutrals'
+title: 'Soft Autumn Colour Palette: Best Colours & Swatches'
 short_title: Soft Autumn
 heading: Soft Autumn colour palette
-description: 'The Soft Autumn colour (color) palette: best colours, neutrals and makeup, how to tell if you''re Soft Autumn, and the seasons it''s often confused with.'
+description: 'The Soft Autumn colour (color) palette with swatches: best colours, neutrals, makeup and metals, and how to tell it from Soft Summer.'
 image:
   path: /images/og/soft-autumn.jpg
   width: 1200
@@ -107,7 +107,7 @@ faq:
 cta_heading: Check your clothes against the Soft Autumn palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Soft Autumn pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/soft-autumn/
-last_modified_at: 2026-11-03
+last_modified_at: 2026-12-09
 ---
 
 Soft Autumn's leading trait is softness, so vivid colours look loud on it. Its second trait is warmth, which separates it from the cooler, greyer Soft Summer.

@@ -1,9 +1,9 @@
 ---
 layout: season
-title: 'Cool Summer (True Summer) Colour Palette: Clothes, Makeup and Neutrals'
+title: 'Cool Summer Colour Palette: Best Colours & Swatches'
 short_title: Cool Summer
 heading: Cool Summer colour palette
-description: 'The Cool Summer colour (color) palette (also called True Summer): best colours, neutrals and makeup, how to tell if you''re Cool Summer, and the seasons it''s often confused with.'
+description: 'The Cool Summer colour (color) palette, also called True Summer, with swatches: best colours, neutrals, makeup and metals, and how to tell it from Cool Winter.'
 image:
   path: /images/og/cool-summer.jpg
   width: 1200
@@ -107,7 +107,7 @@ faq:
 cta_heading: Check your clothes against the Cool Summer palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Cool Summer pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/cool-summer/
-last_modified_at: 2026-11-03
+last_modified_at: 2026-12-09
 ---
 
 Cool Summer's leading trait is coolness, and its second trait is softness. It sits between Light Summer, Soft Summer and Cool Winter. Compared with Cool Winter, its colours are softer and less stark.

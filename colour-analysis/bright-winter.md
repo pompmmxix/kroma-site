@@ -1,9 +1,9 @@
 ---
 layout: season
-title: 'Bright Winter (Clear Winter) Colour Palette: Clothes, Makeup and Neutrals'
+title: 'Bright Winter Colour Palette: Best Colours & Swatches'
 short_title: Bright Winter
 heading: Bright Winter colour palette
-description: 'The Bright Winter colour (color) palette (also called Clear Winter): best colours, neutrals and makeup, how to tell if you''re Bright Winter, and the seasons it''s often confused with.'
+description: 'The Bright Winter colour (color) palette, also called Clear Winter, with swatches: best colours, neutrals, makeup and metals, and how to tell it from Bright Spring.'
 image:
   path: /images/og/bright-winter.jpg
   width: 1200
@@ -107,7 +107,7 @@ faq:
 cta_heading: Check your clothes against the Bright Winter palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Bright Winter pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/bright-winter/
-last_modified_at: 2026-11-03
+last_modified_at: 2026-12-09
 ---
 
 Bright Winter's leading trait is clarity, so muted, dusty colours dull it. Its second trait is coolness, which separates it from the warmer Bright Spring.

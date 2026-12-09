@@ -1,9 +1,9 @@
 ---
 layout: season
-title: 'Light Spring Colour Palette: Clothes, Makeup and Neutrals'
+title: 'Light Spring Colour Palette: Best Colours & Swatches'
 short_title: Light Spring
 heading: Light Spring colour palette
-description: 'The Light Spring colour (color) palette: best colours, neutrals and makeup, how to tell if you''re Light Spring, and the seasons it''s often confused with.'
+description: 'The Light Spring colour (color) palette with swatches: best colours, neutrals, makeup and metals, and how to tell it from Light Summer.'
 image:
   path: /images/og/light-spring.jpg
   width: 1200
@@ -107,7 +107,7 @@ faq:
 cta_heading: Check your clothes against the Light Spring palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Light Spring pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/light-spring/
-last_modified_at: 2026-11-03
+last_modified_at: 2026-12-09
 ---
 
 Light Spring sits between Warm Spring and Light Summer. Its leading trait is lightness, so heavy, dark colours tend to overpower it. Its second trait is warmth, which is what separates it from the cooler, rosier Light Summer.

@@ -1,9 +1,9 @@
 ---
 layout: season
-title: 'Cool Winter (True Winter) Colour Palette: Clothes, Makeup and Neutrals'
+title: 'Cool Winter Colour Palette: Best Colours & Swatches'
 short_title: Cool Winter
 heading: Cool Winter colour palette
-description: 'The Cool Winter colour (color) palette (also called True Winter): best colours, neutrals and makeup, how to tell if you''re Cool Winter, and the seasons it''s often confused with.'
+description: 'The Cool Winter colour (color) palette, also called True Winter, with swatches: best colours, neutrals, makeup and metals, and how to tell it from Cool Summer.'
 image:
   path: /images/og/cool-winter.jpg
   width: 1200
@@ -107,7 +107,7 @@ faq:
 cta_heading: Check your clothes against the Cool Winter palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Cool Winter pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/cool-winter/
-last_modified_at: 2026-11-03
+last_modified_at: 2026-12-09
 ---
 
 Cool Winter's leading trait is coolness, and its second trait is clarity. It sits between Deep Winter, Bright Winter and Cool Summer. Compared with Cool Summer, its colours are sharper and higher-contrast.

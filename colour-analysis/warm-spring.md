@@ -1,9 +1,9 @@
 ---
 layout: season
-title: 'Warm Spring (True Spring) Colour Palette: Clothes, Makeup and Neutrals'
+title: 'Warm Spring Colour Palette: Best Colours & Swatches'
 short_title: Warm Spring
 heading: Warm Spring colour palette
-description: 'The Warm Spring colour (color) palette (also called True Spring): best colours, neutrals and makeup, how to tell if you''re Warm Spring, and the seasons it''s often confused with.'
+description: 'The Warm Spring colour (color) palette, also called True Spring, with swatches: best colours, neutrals, makeup and metals, and how to tell it from Warm Autumn.'
 image:
   path: /images/og/warm-spring.jpg
   width: 1200
@@ -107,7 +107,7 @@ faq:
 cta_heading: Check your clothes against the Warm Spring palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Warm Spring pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/warm-spring/
-last_modified_at: 2026-11-03
+last_modified_at: 2026-12-09
 ---
 
 Warm Spring's leading trait is warmth, and its second trait is clarity. It sits between Light Spring, Bright Spring and Warm Autumn. Unlike Warm Autumn, its colours are clear and fresh rather than earthy and muted.

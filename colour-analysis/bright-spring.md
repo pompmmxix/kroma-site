@@ -1,9 +1,9 @@
 ---
 layout: season
-title: 'Bright Spring (Clear Spring) Colour Palette: Clothes, Makeup and Neutrals'
+title: 'Bright Spring Colour Palette: Best Colours & Swatches'
 short_title: Bright Spring
 heading: Bright Spring colour palette
-description: 'The Bright Spring colour (color) palette (also called Clear Spring): best colours, neutrals and makeup, how to tell if you''re Bright Spring, and the seasons it''s often confused with.'
+description: 'The Bright Spring colour (color) palette, also called Clear Spring, with swatches: best colours, neutrals, makeup and metals, and how to tell it from Bright Winter.'
 image:
   path: /images/og/bright-spring.jpg
   width: 1200
@@ -107,7 +107,7 @@ faq:
 cta_heading: Check your clothes against the Bright Spring palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Bright Spring pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/bright-spring/
-last_modified_at: 2026-11-03
+last_modified_at: 2026-12-09
 ---
 
 Bright Spring's leading trait is clarity, so muted or dusty colours dull it down fast. Its second trait is warmth, which separates it from the cooler, icier Bright Winter.

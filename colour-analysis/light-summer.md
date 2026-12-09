@@ -1,9 +1,9 @@
 ---
 layout: season
-title: 'Light Summer Colour Palette: Clothes, Makeup and Neutrals'
+title: 'Light Summer Colour Palette: Best Colours & Swatches'
 short_title: Light Summer
 heading: Light Summer colour palette
-description: 'The Light Summer colour (color) palette: best colours, neutrals and makeup, how to tell if you''re Light Summer, and the seasons it''s often confused with.'
+description: 'The Light Summer colour (color) palette with swatches: best colours, neutrals, makeup and metals, and how to tell it from Light Spring.'
 image:
   path: /images/og/light-summer.jpg
   width: 1200
@@ -107,7 +107,7 @@ faq:
 cta_heading: Check your clothes against the Light Summer palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Light Summer pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/light-summer/
-last_modified_at: 2026-11-03
+last_modified_at: 2026-12-09
 ---
 
 Light Summer's leading trait is lightness, so dark and heavy colours overwhelm it. Its second trait is coolness, which separates it from the golden Light Spring.

@@ -1,9 +1,9 @@
 ---
 layout: season
-title: 'Warm Autumn (True Autumn) Colour Palette: Clothes, Makeup and Neutrals'
+title: 'Warm Autumn Colour Palette: Best Colours & Swatches'
 short_title: Warm Autumn
 heading: Warm Autumn colour palette
-description: 'The Warm Autumn colour (color) palette (also called True Autumn): best colours, neutrals and makeup, how to tell if you''re Warm Autumn, and the seasons it''s often confused with.'
+description: 'The Warm Autumn colour (color) palette, also called True Autumn, with swatches: best colours, neutrals, makeup and metals, and how to tell it from Warm Spring.'
 image:
   path: /images/og/warm-autumn.jpg
   width: 1200
@@ -107,7 +107,7 @@ faq:
 cta_heading: Check your clothes against the Warm Autumn palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Warm Autumn pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/warm-autumn/
-last_modified_at: 2026-11-03
+last_modified_at: 2026-12-09
 ---
 
 Warm Autumn's leading trait is warmth, and its second trait is softness. It sits between Soft Autumn, Deep Autumn and Warm Spring. Compared with Warm Spring, its colours are richer and more muted.

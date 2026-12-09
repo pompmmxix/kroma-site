@@ -1,9 +1,9 @@
 ---
 layout: season
-title: 'Soft Summer Colour Palette: Clothes, Makeup and Neutrals'
+title: 'Soft Summer Colour Palette: Best Colours & Swatches'
 short_title: Soft Summer
 heading: Soft Summer colour palette
-description: 'The Soft Summer colour (color) palette: best colours, neutrals and makeup, how to tell if you''re Soft Summer, and the seasons it''s often confused with.'
+description: 'The Soft Summer colour (color) palette with swatches: best colours, neutrals, makeup and metals, and how to tell it from Soft Autumn.'
 image:
   path: /images/og/soft-summer.jpg
   width: 1200
@@ -102,7 +102,7 @@ faq:
 cta_heading: Check your clothes against the Soft Summer palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Soft Summer pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/soft-summer/
-last_modified_at: 2026-11-03
+last_modified_at: 2026-12-09
 ---
 
 Soft Summer's leading trait is softness, also called low chroma. Bright, saturated colours look loud next to it, while muted, greyed colours make skin look smooth and even. Its second trait is coolness, which separates it from the warmer Soft Autumn.

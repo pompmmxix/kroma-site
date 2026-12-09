@@ -1,9 +1,9 @@
 ---
 layout: season
-title: 'Deep Winter (Dark Winter) Colour Palette: Clothes, Makeup and Neutrals'
+title: 'Deep Winter Colour Palette: Best Colours & Swatches'
 short_title: Deep Winter
 heading: Deep Winter colour palette
-description: 'The Deep Winter colour (color) palette (also called Dark Winter): best colours, neutrals and makeup, how to tell if you''re Deep Winter, and the seasons it''s often confused with.'
+description: 'The Deep Winter colour (color) palette, also called Dark Winter, with swatches: best colours, neutrals, makeup and metals, and how to tell it from Deep Autumn.'
 image:
   path: /images/og/deep-winter.jpg
   width: 1200
@@ -108,7 +108,7 @@ faq:
 cta_heading: Check your clothes against the Deep Winter palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Deep Winter pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/deep-winter/
-last_modified_at: 2026-11-03
+last_modified_at: 2026-12-09
 ---
 
 Deep Winter's leading trait is depth, and its second trait is coolness. It's the season that suits true black best. Compared with Deep Autumn, its colours are cooler and clearer.
