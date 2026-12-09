@@ -112,10 +112,7 @@ i18n: home
           own and the ones you want against your palette, and suggests
           outfits for the weather and your day.
         </p>
-        <p class="hero-cta">
-          <a class="cta-btn" href="/test/" data-umami-event="cta-test-hero">Test the app</a>
-          <span class="cta-note">Free beta on Android and iPhone</span>
-        </p>
+        {% include test-cta.html where="hero" class="hero-cta" %}
         <p class="hero-trust">No account, no tracking. Your wardrobe stays on your phone.</p>
       </div>
       <div class="hero-visual">
@@ -373,9 +370,7 @@ i18n: home
       <p class="muted">
         kroma is in beta on Android and iPhone. Try it before launch and help shape it.
       </p>
-      <p class="hero-cta">
-        <a class="cta-btn" href="/test/" data-umami-event="cta-test-footer">Test the app</a>
-      </p>
+      {% include test-cta.html where="footer" class="hero-cta" lead="" %}
     </section>
 
   </main>

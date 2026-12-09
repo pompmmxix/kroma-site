@@ -251,3 +251,11 @@ ul.checks li::before { content: "✓"; position: absolute; left: 0; color: var(-
 .palette-image { margin: 20px 0 28px; }
 .palette-image img { width: 100%; height: auto; display: block; border-radius: 10px; border: 1px solid var(--border); }
 .palette-image figcaption { font-size: 0.85rem; color: var(--text-mute); margin-top: 8px; }
+
+/* Beta CTA: lead line, Android + iPhone buttons, small note (_includes/test-cta.html) */
+.test-cta { display: block; margin: 18px 0 28px; }
+.test-cta .cta-lead { margin: 0 0 10px; font-family: var(--ff-display); font-size: 1.15rem; color: var(--text); }
+.test-cta .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; }
+.test-cta .cta-note { margin: 10px 0 0; font-size: 0.88rem; color: var(--text-soft); }
+.test-cta .cta-note a { color: inherit; }
+@media (max-width: 420px) { .test-cta .cta-row .cta-btn { flex: 1 1 0; text-align: center; padding-left: 12px; padding-right: 12px; } }
