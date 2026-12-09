@@ -64,8 +64,8 @@ app_links:
 #   android_countries: where the Play open test is available; keep in
 #            step with Play Console → Open testing → Countries / regions.
 beta_links:
-  android: ""
-  ios: ""
+  android: "https://play.google.com/store/apps/details?id=fit.kroma.app"
+  ios: "https://testflight.apple.com/join/YhzcX99Y"
   android_countries: "China, Ecuador, France, India, Japan, Oman, South Korea, Spain, the United Kingdom and the United States"
 
 # ───────── Website analytics ─────────
