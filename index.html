@@ -25,7 +25,7 @@ i18n: home
      JPEG — most platforms ignore SVG previews). -->
 <meta name="twitter:site" content="@kromafit">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"kroma","url":"https://kroma.fit/","logo":"https://kroma.fit/apple-touch-icon.png","sameAs":["https://www.linkedin.com/company/kroma-fit/","https://x.com/kromafit","https://www.instagram.com/kroma.fit.app"]}
+{"@context":"https://schema.org","@type":"Organization","@id":"https://kroma.fit/#org","name":"kroma","url":"https://kroma.fit/","logo":"https://kroma.fit/press/files/kroma-icon-512.png","parentOrganization":{"@type":"Organization","name":"Pomp Clothing","url":"https://pomp.store/"},"sameAs":["https://play.google.com/store/apps/details?id=fit.kroma.app","https://www.linkedin.com/company/kroma-fit/","https://x.com/kromafit","https://www.instagram.com/kroma.fit.app"]}
 </script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="kroma">
@@ -53,19 +53,23 @@ i18n: home
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
+  "@id": "https://kroma.fit/#app",
   "name": "kroma",
+  "alternateName": ["kroma: colour analysis and smart wardrobe", "kroma.fit"],
+  "publisher": {"@id": "https://kroma.fit/#org"},
   "description": "Find the colours that suit you from a selfie, score the clothes you own and want against your palette, and get outfits for the weather and your day. No account: your wardrobe stays on your phone.",
   "applicationCategory": "LifestyleApplication",
   "operatingSystem": "Android",
   "url": "https://kroma.fit/",
+  "installUrl": "https://play.google.com/store/apps/details?id=fit.kroma.app",
   "image": "https://kroma.fit/images/og-image.jpg",
   "screenshot": [
-    "https://kroma.fit/images/screens/1-wardrobe.webp",
-    "https://kroma.fit/images/screens/2-outfits.webp",
-    "https://kroma.fit/images/screens/3-analysis.webp",
-    "https://kroma.fit/images/screens/4-wishlist.webp",
-    "https://kroma.fit/images/screens/5-colours.webp",
-    "https://kroma.fit/images/screens/6-story.webp"
+    "https://kroma.fit/images/screens/kroma-app-wardrobe-fit-scores.webp",
+    "https://kroma.fit/images/screens/kroma-app-outfit-suggestions.webp",
+    "https://kroma.fit/images/screens/kroma-app-wardrobe-analysis.webp",
+    "https://kroma.fit/images/screens/kroma-app-wishlist-fit-scores.webp",
+    "https://kroma.fit/images/screens/kroma-app-colour-analysis-palette.webp",
+    "https://kroma.fit/images/screens/kroma-app-textile-stories.webp"
   ],
   "offers": {
     "@type": "Offer",
@@ -265,28 +269,28 @@ i18n: home
       <h2>A look inside</h2>
       <div class="screens" tabindex="0" role="region" aria-label="App screenshots, scroll sideways for more">
         <figure>
-          <img src="/images/screens/1-wardrobe.webp" width="540" height="960" loading="lazy" decoding="async"
-               alt="Your whole wardrobe, in one place. Catalogue what you own; AI tags type, colour and fabric. Shows the wardrobe grid with fit scores.">
+          <img src="/images/screens/kroma-app-wardrobe-fit-scores.webp" width="540" height="960" loading="lazy" decoding="async"
+               alt="kroma app screen. Your whole wardrobe, in one place. Catalogue what you own; AI tags type, colour and fabric. Shows the wardrobe grid with fit scores.">
         </figure>
         <figure>
-          <img src="/images/screens/2-outfits.webp" width="540" height="960" loading="lazy" decoding="async"
-               alt="Outfit ideas from what you actually wear. Suggestions that learn from your own wear log. Shows today's weather chips and outfit suggestions.">
+          <img src="/images/screens/kroma-app-outfit-suggestions.webp" width="540" height="960" loading="lazy" decoding="async"
+               alt="kroma app screen. Outfit ideas from what you actually wear. Suggestions that learn from your own wear log. Shows today's weather chips and outfit suggestions.">
         </figure>
         <figure>
-          <img src="/images/screens/3-analysis.webp" width="540" height="960" loading="lazy" decoding="async"
-               alt="See what you wear and what it costs. Cost per wear, forgotten pieces, palette fit. Shows wardrobe stats and a colour palette fit bar.">
+          <img src="/images/screens/kroma-app-wardrobe-analysis.webp" width="540" height="960" loading="lazy" decoding="async"
+               alt="kroma app screen. See what you wear and what it costs. Cost per wear, forgotten pieces, palette fit. Shows wardrobe stats and a colour palette fit bar.">
         </figure>
         <figure>
-          <img src="/images/screens/4-wishlist.webp" width="540" height="960" loading="lazy" decoding="async"
-               alt="Know if it suits you before you buy. Projected spend, fit scores and duplicates. Shows wishlist analysis with an average fit score.">
+          <img src="/images/screens/kroma-app-wishlist-fit-scores.webp" width="540" height="960" loading="lazy" decoding="async"
+               alt="kroma app screen. Know if it suits you before you buy. Projected spend, fit scores and duplicates. Shows wishlist analysis with an average fit score.">
         </figure>
         <figure>
-          <img src="/images/screens/5-colours.webp" width="540" height="960" loading="lazy" decoding="async"
-               alt="Your colours, three ways: 12-season, Korean Tonal and Wu Xing, with Ritu and Shikisai seasonal lenses. Shows a Warm Autumn colour story.">
+          <img src="/images/screens/kroma-app-colour-analysis-palette.webp" width="540" height="960" loading="lazy" decoding="async"
+               alt="kroma app screen. Your colours, three ways: 12-season, Korean Tonal and Wu Xing, with Ritu and Shikisai seasonal lenses. Shows a Warm Autumn colour story.">
         </figure>
         <figure>
-          <img src="/images/screens/6-story.webp" width="540" height="960" loading="lazy" decoding="async"
-               alt="The real story behind your clothes. 74 textile traditions, credited honestly. Shows the Paisley info sheet with its Indian origin and how the name travelled.">
+          <img src="/images/screens/kroma-app-textile-stories.webp" width="540" height="960" loading="lazy" decoding="async"
+               alt="kroma app screen. The real story behind your clothes. 74 textile traditions, credited honestly. Shows the Paisley info sheet with its Indian origin and how the name travelled.">
         </figure>
       </div>
     </section>
@@ -383,6 +387,7 @@ i18n: home
       <a href="/privacy/">Privacy</a> &middot;
       <a href="/terms/">Terms</a> &middot;
       <a href="/order-extension/">Order extension</a> &middot;
+      <a href="/press/">Press</a> &middot;
       <a href="/feedback/">Feedback</a>
     </span>
     <span class="social">
