@@ -97,5 +97,6 @@ exclude:
   - node_modules
   - vendor
   - "cloudflare-worker"
+  - scripts
   - "*.gen.js"
   - "compress-*.mjs"
