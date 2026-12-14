@@ -562,32 +562,32 @@
           {
             "colour": "Light Blue",
             "note": "Soft, cool, and light, perfectly echoing Soft Summer's gentle nature.",
-            "hex": "#98aab8"
+            "hex": "#91abbf"
           },
           {
             "colour": "Lavender",
             "note": "Muted, cool, and delicate, enhancing Soft Summer's soft glow.",
-            "hex": "#9594ab"
+            "hex": "#9592b4"
           },
           {
             "colour": "Pink",
             "note": "A dusty, muted rose pink, bringing out the natural flush of Soft Summer.",
-            "hex": "#bb9eac"
+            "hex": "#c499ae"
           },
           {
             "colour": "Teal",
             "note": "A softened, muted teal, providing gentle depth while staying cool and harmonious.",
-            "hex": "#5e7b7f"
+            "hex": "#527e83"
           },
           {
             "colour": "Green",
             "note": "A muted, dusty sage green, reflecting Soft Summer's tranquil, cool essence.",
-            "hex": "#587662"
+            "hex": "#4c7a5d"
           },
           {
             "colour": "Burgundy",
             "note": "A soft, muted berry burgundy, adds gentle richness without being overpowering.",
-            "hex": "#6d4f53"
+            "hex": "#754a50"
           }
         ]
       },
@@ -599,7 +599,7 @@
           {
             "colour": "Navy",
             "note": "Essential cool neutral, provides depth without harshness, a Soft Summer staple.",
-            "hex": "#3d4352"
+            "hex": "#3b4258"
           },
           {
             "colour": "Charcoal",
@@ -619,7 +619,7 @@
           {
             "colour": "Beige",
             "note": "A cool, muted taupe-beige, providing a subtle, sophisticated neutral base.",
-            "hex": "#ada894"
+            "hex": "#afa88c"
           }
         ]
       },
@@ -631,7 +631,7 @@
           {
             "colour": "Brown",
             "note": "A cool, muted taupe-brown, offers grounding without adding unwanted warmth.",
-            "hex": "#6b574e"
+            "hex": "#715548"
           },
           {
             "colour": "White",
@@ -641,17 +641,17 @@
           {
             "colour": "Yellow",
             "note": "A soft, cool lemon yellow, used sparingly as a gentle, harmonious accent.",
-            "hex": "#bcbf88"
+            "hex": "#bdc06e"
           },
           {
             "colour": "Red",
             "note": "A muted berry red, used as an accent for a gentle pop of cool colour.",
-            "hex": "#9b6267"
+            "hex": "#aa5861"
           },
           {
             "colour": "Olive",
             "note": "A soft, desaturated olive, works as an earthy, cool-leaning, muted accent.",
-            "hex": "#707c64"
+            "hex": "#6d7e5b"
           }
         ]
       }
@@ -670,17 +670,17 @@
           {
             "colour": "Olive",
             "note": "A foundational earthy green that perfectly complements Soft Autumn's muted warmth.",
-            "hex": "#757b61"
+            "hex": "#757c57"
           },
           {
             "colour": "Teal",
             "note": "A deep, soft blue-green that is both warm and gentle, enhancing natural depth.",
-            "hex": "#56736f"
+            "hex": "#4a7670"
           },
           {
             "colour": "Mustard",
             "note": "A rich, muted golden yellow that reflects Soft Autumn's warm undertones beautifully.",
-            "hex": "#a28e69"
+            "hex": "#aa8c54"
           },
           {
             "colour": "Burgundy",
@@ -695,7 +695,7 @@
           {
             "colour": "Coral",
             "note": "A soft, warm, and gentle peachy-pink that brightens without being too vivid.",
-            "hex": "#c3816d"
+            "hex": "#c6806a"
           },
           {
             "colour": "Camel",
@@ -712,7 +712,7 @@
           {
             "colour": "Navy",
             "note": "A soft, muted navy provides depth without being stark, aligning with Soft Autumn's low chroma.",
-            "hex": "#3b4352"
+            "hex": "#374458"
           },
           {
             "colour": "Charcoal",
@@ -722,7 +722,7 @@
           {
             "colour": "Beige",
             "note": "A warm, natural neutral that seamlessly blends with the earthy palette of Soft Autumn.",
-            "hex": "#b0a694"
+            "hex": "#b4a58c"
           },
           {
             "colour": "Cream",
@@ -739,27 +739,27 @@
           {
             "colour": "Red",
             "note": "A muted, earthy red (like brick) works well as a grounding accent, not too bright.",
-            "hex": "#a65b50"
+            "hex": "#a9594e"
           },
           {
             "colour": "Pink",
             "note": "A soft, warm, peachy pink can be used sparingly for a gentle touch of colour.",
-            "hex": "#be9da5"
+            "hex": "#c799a5"
           },
           {
             "colour": "Yellow",
             "note": "A soft, muted yellow brightens without overpowering, best used in smaller doses.",
-            "hex": "#c8ba84"
+            "hex": "#ceba68"
           },
           {
             "colour": "Green",
             "note": "A soft, mossy or sage green can add a lighter, delicate touch to an outfit.",
-            "hex": "#687e64"
+            "hex": "#60815b"
           },
           {
             "colour": "Light Blue",
             "note": "A dusty, muted light blue brings a subtle coolness that still harmonises with warmth.",
-            "hex": "#96abb6"
+            "hex": "#8eacbc"
           }
         ]
       }
@@ -2634,22 +2634,22 @@
           {
             "colour": "Lavender",
             "note": "Greyed lilac tones flatter without glare.",
-            "hex": "#8e8ba2"
+            "hex": "#8e89aa"
           },
           {
             "colour": "Mauve",
             "note": "Dusty rose-purple, a muted-cool signature.",
-            "hex": "#938395"
+            "hex": "#98809a"
           },
           {
             "colour": "Pink",
             "note": "Rose-pink in its dusty range, never neon.",
-            "hex": "#bb9ead"
+            "hex": "#c399af"
           },
           {
             "colour": "Sage",
             "note": "Grey-green reads as a soft neutral here.",
-            "hex": "#8d9989"
+            "hex": "#8a9a84"
           },
           {
             "colour": "Light Blue",
@@ -2698,12 +2698,12 @@
           {
             "colour": "Burgundy",
             "note": "Muted berry depth for contrast moments.",
-            "hex": "#6d4f53"
+            "hex": "#754a51"
           },
           {
             "colour": "Teal",
             "note": "Greyed teal, not tropical turquoise.",
-            "hex": "#5e7c7e"
+            "hex": "#527e81"
           },
           {
             "colour": "Purple",
@@ -2953,22 +2953,22 @@
           {
             "colour": "Camel",
             "note": "The quiet hero of the muted-warm wardrobe.",
-            "hex": "#a49380"
+            "hex": "#a99176"
           },
           {
             "colour": "Sage",
             "note": "Greyed green that harmonises with softened warm skin.",
-            "hex": "#8f9684"
+            "hex": "#8e977e"
           },
           {
             "colour": "Olive",
             "note": "Muted and grounding — a signature autumn-mute colour.",
-            "hex": "#74795f"
+            "hex": "#747a54"
           },
           {
             "colour": "Coral",
             "note": "In its dusty, muted range — terracotta-adjacent.",
-            "hex": "#b48374"
+            "hex": "#c27c66"
           },
           {
             "colour": "Mustard",
@@ -2983,7 +2983,7 @@
           {
             "colour": "Brown",
             "note": "Soft mid-browns blend with the palette's low contrast.",
-            "hex": "#68574a"
+            "hex": "#6d5542"
           }
         ]
       },
@@ -2995,7 +2995,7 @@
           {
             "colour": "Navy",
             "note": "Softer than black against muted-warm colouring.",
-            "hex": "#3a4351"
+            "hex": "#374357"
           },
           {
             "colour": "Charcoal",
@@ -3027,17 +3027,17 @@
           {
             "colour": "Burgundy",
             "note": "Muted wine depths for colder months.",
-            "hex": "#6c4e4f"
+            "hex": "#744a4b"
           },
           {
             "colour": "Teal",
             "note": "Greyed teal bridges toward cooler pieces.",
-            "hex": "#5d7a77"
+            "hex": "#517d79"
           },
           {
             "colour": "Terracotta",
             "note": "Earthy red-orange in soft doses.",
-            "hex": "#b08273"
+            "hex": "#be7b66"
           },
           {
             "colour": "Green",
