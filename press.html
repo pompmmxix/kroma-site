@@ -3,7 +3,12 @@ layout: default
 title: "kroma press kit: fact sheet, logos and screenshots"
 description: "Official facts, description, logos and screenshots for kroma, the colour analysis and smart wardrobe app for Android and iPhone."
 permalink: /press/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
+image:
+  path: /press/files/kroma-feature-graphic.png
+  width: 1024
+  height: 500
+  alt: "kroma: colour analysis and smart wardrobe app feature graphic"
 ---
 <h1>kroma press kit</h1>
 
@@ -11,7 +16,7 @@ last_modified_at: 2026-12-10
 
 <p>Please write the name in lowercase: <strong>kroma</strong>. Full store name: <em>kroma: colour analysis and smart wardrobe</em>.</p>
 
-<p><small>Last updated: 10 December 2026.</small></p>
+<p><small>Last updated: 14 December 2026.</small></p>
 
 <h2>Fact sheet</h2>
 <table>
@@ -41,19 +46,58 @@ last_modified_at: 2026-12-10
 <li><strong>Textile stories:</strong> the origins of 70+ patterns and textile traditions, credited honestly.</li>
 </ul>
 
-<h2>Logos and icon</h2>
-<ul>
-<li>Wordmark: <a href="/press/files/kroma-wordmark.svg">SVG</a> · <a href="/press/files/kroma-wordmark@4x.png">PNG</a></li>
-<li>Wordmark, white (for dark backgrounds): <a href="/press/files/kroma-wordmark-white.svg">SVG</a> · <a href="/press/files/kroma-wordmark-white@4x.png">PNG</a></li>
-<li>App icon: <a href="/press/files/kroma-icon-512.png">PNG, 512 × 512</a></li>
-<li>Feature graphic: <a href="/press/files/kroma-feature-graphic.png">PNG</a></li>
-</ul>
+{%- comment -%}
+  Screenshots are shown as images (small WebP previews in
+  /press/files/preview/) so search engines and AI assistants index them
+  with their alt text. Each preview links to the full-size PNG.
+  Order and wording: caption | alt-text detail. Keep in step with the
+  homepage screenshot strip (index.html).
+  Items are separated by ; because the alt text contains commas.
+{%- endcomment -%}
+{% assign shots = "1-wardrobe|Wardrobe with fit scores|the wardrobe grid, where AI tags each garment's type, colour and fabric and gives it a fit score against your colour palette;2-outfits|Outfit suggestions|outfit ideas for today's weather, built from the clothes you own and wear;3-analysis|Wardrobe analysis|wardrobe stats with cost per wear, forgotten pieces and how much of the wardrobe fits your colour palette;4-wishlist|Wishlist with fit scores|a wishlist where each item is scored against your palette before you buy and duplicates are flagged;5-colours|Colour analysis palette|a Warm Autumn colour analysis result with best colours from the 12-season system;6-story|Textile stories|the Paisley textile story, with its Indian origin and how the name travelled" | split: ";" %}
 
 <h2>Screenshots</h2>
-{% assign shots = "1-wardrobe|Wardrobe with fit scores,2-outfits|Outfit suggestions,3-analysis|Wardrobe analysis,4-wishlist|Wishlist with fit scores,5-colours|Colour analysis palette,6-story|Textile stories" | split: "," %}
-<ul>
-{% for s in shots %}{% assign p = s | split: "|" %}<li>{{ p[1] }}: <a href="/press/files/kroma-android-{{ p[0] }}.png">Android</a> · <a href="/press/files/kroma-iphone-{{ p[0] }}.png">iPhone</a></li>
-{% endfor %}</ul>
+<p>Select a screenshot to download the full-size PNG.</p>
+
+<h3>Android</h3>
+<div class="screens" tabindex="0" role="region" aria-label="kroma Android screenshots, scroll sideways for more">
+{%- for s in shots %}{% assign p = s | split: "|" %}
+<figure>
+  <a href="/press/files/kroma-android-{{ p[0] }}.png"><img src="/press/files/preview/kroma-android-{{ p[0] }}.webp" width="360" height="640" loading="lazy" decoding="async" alt="kroma app on Android: {{ p[2] }}."></a>
+  <figcaption>{{ p[1] }}</figcaption>
+</figure>
+{%- endfor %}
+</div>
+
+<h3>iPhone</h3>
+<div class="screens screens-iphone" tabindex="0" role="region" aria-label="kroma iPhone screenshots, scroll sideways for more">
+{%- for s in shots %}{% assign p = s | split: "|" %}
+<figure>
+  <a href="/press/files/kroma-iphone-{{ p[0] }}.png"><img src="/press/files/preview/kroma-iphone-{{ p[0] }}.webp" width="360" height="782" loading="lazy" decoding="async" alt="kroma app on iPhone: {{ p[2] }}."></a>
+  <figcaption>{{ p[1] }}</figcaption>
+</figure>
+{%- endfor %}
+</div>
+
+<h2>Logos and icon</h2>
+<figure class="press-graphic">
+  <a href="/press/files/kroma-feature-graphic.png"><img src="/press/files/preview/kroma-feature-graphic.webp" width="720" height="352" loading="lazy" decoding="async" alt="kroma feature graphic: the kroma wordmark for the colour analysis and smart wardrobe app."></a>
+  <figcaption>Feature graphic: <a href="/press/files/kroma-feature-graphic.png">PNG, 1024 × 500</a></figcaption>
+</figure>
+<div class="press-logos">
+  <figure>
+    <img src="/press/files/kroma-wordmark.svg" width="230" height="96" loading="lazy" alt="kroma wordmark logo">
+    <figcaption>Wordmark: <a href="/press/files/kroma-wordmark.svg">SVG</a> · <a href="/press/files/kroma-wordmark@4x.png">PNG</a></figcaption>
+  </figure>
+  <figure class="on-dark">
+    <img src="/press/files/kroma-wordmark-white.svg" width="230" height="96" loading="lazy" alt="kroma wordmark logo in white, for dark backgrounds">
+    <figcaption>White, for dark backgrounds: <a href="/press/files/kroma-wordmark-white.svg">SVG</a> · <a href="/press/files/kroma-wordmark-white@4x.png">PNG</a></figcaption>
+  </figure>
+  <figure>
+    <img src="/press/files/kroma-icon-512.png" width="96" height="96" loading="lazy" alt="kroma app icon">
+    <figcaption>App icon: <a href="/press/files/kroma-icon-512.png">PNG, 512 × 512</a></figcaption>
+  </figure>
+</div>
 
 <p>The screenshots and logos may be used in coverage of kroma. Please don't alter the logo.</p>
 

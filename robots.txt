@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://kroma.fit/sitemap.xml
+Sitemap: https://kroma.fit/sitemap-images.xml

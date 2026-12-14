@@ -551,3 +551,22 @@ header.site nav a { white-space: nowrap; }
 .test-cta .cta-note { margin: 10px 0 0; font-size: 0.88rem; color: var(--text-soft); }
 .test-cta .cta-note a { color: inherit; }
 @media (max-width: 420px) { .test-cta .cta-row .cta-btn { flex: 1 1 0; text-align: center; padding-left: 12px; padding-right: 12px; } }
+
+/* ────────── press kit (press.html) ──────────
+   Screenshot strips reuse .screens; iPhone shots are taller. */
+.screens-iphone img { aspect-ratio: 360 / 782; }
+.screens figcaption { font-size: 0.85rem; color: var(--text-soft); margin-top: 8px; }
+.press-graphic { margin: 20px 0; }
+.press-graphic img { display: block; width: 100%; max-width: 720px; height: auto; border-radius: 10px; border: 1px solid var(--border); }
+.press-graphic figcaption, .press-logos figcaption { font-size: 0.85rem; color: var(--text-soft); margin-top: 8px; }
+.press-logos { display: flex; flex-wrap: wrap; gap: 16px; margin: 20px 0; }
+.press-logos figure { margin: 0; flex: 1 1 200px; padding: 16px; border: 1px solid var(--border); border-radius: 10px; }
+.press-logos img { display: block; height: 64px; width: auto; max-width: 100%; }
+.press-logos .on-dark { background: var(--text); }
+.press-logos .on-dark figcaption, .press-logos .on-dark a { color: #f4ede4; }
+
+/* ────────── kroma screenshot on season pages (_layouts/season.html) ────────── */
+.app-shot { display: flex; gap: 18px; align-items: center; margin: 28px 0; }
+.app-shot img { flex: 0 0 160px; width: 160px; height: auto; border-radius: 14px; border: 1px solid var(--border); box-shadow: 0 6px 20px -8px rgba(94, 58, 24, 0.25); }
+.app-shot figcaption { font-size: 0.95rem; color: var(--text-soft); }
+@media (max-width: 560px) { .app-shot { flex-direction: column; align-items: flex-start; } .app-shot img { width: 180px; flex-basis: auto; } }
