@@ -53,7 +53,7 @@ app_links:
   ios: ""
 
 # ───────── Beta test links ─────────
-# Public links for the beta, shown as buttons on /test/ (test.html).
+# Public links for the beta, shown as buttons on /app/ (app.html).
 # Leave a link empty and that platform falls back to "ask us for an
 # invite" on the page, so the site is safe to publish at any time.
 #   android: the Play listing, once the open testing release is live:

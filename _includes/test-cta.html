@@ -1,9 +1,9 @@
 {%- comment -%}
   Beta call to action: a short lead line, then separate Android and
   iPhone buttons that go straight to Google Play and TestFlight, so
-  visitors skip the /test/ page. Links come from site.beta_links in
+  visitors skip the /app/ page. Links come from site.beta_links in
   _config.yml; if neither is set, it falls back to a single
-  "Test the app" button to /test/.
+  "Test the app" button to /app/.
   Params:
     where=  placement name for Umami, e.g. "guide-top", "hero", "footer"
     lead=   line above the buttons (default below; lead="" hides it)
@@ -28,10 +28,10 @@
     <a class="cta-btn" href="{{ beta_ios }}" rel="noopener" target="_blank" data-umami-event="cta-ios-{{ cta_where }}" data-umami-event-page="{{ page.url }}">Get it on iPhone</a>
     {%- endif %}
   </p>
-  <p class="cta-note">{{ include.note | default: "Free beta · No account" }} · <a href="/test/" data-umami-event="cta-test-{{ cta_where }}" data-umami-event-page="{{ page.url }}">How the beta works</a></p>
+  <p class="cta-note">{{ include.note | default: "Free beta · No account" }} · <a href="/app/" data-umami-event="cta-test-{{ cta_where }}" data-umami-event-page="{{ page.url }}">How the beta works</a></p>
 {%- else %}
   <p class="cta-row">
-    <a class="cta-btn" href="/test/" data-umami-event="cta-test-{{ cta_where }}" data-umami-event-page="{{ page.url }}">Test the app</a>
+    <a class="cta-btn" href="/app/" data-umami-event="cta-test-{{ cta_where }}" data-umami-event-page="{{ page.url }}">Test the app</a>
   </p>
   <p class="cta-note">{{ include.note | default: "Free beta on Android and iPhone · No account" }}</p>
 {%- endif %}

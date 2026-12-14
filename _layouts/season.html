@@ -52,6 +52,52 @@ layout: guide
 </section>
 {%- endfor %}
 
+{%- comment -%}
+  Season looks: a woman and a man wearing this palette, from
+  _data/season_looks.yml. Hidden until ready_aw is true. Search engines and
+  no-JS visitors see autumn/winter; the script below swaps to spring/summer
+  by date and, for the southern hemisphere, by the browser's time zone.
+  Nothing is sent anywhere.
+{%- endcomment -%}
+{%- assign looks = site.data.season_looks[page.palette] -%}
+{%- if looks and looks.ready_aw %}
+{%- assign lslug = page.palette | remove_first: 'twelve-season.' | replace: ' ', '-' %}
+<section class="season-looks" data-looks{% if looks.ready_ss %} data-ss-ready{% endif %}>
+  <h2><span data-aw>{{ page.short_title }}, worn for autumn and winter</span>{% if looks.ready_ss %}<span data-ss hidden>{{ page.short_title }}, worn for spring and summer</span>{% endif %}</h2>
+  <p class="muted"><span data-aw>{{ looks.aw.occasion }}. Metals: {{ looks.aw.metals }}.</span>{% if looks.ready_ss %}<span data-ss hidden>{{ looks.ss.occasion }}. Metals: {{ looks.ss.metals }}.</span>{% endif %}</p>
+  <div class="looks-pair">
+    {%- assign people = "woman,man" | split: "," %}
+    {%- for who in people %}
+    <figure>
+      <img data-aw src="/images/looks/{{ lslug }}-aw-{{ who }}.webp" width="1080" height="1350" loading="lazy" decoding="async" alt="A {{ page.short_title }} {{ who }} {{ looks.aw[who].alt }}.">
+      {%- if looks.ready_ss %}
+      <img data-ss hidden src="/images/looks/{{ lslug }}-ss-{{ who }}.webp" width="1080" height="1350" loading="lazy" decoding="async" alt="A {{ page.short_title }} {{ who }} {{ looks.ss[who].alt }}.">
+      {%- endif %}
+    </figure>
+    {%- endfor %}
+  </div>
+  <p class="looks-note">AI-generated illustrations, dressed in the exact {{ page.short_title }} shades kroma scores against. Screens show colour differently, so judge a real garment in daylight.</p>
+</section>
+{%- if looks.ready_ss %}
+<script>
+(function () {
+  var el = document.querySelector('[data-ss-ready]');
+  if (!el) return;
+  var tz = '';
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+  // Temperate southern-hemisphere zones. Tropical zones keep the northern default.
+  var south = /^(Australia\/(?!Darwin)|Pacific\/(Auckland|Chatham)|America\/(Argentina\/|Santiago|Punta_Arenas|Montevideo|Asuncion|Sao_Paulo)|Africa\/(Johannesburg|Maseru|Mbabane|Windhoek))/.test(tz);
+  var d = new Date(), m = d.getMonth() + 1, day = d.getDate();
+  // Northern autumn/winter runs from the autumn equinox to the spring equinox.
+  var northAW = m > 9 || m < 3 || (m === 9 && day >= 23) || (m === 3 && day < 21);
+  if (south ? !northAW : northAW) return;
+  el.querySelectorAll('[data-aw]').forEach(function (n) { n.hidden = true; });
+  el.querySelectorAll('[data-ss]').forEach(function (n) { n.hidden = false; });
+})();
+</script>
+{%- endif %}
+{%- endif %}
+
 <aside class="inline-cta">
   <p><strong>Which of your clothes are {{ page.short_title }}?</strong> Photograph them in kroma and every garment gets a score against this palette.</p>
   {% include app-buttons.html %}

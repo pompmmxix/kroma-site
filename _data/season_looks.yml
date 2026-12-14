@@ -1,0 +1,339 @@
+# Season looks: one woman and one man wearing their season's palette.
+# Used by _layouts/season.html (images, alt text, captions) and by the
+# prompt sheet for Nano Banana. Hex codes come from _data/palettes.json.
+#
+# Rules every look follows:
+#  - anything at the neckline or framing the face (tops, collars, scarves,
+#    coats worn closed) uses a Power Colour or Neutral only
+#  - "Wear with intention" colours sit away from the face (shoes, bags, belts)
+#  - fabrics, layers and footwear suit a UK December-March day for the occasion
+#  - no logos, slogans, prints or patterns
+#  - the man and the woman on a page share one occasion and one backdrop
+#
+# ready_aw / ready_ss: set to true once that season's four images are in
+# /images/looks/. Nothing shows on the page until ready_aw is true.
+
+"twelve-season.light spring":
+  ready_aw: false
+  ready_ss: false
+  aw:
+    occasion: Weekend brunch in town
+    backdrop: "#f3ecde"
+    metals: light gold or rose gold, polished
+    woman:
+      who: woman in her early 30s, white British, peachy light skin with a golden undertone, light golden-blonde shoulder-length hair, clear light blue eyes
+      lips: soft peach-coral lipstick
+      wear:
+        - {c: Light Blue, hex: "#97d5ed", item: "fine-gauge cashmere crew-neck jumper, relaxed fit", face: true}
+        - {c: Camel, hex: "#daad7a", item: "single-breasted wool wrap coat, mid-calf length, belt untied, worn open", face: true}
+        - {c: Cream, hex: "#f3ecde", item: "straight-leg wool-blend trousers, full length, pressed crease"}
+        - {c: Camel, hex: "#daad7a", item: "suede ankle boots with a low block heel"}
+        - {c: Light gold, hex: "", item: "small polished light-gold hoop earrings"}
+      alt: wears a light blue cashmere jumper, a camel wool wrap coat, cream wool trousers and camel suede ankle boots
+    man:
+      who: man in his mid 30s, white, light golden skin, light golden-brown short hair, clear blue-green eyes, clean-shaven
+      wear:
+        - {c: Light Blue, hex: "#97d5ed", item: "cotton Oxford button-down shirt, collar showing above the jumper", face: true}
+        - {c: Cream, hex: "#f3ecde", item: "cable-knit lambswool crew-neck jumper", face: true}
+        - {c: Camel, hex: "#daad7a", item: "single-breasted wool overcoat, knee length, worn open", face: true}
+        - {c: Navy, hex: "#384e73", item: "slim straight wool-blend chinos, full length, no turn-ups"}
+        - {c: Brown, hex: "#936a41", item: "suede chukka boots"}
+        - {c: Light gold, hex: "", item: "watch with a polished gold case on a brown leather strap"}
+      alt: wears a cream cable-knit jumper over a light blue Oxford shirt, a camel overcoat, navy chinos and brown suede chukka boots
+
+"twelve-season.warm spring":
+  ready_aw: false
+  ready_ss: false
+  aw:
+    occasion: Saturday at a winter market
+    backdrop: "#f6efe1"
+    metals: yellow gold, polished
+    woman:
+      who: woman in her late 20s, white Irish, warm ivory skin with light golden freckles, copper-red long hair, warm hazel-green eyes
+      lips: clear coral lipstick
+      wear:
+        - {c: Coral, hex: "#ff6d3d", item: "chunky ribbed wool roll-neck jumper", face: true}
+        - {c: Beige, hex: "#dab881", item: "wool-blend car coat, thigh length, worn open", face: true}
+        - {c: Navy, hex: "#14294c", item: "dark straight-leg jeans, full length, no rips"}
+        - {c: Brown, hex: "#693f00", item: "leather lace-up ankle boots with a chunky lug sole"}
+        - {c: Gold, hex: "", item: "small yellow-gold stud earrings"}
+      alt: wears a coral roll-neck jumper, a beige car coat, dark navy jeans and brown lace-up boots
+    man:
+      who: man in his early 40s, Latin American, warm golden-tan skin, warm medium-brown hair with golden glints, hazel eyes, short neat beard
+      wear:
+        - {c: Teal, hex: "#108c7b", item: "lambswool crew-neck jumper", face: true}
+        - {c: Beige, hex: "#dab881", item: "heavyweight corduroy jacket, hip length, worn open", face: true}
+        - {c: Cream, hex: "#f6efe1", item: "shearling collar on the corduroy jacket", face: true}
+        - {c: Navy, hex: "#14294c", item: "dark straight-leg jeans, full length"}
+        - {c: Brown, hex: "#693f00", item: "leather lace-up work boots"}
+        - {c: Gold, hex: "", item: "watch with a gold case on a brown leather strap"}
+      alt: wears a teal crew-neck jumper, a beige corduroy jacket with a cream shearling collar, dark navy jeans and brown work boots
+
+"twelve-season.bright spring":
+  ready_aw: false
+  ready_ss: false
+  aw:
+    occasion: Festive drinks party in the evening
+    backdrop: "#f6efe1"
+    metals: polished gold, high shine
+    woman:
+      who: woman in her early 30s, mixed race (Black Caribbean and white), warm light-brown skin, dark brown curly hair worn loose, bright golden-hazel eyes
+      lips: clear poppy-red lipstick
+      wear:
+        - {c: Red, hex: "#cb2400", item: "long-sleeved crepe midi dress, high round neck, fitted waist, hem just below the knee", face: true}
+        - {c: Navy, hex: "#0e2957", item: "sheer 20-denier tights"}
+        - {c: Navy, hex: "#0e2957", item: "suede court shoes with a mid heel"}
+        - {c: Gold, hex: "", item: "polished gold drop earrings"}
+      alt: wears a long-sleeved red crepe midi dress, sheer navy tights and navy suede court shoes
+    man:
+      who: man in his late 20s, white, warm light skin, dark brown short hair, bright green eyes, clean-shaven
+      wear:
+        - {c: Teal, hex: "#008278", item: "cotton velvet single-breasted dinner jacket, one button", face: true}
+        - {c: Cream, hex: "#f6efe1", item: "cotton poplin shirt, open collar, no tie", face: true}
+        - {c: Navy, hex: "#0e2957", item: "slim wool trousers, full length"}
+        - {c: Brown, hex: "#713f00", item: "polished leather Chelsea boots"}
+        - {c: Gold, hex: "", item: "watch with a polished gold case on a brown leather strap"}
+      alt: wears a teal velvet dinner jacket, a cream open-collar shirt, navy wool trousers and polished brown Chelsea boots
+
+"twelve-season.light summer":
+  ready_aw: false
+  ready_ss: false
+  aw:
+    occasion: Office day, business casual
+    backdrop: "#ebe8de"
+    metals: silver, white gold or pearls
+    woman:
+      who: woman in her mid 40s, white, light cool-pink skin, ash-blonde bob, soft grey-blue eyes
+      lips: soft rose-pink lipstick
+      wear:
+        - {c: Light Blue, hex: "#a4cdeb", item: "silk crepe crew-neck blouse, long sleeves", face: true}
+        - {c: Grey, hex: "#9da4ab", item: "single-breasted wool blazer, hip length, worn open", face: true}
+        - {c: Navy, hex: "#384364", item: "tailored straight-leg wool trousers, full length"}
+        - {c: Navy, hex: "#384364", item: "leather penny loafers"}
+        - {c: Pearl, hex: "", item: "small pearl stud earrings"}
+      alt: wears a light blue silk blouse, a grey wool blazer, navy tailored trousers and navy loafers
+    man:
+      who: man in his early 50s, white, light cool skin, ash-blond hair greying at the temples, grey-blue eyes, clean-shaven
+      wear:
+        - {c: Light Blue, hex: "#a4cdeb", item: "cotton poplin shirt, top button open, no tie", face: true}
+        - {c: Navy, hex: "#384364", item: "unstructured wool suit jacket and matching trousers, full length", face: true}
+        - {c: Brown, hex: "#836253", item: "suede derby shoes"}
+        - {c: Silver, hex: "", item: "watch with a silver steel case on a navy leather strap"}
+      alt: wears a light blue open-collar shirt, a navy unstructured suit and brown suede derby shoes
+
+"twelve-season.cool summer":
+  ready_aw: false
+  ready_ss: false
+  aw:
+    occasion: Evening at the theatre
+    backdrop: "#e9f2fc"
+    metals: silver or pewter
+    woman:
+      who: woman in her late 30s, Chinese, light cool pink-beige skin, soft dark-brown straight hair to the shoulders, dark brown eyes
+      lips: rose-raspberry lipstick
+      wear:
+        - {c: Burgundy, hex: "#6c343f", item: "wool-crepe wrap dress, long sleeves, modest V-neck, hem just below the knee", face: true}
+        - {c: Grey, hex: "#848e98", item: "wool coat, knee length, worn over the shoulders", face: true}
+        - {c: Charcoal, hex: "#3f4851", item: "opaque 60-denier tights"}
+        - {c: Charcoal, hex: "#3f4851", item: "suede ankle boots with a slim block heel"}
+        - {c: Silver, hex: "", item: "silver drop earrings"}
+      alt: wears a burgundy wool-crepe wrap dress, a grey wool coat over her shoulders, charcoal tights and charcoal suede ankle boots
+    man:
+      who: man in his mid 40s, white, cool rosy-beige skin, ash-brown short hair, grey-blue eyes, light stubble
+      wear:
+        - {c: Teal, hex: "#558089", item: "fine merino roll-neck jumper", face: true}
+        - {c: Charcoal, hex: "#3f4851", item: "wool suit, single-breasted jacket and matching trousers, full length", face: true}
+        - {c: Black, hex: "#1f2226", item: "polished leather Chelsea boots"}
+        - {c: Silver, hex: "", item: "watch with a silver steel case on a black leather strap"}
+      alt: wears a teal merino roll-neck, a charcoal wool suit and black leather Chelsea boots
+
+"twelve-season.soft summer":
+  ready_aw: false
+  ready_ss: false
+  aw:
+    occasion: Weekend countryside walk
+    backdrop: "#e3e1db"
+    metals: brushed silver or pewter
+    woman:
+      who: woman in her early 40s, white, neutral-cool beige skin, ash-brown hair in a loose low bun, grey-green eyes
+      lips: dusty rose lip balm
+      wear:
+        - {c: Pink, hex: "#c499ae", item: "chunky cable-knit wool roll-neck jumper", face: true}
+        - {c: Navy, hex: "#3b4258", item: "waxed-cotton field jacket, hip length, worn open", face: true}
+        - {c: Grey, hex: "#82888e", item: "ribbed wool beanie", face: true}
+        - {c: Charcoal, hex: "#474d52", item: "straight-leg corduroy trousers, full length, tucked into the boots"}
+        - {c: Brown, hex: "#715548", item: "leather walking boots"}
+      alt: wears a dusty pink cable-knit roll-neck, a navy waxed jacket, a grey beanie, charcoal cords and brown walking boots
+    man:
+      who: man in his early 60s, white, cool-neutral skin, short silver-grey hair, soft grey-blue eyes, neat grey beard
+      wear:
+        - {c: Light Blue, hex: "#91abbf", item: "cotton Oxford button-down shirt, collar showing above the jumper", face: true}
+        - {c: Teal, hex: "#527e83", item: "lambswool crew-neck jumper", face: true}
+        - {c: Green, hex: "#4c7a5d", item: "quilted gilet, zipped half way", face: true}
+        - {c: Beige, hex: "#afa88c", item: "corduroy trousers, full length"}
+        - {c: Brown, hex: "#715548", item: "leather walking boots"}
+        - {c: Brushed steel, hex: "", item: "watch with a brushed steel case on a grey fabric strap"}
+      alt: wears a soft teal jumper over a light blue Oxford shirt, a sage green quilted gilet, beige cords and brown walking boots
+
+"twelve-season.soft autumn":
+  ready_aw: false
+  ready_ss: false
+  aw:
+    occasion: Office day in a creative workplace
+    backdrop: "#ebe4d6"
+    metals: brushed gold or bronze
+    woman:
+      who: woman in her early 30s, Middle Eastern (Lebanese), soft olive-golden skin, soft mid-brown wavy hair, hazel eyes
+      lips: soft terracotta-nude lipstick
+      wear:
+        - {c: Olive, hex: "#757c57", item: "fine-gauge merino crew-neck jumper, tucked in at the front", face: true}
+        - {c: Camel, hex: "#af967b", item: "high-waisted wide-leg wool trousers, full length"}
+        - {c: Brown, hex: "#69523e", item: "leather belt with a brushed-gold buckle"}
+        - {c: Brown, hex: "#69523e", item: "leather loafers"}
+        - {c: Brushed gold, hex: "", item: "small brushed-gold hoop earrings"}
+      alt: wears an olive merino jumper, camel wide-leg wool trousers, a brown leather belt and brown loafers
+    man:
+      who: man in his late 30s, white, warm neutral skin, soft golden-brown hair, warm hazel eyes, short beard
+      wear:
+        - {c: Cream, hex: "#ebe4d6", item: "cotton Oxford button-down shirt, collar showing above the jumper", face: true}
+        - {c: Teal, hex: "#4a7670", item: "merino crew-neck jumper", face: true}
+        - {c: Navy, hex: "#374458", item: "unstructured wool blazer, worn open", face: true}
+        - {c: Beige, hex: "#b4a58c", item: "wool-blend chinos, full length"}
+        - {c: Brown, hex: "#69523e", item: "suede desert boots"}
+        - {c: Brushed gold, hex: "", item: "watch with a brushed gold case on a brown leather strap"}
+      alt: wears a soft teal jumper over a cream Oxford shirt, a navy blazer, beige chinos and brown suede desert boots
+
+"twelve-season.warm autumn":
+  ready_aw: false
+  ready_ss: false
+  aw:
+    occasion: Sunday pub lunch in the country
+    backdrop: "#ece5d7"
+    metals: yellow gold
+    woman:
+      who: woman in her mid 30s, Indian, warm golden-brown skin, long dark-brown hair with warm chestnut glints, warm brown eyes
+      lips: warm brick lipstick
+      wear:
+        - {c: Mustard, hex: "#b28632", item: "cable-knit lambswool crew-neck jumper", face: true}
+        - {c: Brown, hex: "#5a3f1f", item: "suede shearling-lined jacket, hip length, worn open", face: true}
+        - {c: Navy, hex: "#1c2c46", item: "dark skinny jeans, full length"}
+        - {c: Brown, hex: "#5a3f1f", item: "flat leather knee-high riding boots worn over the jeans"}
+        - {c: Gold, hex: "", item: "slim yellow-gold chain bracelet"}
+      alt: wears a mustard cable-knit jumper, a brown suede shearling jacket, dark navy jeans and brown leather riding boots
+    man:
+      who: man in his late 40s, white Scottish, warm ivory skin with freckles, copper-red short hair and beard, warm brown eyes
+      wear:
+        - {c: Cream, hex: "#ece5d7", item: "cotton henley, buttons open at the neck", face: true}
+        - {c: Burgundy, hex: "#652d31", item: "chunky shawl-collar wool cardigan, buttoned", face: true}
+        - {c: Olive, hex: "#6e744f", item: "moleskin trousers, full length"}
+        - {c: Brown, hex: "#5a3f1f", item: "leather brogue boots"}
+        - {c: Gold, hex: "", item: "watch with a gold case on a brown leather strap"}
+      alt: wears a burgundy shawl-collar cardigan over a cream henley, olive moleskin trousers and brown brogue boots
+
+"twelve-season.deep autumn":
+  ready_aw: false
+  ready_ss: false
+  aw:
+    occasion: Dinner at a restaurant
+    backdrop: "#f5eee0"
+    metals: antique gold, bronze or copper
+    woman:
+      who: woman in her late 30s, Black British (West African heritage), deep warm brown skin, black hair in long braids, dark brown eyes
+      lips: deep warm brick-red lipstick
+      wear:
+        - {c: Burgundy, hex: "#591b21", item: "silk-velvet long-sleeved midi dress, round neck, hem mid-calf", face: true}
+        - {c: Camel, hex: "#967146", item: "wool coat, knee length, worn over the shoulders", face: true}
+        - {c: Brown, hex: "#4e2e08", item: "opaque 60-denier tights"}
+        - {c: Brown, hex: "#4e2e08", item: "leather knee-high boots with a block heel"}
+        - {c: Antique gold, hex: "", item: "antique-gold drop earrings"}
+      alt: wears a burgundy velvet midi dress, a camel coat over her shoulders, dark brown tights and dark brown leather knee-high boots
+    man:
+      who: man in his early 40s, Indian, deep warm brown skin, black hair, dark brown eyes, short black beard
+      wear:
+        - {c: Teal, hex: "#005753", item: "fine merino roll-neck jumper", face: true}
+        - {c: Charcoal, hex: "#393632", item: "wool suit, single-breasted jacket and matching trousers, full length", face: true}
+        - {c: Brown, hex: "#4e2e08", item: "polished leather Chelsea boots"}
+        - {c: Gold, hex: "", item: "watch with a gold case on a dark brown leather strap"}
+      alt: wears a deep teal merino roll-neck, a charcoal wool suit and dark brown leather Chelsea boots
+
+"twelve-season.deep winter":
+  ready_aw: false
+  ready_ss: false
+  aw:
+    occasion: Winter wedding guest, daytime ceremony
+    backdrop: "#eff5fc"
+    metals: silver, platinum or white gold
+    woman:
+      who: woman in her early 30s, Black British (Caribbean heritage), deep cool brown skin, short natural black hair, dark brown eyes
+      lips: deep berry lipstick
+      wear:
+        - {c: Red, hex: "#8d002d", item: "long-sleeved wool-crepe midi dress, round neck, self-fabric belt, hem mid-calf", face: true}
+        - {c: Black, hex: "#181a1e", item: "tailored wool coat, knee length, worn over the shoulders", face: true}
+        - {c: Black, hex: "#181a1e", item: "sheer 15-denier tights"}
+        - {c: Black, hex: "#181a1e", item: "suede court shoes with a mid block heel"}
+        - {c: Purple, hex: "#4b1180", item: "small satin clutch bag held in one hand"}
+        - {c: Silver, hex: "", item: "silver drop earrings"}
+      alt: wears a deep red long-sleeved midi dress, a black coat over her shoulders, sheer black tights and black suede court shoes, with a purple clutch
+    man:
+      who: man in his mid 30s, Korean, light-neutral skin, black short hair, dark brown eyes, clean-shaven
+      wear:
+        - {c: White, hex: "#eff5fc", item: "cotton poplin shirt with a point collar", face: true}
+        - {c: Burgundy, hex: "#5a1227", item: "plain silk tie", face: true}
+        - {c: Navy, hex: "#151e41", item: "wool two-piece suit, single-breasted jacket buttoned, trousers full length", face: true}
+        - {c: Black, hex: "#181a1e", item: "polished leather Oxford shoes"}
+        - {c: Silver, hex: "", item: "silver cufflinks and a silver steel watch"}
+      alt: wears a navy suit, a white shirt, a burgundy silk tie and black Oxford shoes
+
+"twelve-season.bright winter":
+  ready_aw: false
+  ready_ss: false
+  aw:
+    occasion: Weekend in the city
+    backdrop: "#f0f5fb"
+    metals: polished silver or white gold
+    woman:
+      who: woman in her late 20s, Chinese, light clear neutral-cool skin, glossy black straight hair to the shoulders, dark brown eyes
+      lips: true red lipstick
+      wear:
+        - {c: Blue, hex: "#175cb1", item: "cashmere roll-neck jumper", face: true}
+        - {c: Black, hex: "#191a1c", item: "tailored wool coat, knee length, worn open", face: true}
+        - {c: Black, hex: "#191a1c", item: "slim straight black jeans, full length"}
+        - {c: Black, hex: "#191a1c", item: "leather Chelsea boots"}
+        - {c: Red, hex: "#cf0046", item: "small leather crossbody bag"}
+        - {c: Silver, hex: "", item: "polished silver hoop earrings"}
+      alt: wears a bright blue cashmere roll-neck, a black wool coat, black jeans and black Chelsea boots, with a red crossbody bag
+    man:
+      who: man in his early 30s, white, light cool skin, black short hair, bright blue eyes, clean-shaven
+      wear:
+        - {c: Green, hex: "#007b38", item: "lambswool crew-neck jumper", face: true}
+        - {c: Charcoal, hex: "#33383d", item: "wool peacoat, worn open", face: true}
+        - {c: Navy, hex: "#19234f", item: "dark straight-leg jeans, full length"}
+        - {c: White, hex: "#f0f5fb", item: "minimal leather trainers with no logos"}
+        - {c: Silver, hex: "", item: "watch with a polished silver case on a black leather strap"}
+      alt: wears an emerald green crew-neck jumper, a charcoal peacoat, dark navy jeans and white leather trainers
+
+"twelve-season.cool winter":
+  ready_aw: false
+  ready_ss: false
+  aw:
+    occasion: Office day, formal business
+    backdrop: "#edf6ff"
+    metals: silver or platinum
+    woman:
+      who: woman in her mid 40s, white, porcelain cool skin, dark-brown almost black hair in a sleek low ponytail, cool grey-blue eyes
+      lips: true blue-red lipstick
+      wear:
+        - {c: White, hex: "#edf6ff", item: "silk crew-neck shell blouse", face: true}
+        - {c: Black, hex: "#161a21", item: "wool trouser suit, single-breasted blazer buttoned, straight trousers full length", face: true}
+        - {c: Black, hex: "#161a21", item: "leather pointed court shoes with a mid heel"}
+        - {c: Silver, hex: "", item: "silver geometric stud earrings and a slim silver watch"}
+      alt: wears a black wool trouser suit, a white silk blouse and black pointed court shoes
+    man:
+      who: man in his early 50s, Black British (Nigerian heritage), deep cool brown skin, very short black hair greying slightly, dark brown eyes, clean-shaven
+      wear:
+        - {c: Light Blue, hex: "#82bde6", item: "cotton poplin shirt with a point collar", face: true}
+        - {c: Purple, hex: "#4e2a9d", item: "plain silk tie", face: true}
+        - {c: Navy, hex: "#192349", item: "wool two-piece suit, single-breasted jacket buttoned, trousers full length", face: true}
+        - {c: Black, hex: "#161a21", item: "polished leather Oxford shoes"}
+        - {c: Silver, hex: "", item: "watch with a silver steel case on a black leather strap"}
+      alt: wears a navy suit, a light blue shirt, a purple silk tie and black Oxford shoes

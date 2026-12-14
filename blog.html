@@ -1,0 +1,79 @@
+---
+sitemap: false
+layout: none
+permalink: /blog/
+title: Blog
+description: Notes from Kroma on textile traditions, wardrobe cataloguing, and building a local-first app.
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog · Kroma</title>
+<meta name="description" content="{{ page.description }}">
+
+<link rel="canonical" href="https://kroma.fit/blog/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kroma">
+<meta property="og:title" content="Kroma blog">
+<meta property="og:description" content="{{ page.description }}">
+<meta property="og:url" content="https://kroma.fit/blog/">
+<meta property="og:image" content="https://kroma.fit/favicon.svg">
+
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<link rel="alternate" type="application/rss+xml" title="Kroma blog" href="/feed.xml">
+</head>
+<body class="doc">
+
+<header class="site">
+  <a class="brand" href="/">Kroma</a>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/blog/" class="active">Blog</a>
+    <a href="/privacy">Privacy</a>
+    <a href="/terms">Terms</a>
+  </nav>
+</header>
+
+<main class="prose">
+  <header class="blog-head">
+    <h1>Blog</h1>
+    <p class="lede">
+      Notes on textile traditions, wardrobe cataloguing, and what we're
+      building. <a href="/feed.xml">RSS</a>.
+    </p>
+  </header>
+
+  {%- comment -%}
+    Post list — newest first. Pulls title, date, excerpt from the
+    front-matter of each file in _posts/. Excerpt defaults to the
+    first paragraph; override with `excerpt:` in the post's
+    front-matter to be explicit.
+  {%- endcomment -%}
+  <ul class="post-list">
+    {% for post in site.posts %}
+    <li>
+      <article>
+        <p class="post-meta">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time>
+          {% if post.tags %}<span class="post-tags">{% for tag in post.tags %}<span class="post-tag">{{ tag }}</span>{% endfor %}</span>{% endif %}
+        </p>
+        <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
+        <p>{{ post.excerpt | strip_html | truncate: 240 }}</p>
+        <p><a class="post-readmore" href="{{ post.url }}">Read →</a></p>
+      </article>
+    </li>
+    {% endfor %}
+  </ul>
+</main>
+
+<footer class="site-ft">
+  <p>© {{ site.time | date: "%Y" }} Kroma. Local-first wardrobe tools.</p>
+  <p><a href="/">Home</a> · <a href="/blog/">Blog</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></p>
+  <p><a href="https://www.linkedin.com/company/kroma-fit/" rel="me noopener" target="_blank" aria-label="Kroma on LinkedIn">LinkedIn</a> &middot; <a href="https://x.com/kromafit" rel="me noopener" target="_blank" aria-label="Kroma on X">X</a> &middot; <a href="https://www.instagram.com/kroma.fit.app" rel="me noopener" target="_blank" aria-label="Kroma on Instagram">Instagram</a></p>
+</footer>
+
+</body>
+</html>
