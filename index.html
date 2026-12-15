@@ -131,134 +131,19 @@ i18n: home
       </div>
     </section>
 
-    <!-- Section divider: weft.  A macro shot of natural linen with a
-         single warm-brown thread woven horizontally — emphasises the
-         weft (the threads that travel across the loom).  Image is 300x300
-         WebP, rendered at ~120px CSS so it stays a divider not a photo
-         block; loading=lazy because all three sit below the fold. -->
-    <div class="divider">
-      <img src="/images/divider-weft.webp"
-           alt="Close-up of woven linen with a warm-brown horizontal thread running across the cream weft, emphasising the threads that travel side-to-side across the loom."
-           width="300" height="300"
-           loading="lazy" decoding="async">
-      <span class="divider-term">weft</span>
-    </div>
-
-    <!-- ────────── features ────────── -->
+    <!-- ────────── the problem ──────────
+         Same words as the app's first welcome card (onb.welcome.body in
+         wardrobe-app/src/locales/en.js). Change both together. -->
     <section>
-      <h2>What it does</h2>
-      <div class="features">
-
-        <div class="feature">
-          <h3>Find your colours</h3>
-          <p>Take a selfie and AI reads your colouring in three systems:
-          12-season Western, Korean Tonal and Wu Xing (Chinese). See the
-          exact shade of each colour that suits you, and fill your screen
-          with your best shade to hold against fabric in a shop. Ritu
-          (Indian) and Shikisai (Japanese) seasonal calendars show which of
-          your colours fit the time of year. Plus Kibbe, Kitchener essence
-          or proportion-based body analysis. Lighting can fool a single
-          photo, so share your colours for a second opinion, or load the
-          results from your colour analyst.</p>
-        </div>
-
-        <div class="feature">
-          <h3>Know what suits you before you buy</h3>
-          <p>Every garment you own, and everything on your wishlist, is
-          scored against your palette. See what works with your colouring,
-          spot near-duplicates of what you already have, and check the
-          cost before you spend.</p>
-        </div>
-
-        <div class="feature">
-          <h3>Outfits for the weather and your day</h3>
-          <p>Daily suggestions from your own clothes, for everyday, work,
-          smart or going out, for the weather you tap in or an opt-in
-          forecast for a city you type. Or build a look yourself: swipe
-          through each row, head to toe, and watch the fit score change,
-          with the reason whenever it drops. Save favourites to Loved
-          Looks, plan them on a calendar, and pack for trips with the
-          forecast for where you're going.</p>
-        </div>
-
-        <div class="feature">
-          <h3>Your wardrobe, catalogued</h3>
-          <p>Photograph each garment, front and back, and AI tags type,
-          colour and tone, pattern, weave and fabric where visible, across
-          180+ garment types from world dress traditions. Or start from
-          what you've bought: share a screenshot of an order confirmation,
-          or let the <a href="/order-extension/">kroma order extension</a>
-          for Chrome find the clothes in your order emails. Moving from
-          another app? Import a CSV. Snap your outfit and kroma logs what
-          you wore, for real cost-per-wear and stats on what you actually
-          wear.</p>
-        </div>
-
-        <div class="feature">
-          <h3>Bring your own AI</h3>
-          <p>Use your own key for Gemini or Mistral (both have a free
-          tier), Claude, OpenAI or OpenRouter, or point kroma at an Ollama server you run
-          yourself. Photos go straight from your phone to the
-          provider you chose, and kroma asks before the first one is
-          sent. We never see them.</p>
-        </div>
-
-        <div class="feature">
-          <h3>No accounts, no servers</h3>
-          <p>Open the app and start cataloguing — no sign-up, no email,
-          no profile waiting on someone else's database. Your wardrobe
-          stays private on your phone, and a backup file you keep in
-          Drive, Files or email moves it to your next phone. There's no server
-          we'd have to shut down to honour a deletion request, because
-          there's no server.</p>
-        </div>
-
+      <div class="opinion">
+        <p class="claim">A full wardrobe, and still nothing to wear?</p>
+        <p>
+          Most of us wear the same few pieces and still buy clothes that
+          don't quite work. kroma finds the colours and shapes that suit
+          you, then checks what you own and what you're thinking of buying
+          against them.
+        </p>
       </div>
-    </section>
-
-
-    <!-- ────────── free guides ──────────
-         Links the guide pages from the homepage, the site's strongest
-         page, so search engines find and index them sooner. -->
-    <section>
-      <h2>Free guides</h2>
-      <p class="muted">No sign-up, no email. Start with the quiz, then find your palette.</p>
-      <div class="features">
-        <a class="feature" href="/colour-analysis/">
-          <h3>Free colour analysis quiz</h3>
-          <p>What season am I? Ten questions in your browser, then your 12-season palette.</p>
-        </a>
-        <a class="feature" href="/colour-analysis/#seasons">
-          <h3>All 12 season palettes</h3>
-          <p>Best colours, neutrals, makeup, hair and metals for every season, from
-          <span class="nowrap">Light Spring</span> to <span class="nowrap">Deep Winter</span>.</p>
-        </a>
-        <a class="feature" href="/colour-analysis/indian-skin-tones/">
-          <h3>Colours for brown skin</h3>
-          <p>Indian, South Asian, dusky and deep skin tones, plus the six Indian seasons (Ritu) and their colours.</p>
-        </a>
-        <a class="feature" href="/colour-analysis/korean-personal-colour/">
-          <h3>Korean personal colour</h3>
-          <p>The eight types of 퍼스널 컬러 and the best colours for each.</p>
-        </a>
-        <a class="feature" href="/kibbe-body-types/">
-          <h3>Kibbe body types</h3>
-          <p>All ten types, from Dramatic to Romantic, with the fits and fabrics that suit them.</p>
-        </a>
-        <a class="feature" href="/glasses-for-face-shape/">
-          <h3>Glasses for your face shape</h3>
-          <p>The frame shapes and colours that suit oval, round, square, heart and other faces.</p>
-        </a>
-        <a class="feature" href="/laundry-symbols/">
-          <h3>Laundry symbols explained</h3>
-          <p>Every care label symbol and what it means, with UK and US differences.</p>
-        </a>
-        <a class="feature" href="/compare/">
-          <h3>Wardrobe apps compared</h3>
-          <p>kroma, Whering, Indyx, Acloset and Stylebook side by side.</p>
-        </a>
-      </div>
-      <p><a href="/guides/">All guides &rarr;</a></p>
     </section>
 
     <!-- ────────── screenshots ──────────
@@ -295,6 +180,96 @@ i18n: home
       </div>
     </section>
 
+    <!-- ────────── features ──────────
+         Six boxes, two or three sentences each. The full list lives on
+         /features/ (features.html); add new detail there, not here. -->
+    <section>
+      <h2>What it does</h2>
+      <div class="features">
+
+        <div class="feature">
+          <h3>Find your colours</h3>
+          <p>Take a selfie and AI reads your colouring in three systems: 12-season, Korean Tonal and Wu Xing. See your exact best shades, then fill your screen with one and hold it against fabric in a shop.</p>
+        </div>
+
+        <div class="feature">
+          <h3>Know what suits you before you buy</h3>
+          <p>Everything on your wishlist is scored against your palette and body type. See whether it's your shade, whether you already own something like it, and which items you might regret.</p>
+        </div>
+
+        <div class="feature">
+          <h3>Outfits for the weather and your day</h3>
+          <p>Get ideas from your own clothes. Or swipe a look together, head to toe, and watch the fit score change, with the reason when it drops.</p>
+        </div>
+
+        <div class="feature">
+          <h3>Wear more of what you own</h3>
+          <p>Find your forgotten pieces, see your real cost per wear, and learn which new pieces would unlock more outfits.</p>
+        </div>
+
+        <div class="feature">
+          <h3>Add your clothes without the typing</h3>
+          <p>Photograph a garment and AI tags it, across 180+ garment types from world dress traditions. Or import from an order screenshot, your Gmail order emails or a CSV.</p>
+        </div>
+
+        <div class="feature">
+          <h3>Free, with your own AI key</h3>
+          <p>No subscription and no ads. Gemini and Mistral both have a free tier, and a Gemini key needs no card. Prefer not to use AI? Enter everything by hand.</p>
+        </div>
+
+      </div>
+      <p><a href="/features/">See every feature &rarr;</a></p>
+    </section>
+
+    <!-- Section divider: weft.  A macro shot of natural linen with a
+         single warm-brown thread woven horizontally — emphasises the
+         weft (the threads that travel across the loom).  Image is 300x300
+         WebP, rendered at ~120px CSS so it stays a divider not a photo
+         block; loading=lazy because all three sit below the fold. -->
+    <div class="divider">
+      <img src="/images/divider-weft.webp"
+           alt="Close-up of woven linen with a warm-brown horizontal thread running across the cream weft, emphasising the threads that travel side-to-side across the loom."
+           width="300" height="300"
+           loading="lazy" decoding="async">
+      <span class="divider-term">weft</span>
+    </div>
+
+    <!-- ────────── free guides ──────────
+         Links the guide pages from the homepage, the site's strongest
+         page, so search engines find and index them sooner. -->
+    <section>
+      <h2>Free guides</h2>
+      <p class="muted">No sign-up, no email. Start with the quiz, then find your palette.</p>
+      <div class="features">
+        <a class="feature" href="/colour-analysis/">
+          <h3>Free colour analysis quiz</h3>
+          <p>What season am I? Ten questions in your browser, then your 12-season palette.</p>
+        </a>
+        <a class="feature" href="/colour-analysis/#seasons">
+          <h3>All 12 season palettes</h3>
+          <p>Best colours, neutrals, makeup, hair and metals for every season, from
+          <span class="nowrap">Light Spring</span> to <span class="nowrap">Deep Winter</span>.</p>
+        </a>
+        <a class="feature" href="/colour-analysis/indian-skin-tones/">
+          <h3>Colours for brown skin</h3>
+          <p>Indian, South Asian, dusky and deep skin tones, plus the six Indian seasons (Ritu) and their colours.</p>
+        </a>
+        <a class="feature" href="/colour-analysis/korean-personal-colour/">
+          <h3>Korean personal colour</h3>
+          <p>The eight types of 퍼스널 컬러 and the best colours for each.</p>
+        </a>
+        <a class="feature" href="/kibbe-body-types/">
+          <h3>Kibbe body types</h3>
+          <p>All ten types, from Dramatic to Romantic, with the fits and fabrics that suit them.</p>
+        </a>
+        <a class="feature" href="/compare/">
+          <h3>Wardrobe apps compared</h3>
+          <p>kroma, Whering, Indyx, Acloset and Stylebook side by side.</p>
+        </a>
+      </div>
+      <p><a href="/guides/">All guides &rarr;</a></p>
+    </section>
+
     <!-- Section divider: warp.  Same fabric, same shoot, vertical
          threads emphasised — the warp threads that are stretched
          lengthwise on the loom. -->
@@ -328,10 +303,8 @@ i18n: home
           and textile traditions, each credited honestly.
         </p>
         <p>
-          If we got something wrong, especially about your community's
-          tradition, there's a button inside every info modal that
-          opens a pre-filled email straight to us. We'd rather hear
-          from you and fix it than guess.
+          Know better about your community's tradition? Every story has a
+          link to tell us, and we'd rather fix it than guess.
         </p>
       </div>
     </section>
@@ -347,22 +320,18 @@ i18n: home
       <span class="divider-term">selvedge</span>
     </div>
 
-    <!-- ────────── privacy explainer ────────── -->
+    <!-- ────────── privacy, in short ────────── -->
     <section>
-      <h2>How the privacy piece actually works</h2>
+      <h2>No account. No kroma server.</h2>
       <p>
-        kroma does not run a backend. Your wardrobe data lives on your
-        phone. The app has no accounts, no analytics, no advertising IDs,
-        no crash reporters. The few places data <em>can</em> leave your
-        device — the AI provider you chose, the weather service you
-        opted in to, a product page you shared into the app — are
-        listed exhaustively in the
-        <a href="/privacy/">privacy policy</a>.
+        Your wardrobe lives on your phone, not in our cloud. If you use AI,
+        photos go straight to the provider you choose, using your own key,
+        and kroma asks before the first one is sent.
       </p>
       <p>
-        That's not a marketing position. It's the architecture. There's
-        no server we'd have to shut down to honour a deletion request,
-        because there's no server.
+        That's not a marketing position. It's the architecture. The
+        <a href="/privacy/">privacy policy</a> lists every case where data
+        can leave your phone.
       </p>
     </section>
 
@@ -382,6 +351,7 @@ i18n: home
   <footer class="site">
     <span>kroma — made with care</span>
     <span>
+      <a href="/features/">Features</a> &middot;
       <a href="/guides/">Guides</a> &middot;
       <a href="/compare/">Compare apps</a> &middot;
       <a href="/privacy/">Privacy</a> &middot;
