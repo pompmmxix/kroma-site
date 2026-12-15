@@ -66,7 +66,7 @@ app_links:
 beta_links:
   android: "https://play.google.com/store/apps/details?id=fit.kroma.app"
   ios: "https://testflight.apple.com/join/YhzcX99Y"
-  android_countries: "China, Ecuador, France, India, Japan, Oman, South Korea, Spain, the United Kingdom and the United States"
+  android_countries: "178 countries and regions"
 
 # ───────── Website analytics ─────────
 # Umami Cloud (cookieless). Paste the Website ID from cloud.umami.is
