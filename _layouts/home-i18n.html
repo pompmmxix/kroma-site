@@ -3,7 +3,9 @@
   layout home-i18n, lang, i18n: home) and its text in _data/home/<code>.json.
   Structure mirrors the English index.html: when that page changes, update
   this layout and the data files together.
-  Guides, privacy and terms are English-only for now and are labelled so.
+  problem_p is the app's welcome text (onb.welcome.body in
+  wardrobe-app/src/locales/<code>.js): change both together.
+  Guides, features, privacy and terms are English-only for now and are labelled so.
 {%- endcomment -%}
 {%- assign t = site.data.home[page.lang] -%}
 {%- assign lang = site.data.languages | where: "code", page.lang | first -%}
@@ -62,6 +64,20 @@
       <div class="hero-content">
         <h1>{{ t.hero_h1 }}</h1>
         <p class="lede">{{ t.hero_lede }}</p>
+        {%- if site.beta_links.android != "" or site.beta_links.ios != "" %}
+        <div class="test-cta hero-cta">
+          <p class="cta-lead">{{ t.cta_lead }}</p>
+          <p class="cta-row">
+            {%- if site.beta_links.android and site.beta_links.android != "" %}
+            <a class="cta-btn" href="{{ site.beta_links.android }}" rel="noopener" target="_blank" data-umami-event="cta-android-hero" data-umami-event-page="{{ page.url }}">Android</a>
+            {%- endif %}
+            {%- if site.beta_links.ios and site.beta_links.ios != "" %}
+            <a class="cta-btn" href="{{ site.beta_links.ios }}" rel="noopener" target="_blank" data-umami-event="cta-ios-hero" data-umami-event-page="{{ page.url }}">iPhone</a>
+            {%- endif %}
+          </p>
+          <p class="cta-note">{{ t.cta_note }}</p>
+        </div>
+        {%- endif %}
         {%- if t.hero_trust %}
         <p class="hero-trust">{{ t.hero_trust }}</p>
         {%- endif %}
@@ -71,10 +87,24 @@
       </div>
     </section>
 
-    <div class="divider">
-      <img src="/images/divider-weft.webp" alt="{{ t.divider_weft_alt | escape }}" width="300" height="300" loading="lazy" decoding="async">
-      <span class="divider-term">{{ t.divider_weft }}</span>
-    </div>
+    <section>
+      <div class="opinion">
+        <p class="claim">{{ t.problem_claim }}</p>
+        <p>{{ t.problem_p }}</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>{{ t.screens_h2 }}</h2>
+      <div class="screens" tabindex="0" role="region" aria-label="{{ t.screens_aria | escape }}">
+        {%- assign shots = "1-wardrobe,2-outfits,3-analysis,4-wishlist,5-colours,6-story" | split: "," -%}
+        {%- for s in shots %}
+        <figure>
+          <img src="/images/screens/{{ page.lang }}/{{ s }}.webp" width="540" height="960" loading="lazy" decoding="async" alt="{{ t.screens_alt[forloop.index0] | escape }}">
+        </figure>
+        {%- endfor %}
+      </div>
+    </section>
 
     <section>
       <h2>{{ t.features_h2 }}</h2>
@@ -86,7 +116,13 @@
         </div>
         {%- endfor %}
       </div>
+      <p><a href="/features/" hreflang="en">{{ t.features_link }}</a></p>
     </section>
+
+    <div class="divider">
+      <img src="/images/divider-weft.webp" alt="{{ t.divider_weft_alt | escape }}" width="300" height="300" loading="lazy" decoding="async">
+      <span class="divider-term">{{ t.divider_weft }}</span>
+    </div>
 
     <section>
       <h2>{{ t.guides_h2 }}</h2>
@@ -106,18 +142,6 @@
         {%- endfor %}
       </div>
       <p><a href="/guides/" hreflang="en">{{ t.guides_all }}</a></p>
-    </section>
-
-    <section>
-      <h2>{{ t.screens_h2 }}</h2>
-      <div class="screens" tabindex="0" role="region" aria-label="{{ t.screens_aria | escape }}">
-        {%- assign shots = "1-wardrobe,2-outfits,3-analysis,4-wishlist,5-colours,6-story" | split: "," -%}
-        {%- for s in shots %}
-        <figure>
-          <img src="/images/screens/{{ page.lang }}/{{ s }}.webp" width="540" height="960" loading="lazy" decoding="async" alt="{{ t.screens_alt[forloop.index0] | escape }}">
-        </figure>
-        {%- endfor %}
-      </div>
     </section>
 
     <div class="divider">
@@ -155,6 +179,19 @@
       {%- if site.app_links.android != "" and site.app_links.android %}
       <div class="app-buttons"><a class="app-btn" href="{{ site.app_links.android }}" rel="noopener"><span class="app-btn-small">Android</span><span class="app-btn-big">Google Play</span></a></div>
       {%- else %}
+      {%- if site.beta_links.android != "" or site.beta_links.ios != "" %}
+      <div class="test-cta hero-cta">
+        <p class="cta-row">
+          {%- if site.beta_links.android and site.beta_links.android != "" %}
+          <a class="cta-btn" href="{{ site.beta_links.android }}" rel="noopener" target="_blank" data-umami-event="cta-android-footer" data-umami-event-page="{{ page.url }}">Android</a>
+          {%- endif %}
+          {%- if site.beta_links.ios and site.beta_links.ios != "" %}
+          <a class="cta-btn" href="{{ site.beta_links.ios }}" rel="noopener" target="_blank" data-umami-event="cta-ios-footer" data-umami-event-page="{{ page.url }}">iPhone</a>
+          {%- endif %}
+        </p>
+        <p class="cta-note">{{ t.cta_note }}</p>
+      </div>
+      {%- endif %}
       <p><a href="/app/" hreflang="en">{{ t.beta_cta | default: "Join the beta test →" }}</a></p>
       {%- endif %}
     </section>

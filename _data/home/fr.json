@@ -7,7 +7,11 @@
  "hero_h1": "Trouvez vos couleurs. Habillez-vous mieux avec ce que vous avez.",
  "hero_lede": "kroma analyse votre colorimétrie à partir d'un selfie, note les vêtements que vous avez et ceux que vous convoitez selon votre palette, et vous propose des tenues adaptées à la météo et à votre journée.",
  "hero_trust": "Sans compte. L’app ne vous piste pas. Votre garde-robe reste sur votre téléphone.",
+ "cta_lead": "Obtenez votre palette personnalisée dans kroma",
+ "cta_note": "Bêta gratuite · Sans compte",
  "hero_alt": "L'onglet Garde-robe de kroma : une grille de vêtements — un foulard cachemire terracotta, une jupe à pois moutarde, un jean noir et un sweat bordeaux — chacun avec son score, son prix et son nombre de ports.",
+ "problem_claim": "Une garde-robe pleine, et rien à vous mettre ?",
+ "problem_p": "La plupart d'entre nous portent toujours les mêmes quelques pièces et achètent pourtant des vêtements qui ne vont pas vraiment. kroma trouve les couleurs et les formes qui vous vont, puis y compare ce que vous possédez et ce que vous pensez acheter.",
  "divider_weft": "trame",
  "divider_weft_alt": "Gros plan de lin tissé avec un fil brun chaud qui traverse horizontalement la trame crème.",
  "divider_warp": "chaîne",
@@ -18,29 +22,30 @@
  "features": [
   {
    "h": "Trouvez vos couleurs",
-   "p": "Prenez un selfie et l'IA analyse votre colorimétrie selon trois systèmes : 12 saisons occidental, Tonal coréen et Wu Xing (chinois). Voyez la nuance exacte de chaque couleur qui vous va, et affichez votre meilleure nuance en plein écran pour la comparer au tissu en magasin. Les calendriers de saison Ritu (Inde) et Shikisai (Japon) montrent quelles couleurs vous vont selon la période de l'année. Plus l'analyse morphologique Kibbe, par essences de Kitchener ou par proportions. La lumière peut tromper une seule photo : partagez vos couleurs pour un deuxième avis, ou chargez les résultats de votre conseillère en couleurs."
+   "p": "Prenez un selfie et l'IA analyse votre colorimétrie selon trois systèmes : 12 saisons, Tonal coréen et Wu Xing. Voyez les nuances exactes qui vous vont le mieux, puis affichez-en une en plein écran pour la comparer au tissu en magasin."
   },
   {
    "h": "Sachez ce qui vous va avant d'acheter",
-   "p": "Chaque vêtement de votre garde-robe et tout ce qui figure sur votre liste d'envies reçoit une note selon votre palette. Voyez ce qui vous va, repérez les quasi-doublons de ce que vous avez déjà et gardez un œil sur la dépense avant d'acheter."
+   "p": "Tout ce qui figure sur votre liste d'envies est noté selon votre palette et votre morphologie. Voyez si c'est votre nuance, si vous avez déjà une pièce semblable et ce que vous pourriez regretter."
   },
   {
    "h": "Des tenues pour la météo et votre journée",
-   "p": "Des suggestions quotidiennes avec vos propres vêtements : au quotidien, au travail, en tenue habillée ou pour sortir, selon la météo que vous indiquez ou une prévision pour la ville de votre choix. Ou composez votre tenue : faites défiler chaque rangée, de la tête aux pieds, et regardez le score évoluer, avec la raison quand il baisse. Enregistrez vos tenues préférées, planifiez-les dans le calendrier et préparez vos valises avec la météo de votre destination."
+   "p": "Recevez des idées avec vos propres vêtements. Ou composez votre tenue, de la tête aux pieds, et regardez le score évoluer, avec la raison quand il baisse."
   },
   {
-   "h": "Votre garde-robe, cataloguée",
-   "p": "Photographiez chaque vêtement, devant et dos, et l'IA note le type, la couleur et sa nuance, le motif, le tissage et la matière quand ils sont visibles : plus de 180 types de vêtements issus des traditions du monde entier. Ou partez de vos achats : partagez une capture de confirmation de commande. Vous venez d'une autre appli ? Importez un CSV. Photographiez votre tenue et kroma note ce que vous portez : un vrai coût par port et des statistiques sur ce que vous portez vraiment."
+   "h": "Portez davantage ce que vous avez",
+   "p": "Retrouvez vos pièces oubliées, voyez votre vrai coût par port et découvrez quelles nouvelles pièces vous ouvriraient plus de tenues."
   },
   {
-   "h": "Votre propre IA",
-   "p": "Utilisez votre clé Gemini ou Mistral (tous deux avec une offre gratuite), Claude, OpenAI ou OpenRouter, ou un serveur Ollama à vous. Les photos vont directement de votre téléphone au fournisseur choisi, et kroma vous demande avant d'envoyer la première. Nous ne les voyons jamais."
+   "h": "Ajoutez vos vêtements sans les saisir",
+   "p": "Photographiez un vêtement et l'IA l'étiquette, parmi plus de 180 types de vêtements issus des traditions du monde entier. Ou importez-les depuis une capture de commande ou un CSV."
   },
   {
-   "h": "Ni compte, ni serveur",
-   "p": "Ouvrez l'appli et commencez : pas d'inscription, pas d'e-mail, pas de profil dans la base de données de quelqu'un d'autre. Votre garde-robe est stockée en privé sur votre téléphone, et un fichier de sauvegarde que vous gardez dans Drive, Fichiers ou vos e-mails la transfère sur votre prochain téléphone. Pas de serveur à éteindre pour effacer vos données, puisqu'il n'y a pas de serveur."
+   "h": "Gratuit, avec votre propre clé IA",
+   "p": "Ni abonnement, ni publicité. Gemini et Mistral ont tous deux une offre gratuite, et la clé Gemini ne demande pas de carte bancaire. Vous préférez vous passer d'IA ? Saisissez tout à la main."
   }
  ],
+ "features_link": "Voir toutes les fonctions (en anglais) →",
  "guides_h2": "Guides gratuits",
  "guides_lede": "Sans inscription ni e-mail. Le guide en français vient d'abord ; les autres sont pour l'instant en anglais.",
  "local_pages": [
@@ -68,16 +73,6 @@
    "p": "Les dix types, de Dramatic à Romantic, avec les coupes et matières qui leur vont."
   },
   {
-   "href": "/glasses-for-face-shape/",
-   "h": "Lunettes selon la forme du visage",
-   "p": "Les montures et couleurs qui vont à chaque forme de visage."
-  },
-  {
-   "href": "/laundry-symbols/",
-   "h": "Symboles d'entretien",
-   "p": "Chaque symbole de l'étiquette et sa signification."
-  },
-  {
    "href": "/compare/",
    "h": "Applis de garde-robe comparées",
    "p": "kroma, Whering, Indyx, Acloset et Stylebook côte à côte."
@@ -91,7 +86,7 @@
   "Des idées de tenues à partir de ce que vous portez vraiment, avec la météo du jour.",
   "Ce que vous portez et ce que ça coûte : coût par port, pièces oubliées et accord avec votre palette.",
   "Avant d'acheter : dépenses prévues, score moyen et doublons dans la liste d'envies.",
-  "Vos couleurs dans cinq traditions, avec une histoire de couleur Automne Chaud.",
+  "Vos couleurs, de trois façons : 12 saisons, Tonal coréen et Wu Xing, avec une histoire de couleur Automne Chaud.",
   "La vraie histoire de vos vêtements : la fiche du motif paisley et son origine indienne."
  ],
  "attr_h2": "D'où viennent vraiment vos vêtements",
@@ -99,12 +94,12 @@
  "attr_paras": [
   "Le motif en goutte — <em>boteh, ambi, kairi</em> — vient du sous-continent indien et a atteint sa forme la plus raffinée dans les châles du Cachemire de l'époque moghole. Son nom anglais vient des filatures écossaises du XIXe siècle qui en ont produit des copies bon marché en masse. kroma raconte cette histoire, et bien d'autres, dans l'appli.",
   "Touchez un motif, une couleur ou une matière sur un vêtement et son attribution s'ouvre : d'où il vient vraiment, comment il a voyagé, ce que son nom raconte. Indigo, soie Banarasi, tissu Kuba, Tatreez, Bandhani, Phulkari, Huipil, Mola, Kente, Aran, Sashiko : plus de 70 motifs et traditions textiles, chacun crédité honnêtement.",
-  "Si nous nous sommes trompés, surtout sur la tradition de votre communauté, chaque fiche a un bouton qui ouvre un e-mail prérempli pour nous écrire. Nous préférons vous entendre et corriger plutôt que deviner."
+  "Vous connaissez mieux la tradition de votre communauté ? Chaque fiche a un lien pour nous le dire. Nous préférons corriger plutôt que deviner."
  ],
- "privacy_h2": "Comment la confidentialité fonctionne vraiment",
+ "privacy_h2": "Pas de compte. Pas de serveur kroma.",
  "privacy_paras": [
-  "kroma n'a pas de serveur. Les données de votre garde-robe restent sur votre téléphone. Pas de compte, pas de statistiques, pas d'identifiant publicitaire, pas de rapport de plantage. Les rares endroits où vos données <em>peuvent</em> aller — le fournisseur d'IA choisi, le service météo activé, une page produit que vous partagez avec l'appli — sont tous listés dans la <a href=\"/privacy/\" hreflang=\"en\">politique de confidentialité</a> (en anglais).",
-  "Ce n'est pas un argument marketing. C'est l'architecture. Il n'y a pas de serveur à éteindre pour honorer une demande de suppression, puisqu'il n'y a pas de serveur."
+  "Votre garde-robe vit sur votre téléphone, pas dans notre cloud. Si vous utilisez l'IA, les photos vont directement au fournisseur que vous choisissez, avec votre propre clé, et kroma vous demande avant d'envoyer la première.",
+  "Ce n'est pas un argument marketing. C'est l'architecture. La <a href=\"/privacy/\" hreflang=\"en\">politique de confidentialité</a> (en anglais) liste tous les cas où des données peuvent quitter votre téléphone."
  ],
  "getapp_h2": "Obtenir l'appli",
  "getapp_p": "kroma est en bêta sur Android et iPhone, déjà en français. Essayez-la avant le lancement et aidez-nous à la façonner.",

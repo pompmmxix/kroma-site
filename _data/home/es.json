@@ -7,7 +7,11 @@
  "hero_h1": "Descubre tus colores. Vístete mejor con lo que ya tienes.",
  "hero_lede": "kroma analiza tu colorimetría a partir de un selfie, puntúa la ropa que tienes y la que quieres según tu paleta, y te sugiere looks para el tiempo que hace y tu día.",
  "hero_trust": "Sin cuenta. La app no te rastrea. Tu armario se queda en tu móvil.",
+ "cta_lead": "Consigue tu paleta personalizada en kroma",
+ "cta_note": "Beta gratis · Sin cuenta",
  "hero_alt": "La pestaña Armario de kroma: una cuadrícula de prendas — un pañuelo de cachemir terracota, una falda de lunares mostaza, unos vaqueros negros y una sudadera burdeos — cada una con su puntuación, precio y número de usos.",
+ "problem_claim": "¿El armario lleno y nada que ponerte?",
+ "problem_p": "La mayoría llevamos siempre las mismas pocas prendas y aun así compramos ropa que no acaba de funcionar. kroma encuentra los colores y las formas que te favorecen y compara con ellos lo que tienes y lo que piensas comprar.",
  "divider_weft": "trama",
  "divider_weft_alt": "Primer plano de lino tejido con un hilo marrón cálido que cruza en horizontal la trama crema.",
  "divider_warp": "urdimbre",
@@ -18,29 +22,30 @@
  "features": [
   {
    "h": "Descubre tus colores",
-   "p": "Hazte un selfie y la IA analiza tu colorimetría en tres sistemas: 12 estaciones occidental, Tonal coreano y Wu Xing (chino). Mira el tono exacto de cada color que te favorece y pon tu mejor tono a pantalla completa para acercarlo a la tela en la tienda. Los calendarios de temporada Ritu (India) y Shikisai (Japón) muestran qué colores tuyos van con la época del año. Además, análisis corporal Kibbe, por esencias de Kitchener o por proporciones. La luz puede engañar a una sola foto: comparte tus colores para pedir una segunda opinión o carga los resultados de tu asesora de color."
+   "p": "Hazte un selfie y la IA analiza tu colorimetría en tres sistemas: 12 estaciones, Tonal coreano y Wu Xing. Mira los tonos exactos que mejor te quedan, pon uno a pantalla completa y acércalo a la tela en la tienda."
   },
   {
    "h": "Sabe qué te queda antes de comprar",
-   "p": "Cada prenda de tu armario y todo lo de tu lista de deseos se puntúa según tu paleta. Mira qué te favorece, detecta prendas casi iguales a las que ya tienes y controla el gasto antes de comprar."
+   "p": "Todo lo de tu lista de deseos se puntúa según tu paleta y tu tipo de cuerpo. Mira si es tu tono, si ya tienes algo parecido y de qué prendas podrías arrepentirte."
   },
   {
    "h": "Looks para el tiempo y tu día",
-   "p": "Sugerencias diarias con tu propia ropa: para el día a día, el trabajo, ocasiones elegantes o salir, según el tiempo que marques o una previsión para la ciudad que escribas. O crea tú el look: desliza fila a fila, de la cabeza a los pies, y mira cómo cambia la puntuación, con el motivo cuando baja. Guarda tus looks favoritos, planéalos en el calendario y haz la maleta con la previsión de tu destino."
+   "p": "Recibe ideas con tu propia ropa. O crea tú el look: desliza de la cabeza a los pies y mira cómo cambia la puntuación, con el motivo cuando baja."
   },
   {
-   "h": "Tu armario, catalogado",
-   "p": "Haz una foto a cada prenda, por delante y por detrás, y la IA etiqueta tipo, color y tono, estampado, tejido y material cuando se ven: más de 180 tipos de prenda de tradiciones de todo el mundo. O empieza por lo que has comprado: comparte una captura de la confirmación del pedido. ¿Vienes de otra app? Importa un CSV. Haz una foto a tu look y kroma registra lo que llevas: coste por uso real y estadísticas de lo que de verdad te pones."
+   "h": "Ponte más lo que ya tienes",
+   "p": "Encuentra tus prendas olvidadas, mira tu coste por uso real y descubre qué prendas nuevas te abrirían más looks."
   },
   {
-   "h": "Usa tu propia IA",
-   "p": "Usa tu clave de Gemini o Mistral (ambos con nivel gratuito), Claude, OpenAI u OpenRouter, o un servidor Ollama propio. Las fotos van directamente de tu móvil al proveedor que elijas, y kroma te pregunta antes de enviar la primera. Nosotros nunca las vemos."
+   "h": "Añade tu ropa sin teclear",
+   "p": "Haz una foto a una prenda y la IA la etiqueta, entre más de 180 tipos de prenda de tradiciones de todo el mundo. O impórtala desde una captura de tu pedido o un CSV."
   },
   {
-   "h": "Sin cuentas ni servidores",
-   "p": "Abre la app y empieza a catalogar: sin registro, sin correo, sin un perfil esperando en la base de datos de otro. Tu armario se guarda de forma privada en tu móvil, y un archivo de copia que guardas en Drive, Archivos o el correo lo lleva a tu próximo móvil. No hay servidor que apagar para borrar tus datos, porque no hay servidor."
+   "h": "Gratis, con tu propia clave de IA",
+   "p": "Sin suscripción ni anuncios. Gemini y Mistral tienen un nivel gratuito, y la clave de Gemini no pide tarjeta. ¿Prefieres no usar IA? Introduce todo a mano."
   }
  ],
+ "features_link": "Ver todas las funciones (en inglés) →",
  "guides_h2": "Guías gratuitas",
  "guides_lede": "Sin registro ni correo. La guía en español está primero; el resto de guías, por ahora, están en inglés.",
  "local_pages": [
@@ -68,16 +73,6 @@
    "p": "Los diez tipos, de Dramatic a Romantic, con los cortes y tejidos que les favorecen."
   },
   {
-   "href": "/glasses-for-face-shape/",
-   "h": "Gafas según tu forma de cara",
-   "p": "Las monturas y colores que favorecen a cada forma de rostro."
-  },
-  {
-   "href": "/laundry-symbols/",
-   "h": "Símbolos de lavado",
-   "p": "Cada símbolo de la etiqueta y lo que significa."
-  },
-  {
    "href": "/compare/",
    "h": "Apps de armario comparadas",
    "p": "kroma, Whering, Indyx, Acloset y Stylebook, frente a frente."
@@ -91,7 +86,7 @@
   "Ideas de looks a partir de lo que de verdad te pones, con el tiempo de hoy.",
   "Lo que usas y lo que cuesta: coste por uso, prendas olvidadas y armonía con tu paleta.",
   "Antes de comprar: gasto previsto, puntuación media y duplicados en la lista de deseos.",
-  "Tus colores en cinco tradiciones, con una historia de color Otoño Cálido.",
+  "Tus colores, de tres formas: 12 estaciones, Tonal coreano y Wu Xing, con una historia de color Otoño Cálido.",
   "La historia real de tu ropa: la ficha del paisley con su origen indio."
  ],
  "attr_h2": "De dónde viene de verdad tu ropa",
@@ -99,12 +94,12 @@
  "attr_paras": [
   "El motivo de lágrima — <em>boteh, ambi, kairi</em> — viene del subcontinente indio y alcanzó su forma más refinada en los chales de Cachemira de la época mogol. Su nombre en inglés se debe a que las fábricas escocesas del siglo XIX produjeron copias baratas en masa. kroma cuenta esa historia, y muchas más, dentro de la app.",
   "Toca cualquier estampado, color o tejido de una prenda y se abre su atribución: dónde se originó, cómo viajó y qué cuenta en realidad su nombre. Índigo, seda Banarasi, tela Kuba, Tatreez, Bandhani, Phulkari, Huipil, Mola, Kente, Aran, Sashiko: más de 70 estampados y tradiciones textiles, cada uno reconocido con honestidad.",
-  "Si nos hemos equivocado, sobre todo con la tradición de tu comunidad, cada ficha tiene un botón que abre un correo ya rellenado para escribirnos. Preferimos escucharte y corregirlo que adivinar."
+  "¿Conoces mejor la tradición de tu comunidad? Cada ficha tiene un enlace para contárnoslo. Preferimos corregirlo que adivinar."
  ],
- "privacy_h2": "Cómo funciona la privacidad de verdad",
+ "privacy_h2": "Sin cuenta. Sin servidor de kroma.",
  "privacy_paras": [
-  "kroma no tiene servidor. Los datos de tu armario viven en tu móvil. No hay cuentas, ni analíticas, ni identificadores publicitarios, ni informes de errores. Los pocos sitios a los que <em>pueden</em> salir tus datos — el proveedor de IA que elijas, el servicio meteorológico que actives, una página de producto que compartas con la app — están todos en la <a href=\"/privacy/\" hreflang=\"en\">política de privacidad</a> (en inglés).",
-  "No es una postura de marketing. Es la arquitectura. No hay servidor que apagar para atender una solicitud de borrado, porque no hay servidor."
+  "Tu armario vive en tu móvil, no en nuestra nube. Si usas IA, las fotos van directamente al proveedor que elijas, con tu propia clave, y kroma te pregunta antes de enviar la primera.",
+  "No es una postura de marketing. Es la arquitectura. La <a href=\"/privacy/\" hreflang=\"en\">política de privacidad</a> (en inglés) enumera todos los casos en los que pueden salir datos de tu móvil."
  ],
  "getapp_h2": "Consigue la app",
  "getapp_p": "kroma está en beta en Android y iPhone, ya en español. Pruébala antes del lanzamiento y ayúdanos a mejorarla.",
