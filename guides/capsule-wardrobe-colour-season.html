@@ -1,0 +1,138 @@
+---
+layout: guide
+permalink: /guides/capsule-wardrobe-colour-season/
+title: 'How to Build a Capsule Wardrobe by Colour Season'
+short_title: Capsule wardrobe by colour season
+description: 'How to build a capsule wardrobe around your colour (color) season: a simple formula, five steps, and a sample 20-piece Deep Autumn capsule with outfits.'
+image: /images/og-image.jpg
+kicker: kroma guides
+heading: How to build a capsule wardrobe around your colour season
+lede: "kroma scores the clothes you already own against your colour season, so you can start a capsule from your own wardrobe instead of a shopping list. This guide gives you a simple formula, five steps and a sample Deep Autumn capsule to show how it works."
+breadcrumbs:
+- name: Guides
+  url: /guides/
+palette: twelve-season.deep autumn
+capsule:
+- {type: Tops, item: shirt, colour: Cream}
+- {type: Tops, item: fine knit, colour: Beige}
+- {type: Tops, item: T-shirt, colour: Navy}
+- {type: Tops, item: jumper, colour: Burgundy}
+- {type: Tops, item: fine knit, colour: Teal}
+- {type: Tops, item: shirt, colour: Olive}
+- {type: Tops, item: T-shirt, colour: Mustard}
+- {type: Tops, item: long-sleeved top, colour: Red}
+- {type: Bottoms, item: jeans, colour: Navy}
+- {type: Bottoms, item: tailored trousers, colour: Charcoal}
+- {type: Bottoms, item: chinos or a skirt, colour: Camel}
+- {type: Bottoms, item: cords, colour: Brown}
+- {type: Layers, item: blazer, colour: Navy}
+- {type: Layers, item: chunky cardigan, colour: Cream}
+- {type: Layers, item: overshirt, colour: Olive}
+- {type: Coats, item: wool coat, colour: Camel}
+- {type: Coats, item: raincoat, colour: Charcoal}
+- {type: Shoes, item: trainers, colour: Cream}
+- {type: Shoes, item: leather boots, colour: Brown}
+- {type: Shoes, item: loafers, colour: Burgundy}
+outfits:
+- {name: Work, img: work, text: 'Cream shirt, charcoal trousers, navy blazer, burgundy loafers'}
+- {name: Weekend, img: weekend, text: 'Mustard T-shirt, navy jeans, olive overshirt, cream trainers'}
+- {name: Cold day, img: cold-day, text: 'Burgundy jumper, brown cords, camel coat, brown boots'}
+- {name: Dinner, img: dinner, text: 'Teal knit, charcoal trousers, brown boots'}
+- {name: Rainy day, img: rainy-day, text: 'Red top, navy jeans, charcoal raincoat, brown boots'}
+related:
+- name: Free colour analysis quiz
+  url: /colour-analysis/
+- name: Deep Autumn colour palette
+  url: /colour-analysis/deep-autumn/
+- name: Colours for Indian and brown skin
+  url: /colour-analysis/indian-skin-tones/
+- name: Kibbe body types
+  url: /kibbe-body-types/
+- name: Wardrobe apps compared
+  url: /compare/
+cta_heading: Start your capsule with what you already own
+cta_text: Photograph your clothes and kroma scores each one against your palette. You'll see which pieces belong in your capsule, what's missing, and whether a wishlist item suits you before you buy it.
+last_modified_at: 2026-12-15
+---
+{%- assign pal = site.data.palettes[page.palette] -%}
+
+<p>A capsule wardrobe is a small set of clothes that all work together. Most advice starts with a list of items: a white shirt, a black blazer, a beige trench. Those colours don't suit everyone. Start with your colour season instead, and the pieces share the same undertone and depth, so they suit you and sit well together.</p>
+
+<h2>The formula</h2>
+<ul class="checks">
+  <li><strong>About half neutrals.</strong> Use them for most of your trousers, skirts, coats and layers.</li>
+  <li><strong>About half Power Colours.</strong> These are the colours that suit you most. Wear them mainly near your face, as tops and knitwear.</li>
+  <li><strong>Twice as many tops as bottoms.</strong> Eight tops and four bottoms make 32 pairs before you add a single layer.</li>
+</ul>
+
+<h2>Five steps to build yours</h2>
+
+<h3>1. Find your season</h3>
+<p>Take our <a href="/colour-analysis/">free colour analysis quiz</a>, which is ten questions with no email, or let kroma read your colouring from a selfie. If you're between two seasons, start with the colours that appear in both palettes.</p>
+
+<h3>2. Pick your neutrals</h3>
+<p>Choose two dark neutrals and two or three lighter ones from your palette. kroma lists yours once it knows your season. Dark neutrals do the work black does in most capsules. For Deep Autumn that could be navy and charcoal, with cream, camel and beige.</p>
+
+<h3>3. Pick four to six Power Colours</h3>
+<p>Check each one against your neutrals. If a colour only works with one pair of trousers, it will limit your outfits, so swap it for another from your palette.</p>
+
+<h3>4. Match the pieces to your week</h3>
+<p>Count the days you need work clothes, casual clothes and something smarter, then divide your pieces the same way. If you work from home four days a week, you don't need three blazers.</p>
+
+<h3>5. Use what you own, then fill the gaps</h3>
+<p>Pull out everything that fits both you and your palette. Wear it for two or three weeks and note what you keep reaching for and can't find. Buy that, one piece at a time.</p>
+
+<h2>A sample 20-piece Deep Autumn capsule</h2>
+<p><a href="/colour-analysis/deep-autumn/">Deep Autumn</a> colouring is deep and warm, so it suits rich, dark shades with a golden lean. This sample has eleven neutral pieces and nine in Power Colours. It's one version of many, so swap in the colours and shapes you like to wear.</p>
+<div class="table-scroll"><table><thead><tr><th></th><th>Piece</th><th>Type</th><th>Role</th></tr></thead><tbody>
+{%- for p in page.capsule %}
+{%- assign hex = '' %}{% assign role = '' -%}
+{%- for g in pal.colour_groups %}{% for c in g.colours %}{% if c.colour == p.colour %}{% assign hex = c.hex %}{% assign role = g.role %}{% endif %}{% endfor %}{% endfor %}
+<tr><td><i class="swatch" style="background:{{ hex }}" aria-hidden="true"></i></td><td><strong>{{ p.colour }}</strong> {{ p.item }}</td><td>{{ p.type }}</td><td>{% if role == 'primary' %}Power Colour{% else %}Neutral{% endif %}</td></tr>
+{%- endfor %}
+</tbody></table></div>
+
+<h3>Five sample outfits from those 20 pieces</h3>
+<div class="screens outfits" role="region" aria-label="Five sample outfits, scroll sideways" tabindex="0">
+{%- for o in page.outfits %}
+  <figure><img src="/images/guides/capsule-deep-autumn-{{ o.img }}.webp" width="1080" height="1350" loading="lazy" decoding="async" alt="Deep Autumn capsule wardrobe outfit, {{ o.name | downcase }}: {{ o.text | downcase | replace: 't-shirt', 'T-shirt' }}."><figcaption><strong>{{ o.name }}</strong>{{ o.text }}</figcaption></figure>
+{%- endfor %}
+</div>
+<p class="looks-note">AI-generated illustrations. Screens show colour differently, so judge a real garment in daylight.</p>
+
+<h3>What about black?</h3>
+<p>Deep Autumn can wear black, but it isn't one of the season's best neutrals. If you already own black trousers or shoes you love, keep them. They sit away from your face, where colour matters less. For new pieces, try dark brown, navy or charcoal first.</p>
+
+<h3>Wearing it all year</h3>
+<p>Your colour season describes your colouring, not the time of year. Keep the same colours in summer and change the fabric: linen trousers in camel, a cotton shirt in olive, a light knit in teal.</p>
+
+<h2>How kroma helps you build yours</h2>
+<p>You choose the pieces, and kroma does the checking:</p>
+<ul>
+  <li><strong>Get your palette.</strong> Your Neutrals and Power Colours, in the exact shades that suit you.</li>
+  <li><strong>Find your best pieces.</strong> Every garment gets a fit score against your palette.</li>
+  <li><strong>See your balance.</strong> Wardrobe analysis shows how your clothes split between Power Colours, Neutrals and Wear with Intention.</li>
+  <li><strong>Spot the gaps.</strong> "Items that'd unlock more outfits" suggests what would add most to the clothes you have, in your own colours.</li>
+  <li><strong>Try combinations.</strong> Swipe through your tops, bottoms and shoes and watch the outfit's score change.</li>
+  <li><strong>Check before you buy.</strong> Wishlist items are scored too, with a warning if you already own something similar.</li>
+</ul>
+<figure class="app-shot">
+  <img src="/images/screens/kroma-app-wardrobe-fit-scores.webp" width="540" height="960" loading="lazy" decoding="async" alt="kroma app wardrobe screen showing a fit score on each garment, used to choose pieces for a capsule wardrobe.">
+  <figcaption>Fit scores in kroma show which of your clothes belong in your capsule.</figcaption>
+</figure>
+
+<h2>A sample 10-piece version for travel</h2>
+<p>Take these from the same list: cream shirt, navy T-shirt, burgundy jumper, teal knit, navy jeans, brown cords, cream cardigan, charcoal raincoat, brown boots and cream trainers. Four tops and two bottoms give you eight pairs, or 16 outfits with and without the cardigan. You can save them as a packing list in kroma, with the weather for your trip.</p>
+
+<h2>Common questions</h2>
+<h3>How many pieces should a capsule wardrobe have?</h3>
+<p>There's no fixed number. Twenty is a manageable start, not counting underwear, nightwear, sportswear and accessories. Add more if your work, weather or laundry routine calls for it.</p>
+
+<h3>What if I love a colour outside my palette?</h3>
+<p>Keep it. Wear it as trousers, shoes or a bag, or put one of your Power Colours next to your face. A capsule you enjoy is one you'll keep wearing.</p>
+
+<h3>Do I need to replace clothes that don't suit my season?</h3>
+<p>No. Wear what you have, and use your palette for the next thing you buy. Replacing everything at once is expensive and wasteful, and it defeats the point of a capsule.</p>
+
+<h3>Does this work for men?</h3>
+<p>Yes. Colour seasons depend on skin, hair and eyes, not gender. The formula and the colours stay the same, and only the cuts change.</p>

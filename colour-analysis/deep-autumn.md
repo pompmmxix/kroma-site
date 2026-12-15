@@ -104,11 +104,11 @@ faq:
     Warm, leaning neutral. It's the coolest of the Autumn seasons because it borders Deep Winter, but its best colours still have a golden base.
 - q: What are the best neutrals for Deep Autumn?
   a: >-
-    Navy, charcoal, chocolate, espresso, camel, olive, cream and beige. Build a capsule wardrobe from these, then add power colours like burgundy, teal, olive and mustard.
+    Navy, charcoal, chocolate, espresso, camel, olive, cream and beige. [Build a capsule wardrobe](/guides/capsule-wardrobe-colour-season/) from these, then add power colours like burgundy, teal, olive and mustard.
 cta_heading: Check your clothes against the Deep Autumn palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Deep Autumn pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/deep-autumn/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 ---
 
 Deep Autumn's leading trait is depth, so light pastels can look washed out next to it. Its second trait is warmth, which separates it from the cooler, icier Deep Winter.

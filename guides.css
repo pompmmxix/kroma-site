@@ -267,3 +267,9 @@ ul.checks li::before { content: "✓"; position: absolute; left: 0; color: var(-
 .looks-pair figure { margin: 0; }
 .looks-pair img { width: 100%; height: auto; display: block; border-radius: 10px; border: 1px solid var(--border); }
 .looks-note { font-size: 0.85rem; color: var(--text-soft); margin-top: 10px; }
+
+/* Outfit carousel (capsule wardrobe guide); builds on .screens in style.css */
+.outfits figure { flex: 0 0 min(300px, 76vw); }
+.outfits img { aspect-ratio: 4 / 5; object-fit: cover; }
+.outfits figcaption { margin-top: 10px; font-size: 0.88rem; line-height: 1.45; color: var(--text-soft); }
+.outfits figcaption strong { display: block; color: var(--text); font-family: var(--ff-display); font-size: 1.05rem; }
