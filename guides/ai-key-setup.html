@@ -1,0 +1,91 @@
+---
+layout: guide
+permalink: /guides/ai-key-setup/
+title: How to Set Up Your Free AI Key for kroma
+short_title: Set up your AI key
+description: How to get a free AI key from Gemini and add it to kroma, step by step. What a key is, what happens to your photos, and how to fix common errors.
+image: /images/og-image.jpg
+kicker: kroma guides
+heading: How to set up your AI key for kroma
+lede: kroma's AI reads your colours and tags your clothes using a key that belongs to you. It takes a few minutes, you only do it once, and Gemini has a free tier.
+breadcrumbs:
+- name: Guides
+  url: /guides/
+related:
+- name: Free colour analysis quiz
+  url: /colour-analysis/
+- name: What kroma does
+  url: /features/
+- name: How the beta works
+  url: /app/
+- name: Privacy policy
+  url: /privacy/
+cta_heading: Get kroma, then add your key
+cta_text: Install the free beta, add your key once, and kroma can read your colours and tag your clothes for you.
+last_modified_at: 2026-12-16
+---
+<h2>What is an AI key?</h2>
+<p>It's like a membership card for an AI service. You create it with a provider such as Google, then paste it into kroma. It lets kroma send your photos to that provider on your behalf.</p>
+<p>It works this way so that your photos never pass through us. They go straight from your phone to the provider you choose, and your key is stored on your phone.</p>
+<div class="callout"><p><strong>No key? You can still use kroma.</strong> Enter your colours by hand, add clothes yourself, and skip the AI features.</p></div>
+
+<h2>Before you start</h2>
+<ul>
+<li>You must be 18 or over to use kroma's AI photo features.</li>
+<li>Read the provider's terms. They're written mainly with developers in mind, and they're between you and the provider.</li>
+<li>Gemini's free tier has a daily limit, which Google can change.</li>
+</ul>
+
+<h2>Option 1: Google Gemini</h2>
+<p>Prefer to watch? <a href="/key-video/">See the steps in a video under two minutes long</a>.</p>
+<ol>
+<li>In kroma, choose <strong>Set up my key</strong>, or go to Settings and pick Gemini.</li>
+<li>Tap the link to open Google AI Studio, and sign in with your Google account. The first time, you'll be asked to accept Google's terms.</li>
+<li>If a key is already listed, copy it. If not, tap <strong>Create API key</strong>. If Google asks, any name is fine, and keep the project it shows.</li>
+<li>Copy the whole key with the copy button. New keys start with <strong>AQ.</strong></li>
+<li>Go back to kroma, paste the key and save. kroma checks that it works.</li>
+</ol>
+<p><strong>What Google does with your photos on the free tier</strong> depends on where you live:</p>
+<ul>
+<li><strong>UK, EEA and Switzerland:</strong> Google's terms say your photos aren't used to improve its products.</li>
+<li><strong>Everywhere else:</strong> Google's terms say it can use free-tier photos and prompts to improve its products, and human reviewers may see them. It also asks you not to send sensitive or personal information on the free tier. Turning on billing for your key changes this, but then you pay Google for what you use.</li>
+</ul>
+<p>Full details are in <a href="https://ai.google.dev/gemini-api/terms" rel="noopener">Google's Gemini API terms</a>.</p>
+
+<h2>Option 2: Mistral (paid)</h2>
+<p>Mistral is a French AI company. Its free plan doesn't cover keys for other apps, so you need to add credit first.</p>
+<ol>
+<li>Go to <a href="https://console.mistral.ai/api-keys" rel="noopener">console.mistral.ai</a> and create an account. Set up billing and add some credit, otherwise your key won't work.</li>
+<li>Open <strong>API Keys</strong> and create a new key. Name it "kroma". If you set an expiry date, you'll need a new key after it.</li>
+<li>Copy the key straight away. Mistral shows it only once.</li>
+<li>In kroma's Settings, choose Mistral, paste the key and save.</li>
+</ol>
+<p>Check Mistral's data settings before you start: in its Admin panel, open <strong>Privacy</strong> and make sure the improvement data setting is off.</p>
+
+<h2>Other providers</h2>
+<p>kroma also works with OpenAI, Claude and OpenRouter. These charge you directly for what you use, so set a spending limit in your account with them first.</p>
+
+<h2>Fixing common problems</h2>
+<div class="table-scroll"><table><thead><tr><th>What kroma says</th><th>What to do</th></tr></thead><tbody>
+<tr><td>The provider rejected the key</td><td>Copy the whole key again, with no spaces before or after it. Check it hasn't been deleted.</td></tr>
+<tr><td>No quota left today</td><td>You've reached the free limit. Try again tomorrow.</td></tr>
+<tr><td>The provider is limiting requests</td><td>Wait a minute, then try again. This can happen when you add many photos at once.</td></tr>
+<tr><td>The provider is busy</td><td>Your key is saved. Try again in a few minutes.</td></tr>
+<tr><td>Not accepted from your location</td><td>Turn off any VPN, or choose another provider.</td></tr>
+</tbody></table></div>
+
+<h2>Keep your key safe</h2>
+<ul>
+<li>Treat it like a password. Don't post it or send it to anyone, including us.</li>
+<li>If you think someone else has it, delete it on the provider's website and create a new one.</li>
+<li>Your key isn't included in kroma backups, so you'll need to add it again on a new phone.</li>
+</ul>
+
+<h2>Common questions</h2>
+<h3>Will I be charged?</h3>
+<p>Not on Gemini's free tier with no billing set up. If you add a payment method with a provider, you could be.</p>
+<h3>Can kroma see my key or my photos?</h3>
+<p>No. The key stays on your phone, and your photos go straight to the provider.</p>
+<h3>Can I change provider later?</h3>
+<p>Yes, at any time in Settings. kroma asks for your permission again before sending a photo to a new provider.</p>
+<p>Still stuck? <a href="/feedback/">Tell us what you're seeing</a> and we'll help.</p>
