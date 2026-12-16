@@ -273,3 +273,33 @@ ul.checks li::before { content: "✓"; position: absolute; left: 0; color: var(-
 .outfits img { aspect-ratio: 4 / 5; object-fit: cover; }
 .outfits figcaption { margin-top: 10px; font-size: 0.88rem; line-height: 1.45; color: var(--text-soft); }
 .outfits figcaption strong { display: block; color: var(--text); font-family: var(--ff-display); font-size: 1.05rem; }
+
+/* ── click-to-play video (video-embed.js) ── */
+.video { margin: 20px 0 28px; }
+.video-play, .video iframe {
+  display: block;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.video-play img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.video-btn {
+  position: absolute;
+  left: 50%;
+  bottom: 7%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  background: var(--accent);
+  color: #fff;
+  border-radius: 999px;
+  padding: 10px 20px;
+  font-weight: 600;
+}
+.video-play:hover .video-btn, .video-play:focus-visible .video-btn { background: var(--accent-deep); }
+.video figcaption { font-size: 0.88rem; color: var(--text-mute); margin-top: 8px; }
+@media (max-width: 480px) {
+  .video-btn { bottom: 5%; padding: 6px 14px; font-size: 0.85rem; }
+}
