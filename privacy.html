@@ -34,7 +34,7 @@ redirect_from:
   <main>
 
     <h1>Privacy Policy</h1>
-    <p class="muted"><em>Last updated: 16 December 2026</em></p>
+    <p class="muted"><em>Last updated: 19 December 2026</em></p>
     <p class="muted"><em>Applies to: kroma (the "app") and <a href="https://kroma.fit">kroma.fit</a> (the "site").</em></p>
 
     <p>kroma is a local-first wardrobe app. The short version: your wardrobe data lives on your phone. We don't run a server that stores it, we don't have user accounts, and the app doesn't track your usage. This page explains the details — including the few places where data does leave your device, and what we do with any email you choose to send us.</p>
@@ -96,6 +96,17 @@ redirect_from:
     <h3>6. Exchange rates (automatic, only if you have prices in another currency)</h3>
     <p>If any price in kroma is in a currency other than your display currency, the app downloads the day's reference exchange rates from <strong>Frankfurter</strong> (<a href="https://frankfurter.dev">api.frankfurter.dev</a>), a free, no-account service that republishes the European Central Bank's rates, so it can convert prices. This happens at most once a day, and also when you tap Refresh in Settings → Display currency. If all your prices are in one currency, no request is made. (Versions up to 1.6 download the rates once a day whatever currencies you use; the next version only downloads them when they are needed.)</p>
     <p>The request contains no identifiers, prices, wardrobe data or the currencies you use — it is a plain download of the same public rates table everyone gets. Like any web request, it reveals your device's IP address to Frankfurter's host.</p>
+
+    <hr>
+
+    <h2 id="play-data-safety">What Google Play's Data safety section means</h2>
+    <p>Google Play counts any data that leaves your phone as "collected", even when it goes straight to a service you chose and never reaches us. That's why kroma's Play listing names three data types:</p>
+    <ul>
+      <li><strong>Photos:</strong> sent to the AI provider you choose, with your own key, when you use an AI feature. kroma asks before the first one is sent.</li>
+      <li><strong>Approximate location:</strong> weather is off by default. Only if you turn it on, or ask for a trip forecast, the city or place name you type goes to Open-Meteo. kroma never reads your phone's location.</li>
+      <li><strong>Personal info:</strong> profile details you enter, such as measurements and style preferences, can be included in AI requests to your provider.</li>
+    </ul>
+    <p>All three only happen when you use those features, and are sent encrypted. <strong>"Data can't be deleted"</strong> means there is nothing for us to delete: we don't run a server and never receive your data. Your wardrobe is on your phone, so uninstalling kroma, or clearing its storage in Android settings, removes it. Photos you've sent to your AI provider are kept under your own account with them, and their settings control how long they're kept.</p>
 
     <hr>
 
