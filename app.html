@@ -55,6 +55,7 @@ redirect_from:
     {%- if beta_android != "" %}
     <p><a class="cta-btn" href="{{ beta_android }}" rel="noopener" target="_blank" data-umami-event="join-android">Get kroma on Google Play</a></p>
     <p>Open this on your Android phone and install kroma as you would any app. It's a test version, so expect updates every week or two.</p>
+    <p class="muted">Google Play's Data safety section lists photos, approximate location and personal info. They only leave your phone if you use AI (sent to the provider you choose) or turn on weather, which is off by default. They never reach us. <a href="/privacy/#play-data-safety">What the labels mean</a>.</p>
     {%- if site.beta_links.android_countries and site.beta_links.android_countries != "" %}
     <p class="muted">The Android test is open in {{ site.beta_links.android_countries }}. If Google Play says kroma isn't available where you are, email <a href="mailto:hello@kroma.fit?subject=kroma%20beta%20on%20Android">hello@kroma.fit</a> and tell us your country.</p>
     {%- endif %}
