@@ -38,6 +38,7 @@ feed:
   path: feed.xml
 
 author:
+  type: Organization
   name: kroma
   url: https://kroma.fit
 
