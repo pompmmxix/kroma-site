@@ -27,7 +27,6 @@ signs:
 - Muted earth tones make you look dull or tired
 - Shiny finishes and bright metals suit you
 wearing:
-- Your neutrals are black, pure white, charcoal and navy
 - Pair one vivid colour with black or white
 - Silver and white gold suit you best, polished rather than brushed
 - Satin, patent and other shiny fabrics suit your clarity
@@ -80,9 +79,9 @@ details:
     |---|---|---|
     | Undertone | Cool-neutral | Warm-neutral |
     | Best reds | Cherry, true red, blue-red | Tomato, poppy, coral-red |
-    | Best pinks | Hot pink, fuchsia | Hot coral, warm watermelon |
+    | Best pinks | Fuchsia, magenta | Hot coral, warm watermelon |
     | Best greens | Emerald, bright jade | Kelly green, bright turquoise |
-    | Best white | Pure white | Bright cream, warm white |
+    | Best white | Pure white | Bright cream |
 
     A quick test: hold fuchsia and coral under your face in daylight. If fuchsia brightens your skin and coral looks orange, you're more likely Bright Winter.
 - heading: Bright Winter vs Cool Winter and Deep Winter
@@ -94,7 +93,7 @@ faq:
     Yes. Different colour analysis systems use different names for the same season. Clear Winter and Bright Winter both describe the most vivid Winter type.
 - q: Can Bright Winter wear pastels?
   a: >-
-    Icy pastels like icy pink, icy blue and icy lavender can work, especially paired with black or a vivid colour. Dusty or warm pastels look flat on you.
+    An icy pastel like a very pale powder blue can work, especially paired with black or a vivid colour. Dusty or warm pastels look flat on you.
 - q: Can Bright Winter wear gold?
   a: >-
     Silver, platinum and white gold usually look best. Because Bright Winter borders Bright Spring, a bright, polished gold can work for some, especially mixed with silver.
@@ -103,11 +102,11 @@ faq:
     Brown is one of the harder neutrals for Bright Winter. If you want it, choose a very dark, cool brown, and pair it with a bright colour.
 - q: What are the best neutrals for Bright Winter?
   a: >-
-    Black, pure white, navy, charcoal and grey. Build a capsule wardrobe from these, then add power colours like true red, emerald, electric blue, hot pink and purple.
+    Black, pure white, navy, charcoal and grey. Build a capsule wardrobe from these, then add power colours like true red, emerald, electric blue, fuchsia and purple.
 cta_heading: Check your clothes against the Bright Winter palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Bright Winter pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/bright-winter/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-20
 ---
 
 Bright Winter's leading trait is clarity, so muted, dusty colours dull it. Its second trait is coolness, which separates it from the warmer Bright Spring.

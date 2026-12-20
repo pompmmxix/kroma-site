@@ -1,0 +1,905 @@
+{
+  "version": 1,
+  "names": [
+    {
+      "name": "Black",
+      "family": "achromatic",
+      "hex": "#1a1a1a",
+      "categories": [
+        "black",
+        "reddish black",
+        "brownish black",
+        "greenish black",
+        "bluish black",
+        "purplish black",
+        "olive black"
+      ]
+    },
+    {
+      "name": "White",
+      "family": "achromatic",
+      "hex": "#f5f5f0",
+      "categories": [
+        "white",
+        "pinkish white",
+        "yellowish white",
+        "greenish white",
+        "bluish white",
+        "purplish white"
+      ]
+    },
+    {
+      "name": "Cream",
+      "family": "achromatic",
+      "hex": "#f5f0e1",
+      "categories": [
+        "yellowish white",
+        "pale yellow",
+        "pale greenish yellow",
+        "pale orange yellow"
+      ]
+    },
+    {
+      "name": "Ivory",
+      "family": "achromatic",
+      "hex": "#fffff0",
+      "categories": [
+        "yellowish white",
+        "pale yellow",
+        "pale greenish yellow"
+      ]
+    },
+    {
+      "name": "Light Grey",
+      "family": "achromatic",
+      "hex": "#c8c8c8",
+      "categories": [
+        "light gray",
+        "light bluish gray",
+        "light greenish gray",
+        "light purplish gray",
+        "light brownish gray",
+        "pinkish gray",
+        "yellowish gray",
+        "greenish white"
+      ]
+    },
+    {
+      "name": "Grey",
+      "family": "achromatic",
+      "hex": "#8a8a8a",
+      "categories": [
+        "medium gray",
+        "bluish gray",
+        "greenish gray",
+        "purplish gray",
+        "reddish gray",
+        "brownish gray",
+        "light gray"
+      ]
+    },
+    {
+      "name": "Charcoal",
+      "family": "achromatic",
+      "hex": "#454545",
+      "categories": [
+        "dark gray",
+        "dark bluish gray",
+        "dark greenish gray",
+        "dark purplish gray",
+        "dark reddish gray",
+        "dark grayish olive green"
+      ]
+    },
+    {
+      "name": "Silver",
+      "family": "achromatic",
+      "hex": "#c0c0c0",
+      "categories": [
+        "light gray",
+        "light bluish gray",
+        "light purplish gray",
+        "light greenish gray",
+        "bluish gray",
+        "medium gray"
+      ]
+    },
+    {
+      "name": "Beige",
+      "family": "neutrals",
+      "hex": "#c8b88a",
+      "categories": [
+        "pale yellow",
+        "grayish yellow",
+        "pale orange yellow",
+        "light grayish yellowish brown",
+        "yellowish white"
+      ]
+    },
+    {
+      "name": "Stone",
+      "family": "neutrals",
+      "hex": "#928e85",
+      "categories": [
+        "yellowish gray",
+        "light grayish yellowish brown",
+        "grayish yellowish brown",
+        "light olive gray",
+        "olive gray",
+        "light brownish gray"
+      ]
+    },
+    {
+      "name": "Sand",
+      "family": "neutrals",
+      "hex": "#c2b280",
+      "categories": [
+        "light yellow",
+        "grayish yellow",
+        "pale yellow",
+        "moderate yellow",
+        "light grayish yellowish brown",
+        "light yellowish brown"
+      ]
+    },
+    {
+      "name": "Tan",
+      "family": "neutrals",
+      "hex": "#d2b48c",
+      "categories": [
+        "moderate yellow",
+        "light yellowish brown",
+        "moderate yellowish brown",
+        "light brown",
+        "grayish yellow",
+        "moderate orange yellow"
+      ]
+    },
+    {
+      "name": "Camel",
+      "family": "neutrals",
+      "hex": "#c19a6b",
+      "categories": [
+        "light yellowish brown",
+        "moderate yellowish brown",
+        "light brown",
+        "moderate orange yellow",
+        "dark orange yellow"
+      ]
+    },
+    {
+      "name": "Khaki",
+      "family": "neutrals",
+      "hex": "#78733f",
+      "categories": [
+        "light olive",
+        "moderate olive",
+        "grayish olive",
+        "light grayish olive",
+        "dark olive",
+        "grayish olive green"
+      ]
+    },
+    {
+      "name": "Taupe",
+      "family": "neutrals",
+      "hex": "#8b7d70",
+      "categories": [
+        "light grayish yellowish brown",
+        "grayish yellowish brown",
+        "dark grayish yellowish brown",
+        "light brownish gray",
+        "brownish gray",
+        "light grayish brown",
+        "grayish brown",
+        "dark grayish brown"
+      ]
+    },
+    {
+      "name": "Light Brown",
+      "family": "browns",
+      "hex": "#a5794e",
+      "categories": [
+        "light brown",
+        "light yellowish brown",
+        "light grayish brown",
+        "light reddish brown"
+      ]
+    },
+    {
+      "name": "Brown",
+      "family": "browns",
+      "hex": "#6b4226",
+      "categories": [
+        "strong brown",
+        "deep brown",
+        "moderate brown",
+        "dark brown",
+        "grayish brown",
+        "deep yellowish brown",
+        "moderate yellowish brown",
+        "dark yellowish brown",
+        "moderate reddish brown",
+        "dark reddish brown"
+      ]
+    },
+    {
+      "name": "Chocolate",
+      "family": "browns",
+      "hex": "#7b3f00",
+      "categories": [
+        "dark brown",
+        "deep brown",
+        "strong brown",
+        "dark reddish brown",
+        "dark grayish brown"
+      ]
+    },
+    {
+      "name": "Cognac",
+      "family": "browns",
+      "hex": "#9a463d",
+      "categories": [
+        "moderate brown",
+        "strong brown",
+        "moderate reddish brown",
+        "strong reddish brown",
+        "dark reddish orange"
+      ]
+    },
+    {
+      "name": "Mahogany",
+      "family": "browns",
+      "hex": "#4e2728",
+      "categories": [
+        "deep reddish brown",
+        "dark reddish brown",
+        "strong reddish brown",
+        "dark grayish reddish brown"
+      ]
+    },
+    {
+      "name": "Pink",
+      "family": "reds",
+      "hex": "#e8a0bf",
+      "categories": [
+        "vivid pink",
+        "strong pink",
+        "deep pink",
+        "light pink",
+        "moderate pink",
+        "dark pink",
+        "pale pink",
+        "grayish pink",
+        "brilliant purplish pink",
+        "strong purplish pink",
+        "deep purplish pink",
+        "light purplish pink",
+        "moderate purplish pink",
+        "pale purplish pink",
+        "grayish purplish pink"
+      ]
+    },
+    {
+      "name": "Blush",
+      "family": "reds",
+      "hex": "#e9b0ad",
+      "categories": [
+        "light pink",
+        "pale pink",
+        "moderate pink",
+        "grayish pink",
+        "light yellowish pink",
+        "pale yellowish pink",
+        "moderate yellowish pink",
+        "strong yellowish pink"
+      ]
+    },
+    {
+      "name": "Coral",
+      "family": "reds",
+      "hex": "#e8725c",
+      "categories": [
+        "deep yellowish pink",
+        "strong yellowish pink",
+        "vivid yellowish pink",
+        "moderate yellowish pink",
+        "strong reddish orange",
+        "moderate reddish orange",
+        "deep pink"
+      ]
+    },
+    {
+      "name": "Salmon",
+      "family": "reds",
+      "hex": "#fa8072",
+      "categories": [
+        "strong yellowish pink",
+        "moderate yellowish pink",
+        "deep yellowish pink",
+        "light yellowish pink",
+        "vivid yellowish pink"
+      ]
+    },
+    {
+      "name": "Red",
+      "family": "reds",
+      "hex": "#c0373a",
+      "categories": [
+        "vivid red",
+        "strong red",
+        "deep red",
+        "moderate red",
+        "dark red",
+        "vivid reddish orange",
+        "strong reddish orange",
+        "deep reddish orange",
+        "vivid purplish red",
+        "strong purplish red"
+      ]
+    },
+    {
+      "name": "Burgundy",
+      "family": "reds",
+      "hex": "#722f37",
+      "categories": [
+        "deep red",
+        "very deep red",
+        "dark red",
+        "very dark red",
+        "dark grayish red",
+        "deep purplish red",
+        "very deep purplish red",
+        "dark purplish red",
+        "very dark purplish red"
+      ]
+    },
+    {
+      "name": "Wine",
+      "family": "reds",
+      "hex": "#5c1923",
+      "categories": [
+        "deep purplish red",
+        "very deep purplish red",
+        "dark purplish red",
+        "very dark purplish red",
+        "very deep red",
+        "very dark red",
+        "dark red"
+      ]
+    },
+    {
+      "name": "Peach",
+      "family": "oranges",
+      "hex": "#ffcba4",
+      "categories": [
+        "light orange",
+        "moderate orange",
+        "light yellowish pink",
+        "moderate yellowish pink",
+        "light orange yellow"
+      ]
+    },
+    {
+      "name": "Orange",
+      "family": "oranges",
+      "hex": "#d4722a",
+      "categories": [
+        "vivid orange",
+        "brilliant orange",
+        "strong orange",
+        "deep orange",
+        "light orange",
+        "moderate orange",
+        "brownish orange"
+      ]
+    },
+    {
+      "name": "Rust",
+      "family": "oranges",
+      "hex": "#b7410e",
+      "categories": [
+        "deep reddish orange",
+        "dark reddish orange",
+        "strong reddish brown",
+        "moderate reddish brown",
+        "brownish orange"
+      ]
+    },
+    {
+      "name": "Terracotta",
+      "family": "oranges",
+      "hex": "#e2725b",
+      "categories": [
+        "strong reddish orange",
+        "moderate reddish orange",
+        "dark reddish orange",
+        "moderate reddish brown",
+        "brownish orange"
+      ]
+    },
+    {
+      "name": "Yellow",
+      "family": "yellows",
+      "hex": "#edd631",
+      "categories": [
+        "vivid yellow",
+        "brilliant yellow",
+        "strong yellow",
+        "light yellow",
+        "moderate yellow",
+        "vivid greenish yellow",
+        "brilliant greenish yellow",
+        "strong greenish yellow",
+        "light greenish yellow"
+      ]
+    },
+    {
+      "name": "Mustard",
+      "family": "yellows",
+      "hex": "#c4a22f",
+      "categories": [
+        "strong yellow",
+        "deep yellow",
+        "dark yellow",
+        "moderate yellow",
+        "dark greenish yellow",
+        "deep orange yellow"
+      ]
+    },
+    {
+      "name": "Gold",
+      "family": "yellows",
+      "hex": "#d4af37",
+      "categories": [
+        "strong yellow",
+        "deep yellow",
+        "vivid yellow",
+        "deep orange yellow",
+        "strong orange yellow"
+      ]
+    },
+    {
+      "name": "Saffron",
+      "family": "yellows",
+      "hex": "#f4c430",
+      "categories": [
+        "vivid orange yellow",
+        "strong orange yellow",
+        "deep orange yellow",
+        "vivid yellow"
+      ]
+    },
+    {
+      "name": "Mint",
+      "family": "greens",
+      "hex": "#a3d9b1",
+      "categories": [
+        "very light yellowish green",
+        "light yellowish green",
+        "very light green",
+        "light green",
+        "very light bluish green",
+        "light bluish green",
+        "pale green"
+      ]
+    },
+    {
+      "name": "Sage",
+      "family": "greens",
+      "hex": "#8fa67f",
+      "categories": [
+        "light yellowish green",
+        "moderate yellowish green",
+        "grayish yellow green",
+        "grayish green",
+        "pale green",
+        "grayish olive green"
+      ]
+    },
+    {
+      "name": "Light Green",
+      "family": "greens",
+      "hex": "#b8d699",
+      "categories": [
+        "light yellowish green",
+        "very light yellowish green",
+        "brilliant yellowish green",
+        "light yellow green",
+        "brilliant yellow green",
+        "very light green",
+        "light green",
+        "brilliant green"
+      ]
+    },
+    {
+      "name": "Green",
+      "family": "greens",
+      "hex": "#36763d",
+      "categories": [
+        "vivid green",
+        "brilliant green",
+        "strong green",
+        "deep green",
+        "moderate green",
+        "dark green",
+        "vivid yellowish green",
+        "strong yellowish green",
+        "deep yellowish green",
+        "moderate yellowish green",
+        "dark yellowish green",
+        "strong yellow green",
+        "moderate yellow green",
+        "deep yellow green"
+      ]
+    },
+    {
+      "name": "Olive",
+      "family": "greens",
+      "hex": "#6f7b3b",
+      "categories": [
+        "light olive",
+        "moderate olive",
+        "dark olive",
+        "grayish olive",
+        "light grayish olive",
+        "moderate olive green",
+        "grayish olive green",
+        "strong olive green",
+        "deep olive green",
+        "dark olive green"
+      ]
+    },
+    {
+      "name": "Forest",
+      "family": "greens",
+      "hex": "#1f4d2c",
+      "categories": [
+        "deep yellowish green",
+        "very deep yellowish green",
+        "dark yellowish green",
+        "very dark yellowish green",
+        "deep green",
+        "dark green",
+        "very dark green",
+        "deep olive green",
+        "dark olive green"
+      ]
+    },
+    {
+      "name": "Emerald",
+      "family": "greens",
+      "hex": "#04945e",
+      "categories": [
+        "vivid yellowish green",
+        "strong yellowish green",
+        "vivid green",
+        "strong green",
+        "deep green",
+        "brilliant green"
+      ]
+    },
+    {
+      "name": "Teal",
+      "family": "greens",
+      "hex": "#2a7f7f",
+      "categories": [
+        "vivid bluish green",
+        "strong bluish green",
+        "deep bluish green",
+        "moderate bluish green",
+        "dark bluish green",
+        "strong greenish blue",
+        "deep greenish blue",
+        "moderate greenish blue",
+        "dark greenish blue",
+        "grayish green",
+        "dark grayish green"
+      ]
+    },
+    {
+      "name": "Sky",
+      "family": "blues",
+      "hex": "#87ceeb",
+      "categories": [
+        "very light blue",
+        "light blue",
+        "brilliant blue",
+        "very light greenish blue",
+        "light greenish blue",
+        "brilliant greenish blue"
+      ]
+    },
+    {
+      "name": "Powder Blue",
+      "family": "blues",
+      "hex": "#b0e0e6",
+      "categories": [
+        "very light blue",
+        "very pale blue",
+        "pale blue",
+        "light blue",
+        "very light greenish blue",
+        "very pale purplish blue"
+      ]
+    },
+    {
+      "name": "Light Blue",
+      "family": "blues",
+      "hex": "#87b7d4",
+      "categories": [
+        "very light blue",
+        "light blue",
+        "pale blue",
+        "very pale blue",
+        "light greenish blue",
+        "light purplish blue"
+      ]
+    },
+    {
+      "name": "Blue",
+      "family": "blues",
+      "hex": "#3a6ea5",
+      "categories": [
+        "vivid blue",
+        "brilliant blue",
+        "strong blue",
+        "deep blue",
+        "moderate blue",
+        "dark blue",
+        "brilliant purplish blue",
+        "strong purplish blue",
+        "moderate purplish blue",
+        "grayish blue"
+      ]
+    },
+    {
+      "name": "Cobalt",
+      "family": "blues",
+      "hex": "#0047ab",
+      "categories": [
+        "deep blue",
+        "strong blue",
+        "vivid blue",
+        "strong purplish blue",
+        "deep purplish blue"
+      ]
+    },
+    {
+      "name": "Royal",
+      "family": "blues",
+      "hex": "#2d49c9",
+      "categories": [
+        "vivid purplish blue",
+        "strong purplish blue",
+        "deep purplish blue",
+        "strong blue",
+        "vivid blue"
+      ]
+    },
+    {
+      "name": "Navy",
+      "family": "blues",
+      "hex": "#1b2a4a",
+      "categories": [
+        "deep purplish blue",
+        "dark purplish blue",
+        "dark blue",
+        "blackish blue",
+        "bluish black"
+      ]
+    },
+    {
+      "name": "Indigo",
+      "family": "blues",
+      "hex": "#3b3a8f",
+      "categories": [
+        "vivid purplish blue",
+        "deep purplish blue",
+        "deep violet",
+        "dark violet",
+        "strong violet"
+      ]
+    },
+    {
+      "name": "Lavender",
+      "family": "purples",
+      "hex": "#9a8abf",
+      "categories": [
+        "brilliant purple",
+        "light purple",
+        "very light purple",
+        "pale purple",
+        "light violet",
+        "very light violet",
+        "pale violet",
+        "light purplish blue",
+        "very light purplish blue"
+      ]
+    },
+    {
+      "name": "Lilac",
+      "family": "purples",
+      "hex": "#c8a2c8",
+      "categories": [
+        "brilliant purple",
+        "light purple",
+        "very light purple",
+        "pale purple",
+        "light reddish purple",
+        "pale reddish purple",
+        "light purplish pink"
+      ]
+    },
+    {
+      "name": "Mauve",
+      "family": "purples",
+      "hex": "#a87da3",
+      "categories": [
+        "dark purplish pink",
+        "moderate purplish pink",
+        "grayish purplish pink",
+        "light reddish purple",
+        "moderate reddish purple",
+        "pale reddish purple",
+        "grayish reddish purple"
+      ]
+    },
+    {
+      "name": "Purple",
+      "family": "purples",
+      "hex": "#6a3d8f",
+      "categories": [
+        "vivid purple",
+        "brilliant purple",
+        "strong purple",
+        "deep purple",
+        "moderate purple",
+        "dark purple",
+        "vivid reddish purple",
+        "strong reddish purple",
+        "deep reddish purple",
+        "strong violet",
+        "deep violet"
+      ]
+    },
+    {
+      "name": "Plum",
+      "family": "purples",
+      "hex": "#833977",
+      "categories": [
+        "very deep purplish red",
+        "dark purplish red",
+        "very dark purplish red",
+        "deep reddish purple",
+        "dark reddish purple",
+        "very dark reddish purple",
+        "very deep reddish purple",
+        "dark purple",
+        "grayish reddish purple"
+      ]
+    },
+    {
+      "name": "Dusty Rose",
+      "family": "reds",
+      "hex": "#c0737a",
+      "categories": [
+        "dark pink",
+        "moderate pink",
+        "grayish pink",
+        "grayish red",
+        "light grayish red",
+        "dark purplish pink",
+        "grayish purplish pink"
+      ]
+    },
+    {
+      "name": "Slate",
+      "family": "blues",
+      "hex": "#516572",
+      "categories": [
+        "grayish blue",
+        "dark grayish blue",
+        "bluish gray",
+        "dark bluish gray",
+        "grayish purplish blue"
+      ]
+    },
+    {
+      "name": "Berry",
+      "family": "reds",
+      "hex": "#990f4b",
+      "categories": [
+        "deep purplish red",
+        "strong purplish red",
+        "moderate purplish red",
+        "dark purplish red",
+        "grayish purplish red",
+        "deep red",
+        "moderate red"
+      ]
+    },
+    {
+      "name": "Dusty Blue",
+      "family": "blues",
+      "hex": "#5a86ad",
+      "categories": [
+        "brilliant blue",
+        "moderate blue",
+        "grayish blue",
+        "light blue",
+        "pale blue",
+        "moderate purplish blue",
+        "grayish purplish blue"
+      ]
+    },
+    {
+      "name": "Turquoise",
+      "family": "greens",
+      "hex": "#06c2ac",
+      "categories": [
+        "brilliant bluish green",
+        "light bluish green",
+        "vivid bluish green",
+        "strong bluish green",
+        "brilliant green",
+        "brilliant greenish blue",
+        "vivid greenish blue",
+        "light greenish blue"
+      ]
+    },
+    {
+      "name": "Aqua",
+      "family": "greens",
+      "hex": "#13eac9",
+      "categories": [
+        "very light bluish green",
+        "light bluish green",
+        "brilliant bluish green",
+        "very light green",
+        "very light greenish blue",
+        "light greenish blue"
+      ]
+    },
+    {
+      "name": "Fuchsia",
+      "family": "reds",
+      "hex": "#c20078",
+      "categories": [
+        "strong purplish red",
+        "vivid purplish red",
+        "deep purplish pink",
+        "strong purplish pink",
+        "vivid reddish purple",
+        "strong reddish purple",
+        "vivid purple"
+      ]
+    },
+    {
+      "name": "Periwinkle",
+      "family": "blues",
+      "hex": "#8e82fe",
+      "categories": [
+        "light purplish blue",
+        "brilliant purplish blue",
+        "brilliant violet",
+        "light violet",
+        "very light purplish blue"
+      ]
+    },
+    {
+      "name": "Lime",
+      "family": "greens",
+      "hex": "#aaff32",
+      "categories": [
+        "brilliant yellow green",
+        "vivid yellow green",
+        "strong yellow green",
+        "light yellow green",
+        "brilliant greenish yellow",
+        "vivid greenish yellow",
+        "brilliant yellowish green"
+      ]
+    }
+  ]
+}

@@ -32,7 +32,7 @@ layout: guide
 {%- endif %}
 
 <h2>The {{ page.short_title }} palette</h2>
-<p class="muted">These are the same colours kroma uses when it scores your clothes as {{ page.short_title }}.</p>
+<p class="muted">These are the same colours kroma uses when it scores your clothes as {{ page.short_title }}. Each one is named by a fixed rule: see <a href="/colour-analysis/how-kroma-names-colours/">how kroma names colours</a>.</p>
 {%- if page.image.path %}
 {%- capture swatch_alt -%}{{ page.short_title }} colour palette swatches:{% for group in pal.colour_groups %}{% if group.role == 'primary' or group.role == 'foundation' %}{% for c in group.colours limit: 6 %} {{ c.colour }}{% unless forloop.last %},{% endunless %}{% endfor %}{% if group.role == 'primary' %};{% endif %}{% endif %}{% endfor %}{%- endcapture %}
 <figure class="palette-image">
@@ -116,6 +116,10 @@ layout: guide
 {%- if page.wearing %}
 <h2>How to wear it</h2>
 <ul>
+  {%- comment -%} The neutrals line is written from the palette, so it can't disagree with the list above. {%- endcomment -%}
+  {%- for group in pal.colour_groups %}{% if group.role == 'foundation' and group.colours.size > 0 %}
+  <li>Your neutrals: {{ group.colours | map: "colour" | join: ", " | downcase }}</li>
+  {%- endif %}{% endfor %}
   {%- for w in page.wearing %}
   <li>{{ w }}</li>
   {%- endfor %}

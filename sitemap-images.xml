@@ -20,6 +20,12 @@ permalink: /sitemap-images.xml
   {%- endfor %}
   <image:image><image:loc>{{ "/images/og-image.jpg" | absolute_url }}</image:loc></image:image>
 </url>
+<url>
+  <loc>{{ "/features/" | absolute_url }}</loc>
+  {%- for s in "kroma-app-colour-analysis-palette,kroma-app-wishlist-fit-scores,kroma-app-wardrobe-fit-scores,kroma-app-outfit-suggestions" | split: "," %}
+  <image:image><image:loc>{{ "/images/screens/" | append: s | append: ".webp" | absolute_url }}</image:loc></image:image>
+  {%- endfor %}
+</url>
 {%- assign shots = "1-wardrobe,2-outfits,3-analysis,4-wishlist,5-colours,6-story" | split: "," %}
 <url>
   <loc>{{ "/press/" | absolute_url }}</loc>

@@ -27,8 +27,7 @@ signs:
 - Gold, bronze and copper look better than silver
 - Black is fine, but dark chocolate or deep olive looks even better
 wearing:
-- 'Your neutrals: navy, charcoal, cream, camel and beige, plus deep brown and olive'
-- Swap white for cream or ivory
+- Swap white for cream
 - 'Medium to high contrast works: cream with chocolate, or rust with navy'
 - Gold, antique gold, bronze and copper suit you
 makeup:
@@ -79,8 +78,8 @@ details:
     | | Deep Autumn | Deep Winter |
     |---|---|---|
     | Undertone | Warm | Cool |
-    | Best white | Cream, ivory | Pure white |
-    | Best reds | Brick, tomato, rust-red | Blue-red, cherry, wine |
+    | Best white | Cream | Pure white |
+    | Best reds | Brick, tomato, rust-red | Blue-red, cherry, burgundy |
     | Best greens | Olive, forest, deep teal | Emerald, pine |
     | Black | Wearable; chocolate is softer | One of your best colours |
     | Metals | Gold, bronze, copper | Silver, platinum |
@@ -98,17 +97,17 @@ faq:
     Gold, bronze and copper usually look better. If you like silver, choose oxidised or antiqued silver, or mix it with gold so it doesn't look cold against your skin.
 - q: What pinks suit Deep Autumn?
   a: >-
-    Warm, deep pinks: terracotta pink, deep coral, rose-brown and warm raspberry. Baby pink and icy pink are the hardest.
+    The warm, deep ones that sit close to red or brown: terracotta, rose-brown and warm raspberry. Baby pink and icy pink are the hardest.
 - q: Is Deep Autumn warm or cool?
   a: >-
     Warm, leaning neutral. It's the coolest of the Autumn seasons because it borders Deep Winter, but its best colours still have a golden base.
 - q: What are the best neutrals for Deep Autumn?
   a: >-
-    Navy, charcoal, chocolate, espresso, camel, olive, cream and beige. [Build a capsule wardrobe](/guides/capsule-wardrobe-colour-season/) from these, then add power colours like burgundy, teal, olive and mustard.
+    Chocolate, espresso brown, camel, cream, navy, charcoal and black. [Build a capsule wardrobe](/guides/capsule-wardrobe-colour-season/) from these, then add power colours like burgundy, teal, olive and mustard.
 cta_heading: Check your clothes against the Deep Autumn palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Deep Autumn pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/deep-autumn/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-20
 ---
 
 Deep Autumn's leading trait is depth, so light pastels can look washed out next to it. Its second trait is warmth, which separates it from the cooler, icier Deep Winter.

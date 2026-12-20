@@ -27,7 +27,6 @@ signs:
 - Rose, raspberry and blue-grey bring colour to your face
 - Orange, mustard and rust are less flattering near your face
 wearing:
-- 'Your neutrals are cool: navy, charcoal, grey, soft white and cool brown'
 - 'Medium contrast works best: navy and soft white rather than black and white'
 - Silver, pewter, white gold and pearls suit you
 - Choose cool, slightly greyed versions of colours rather than pure brights
@@ -82,7 +81,7 @@ details:
     | Black | Too harsh; navy or charcoal instead | One of the best colours |
     | Best white | Soft white | Pure white |
     | Best pinks | Rose, raspberry | Fuchsia, magenta |
-    | Best blues | Periwinkle, cornflower | Royal, cobalt |
+    | Best blues | Soft blue, light blue | Royal, cobalt |
 
     A quick test: try soft navy with soft white, then black with pure white. If navy and soft white look polished while black and white look harsh, you're more likely Cool Summer.
 - heading: Cool Summer vs Soft Summer and Light Summer
@@ -103,11 +102,11 @@ faq:
     Yes, if it's cool: cocoa, cool taupe and rose-brown work well. Golden browns, tan and rust are harder.
 - q: What are the best neutrals for Cool Summer?
   a: >-
-    Navy, charcoal, grey, soft white and cool cocoa brown. Build a capsule wardrobe from these, then add power colours like soft blue, rose, lavender and soft teal.
+    Navy, charcoal, grey, slate, soft white, cool taupe and cool cocoa brown. Build a capsule wardrobe from these, then add power colours like soft blue, rose, mauve and plum.
 cta_heading: Check your clothes against the Cool Summer palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Cool Summer pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/cool-summer/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-20
 ---
 
 Cool Summer's leading trait is coolness, and its second trait is softness. It sits between Light Summer, Soft Summer and Cool Winter. Compared with Cool Winter, its colours are softer and less stark.

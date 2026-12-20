@@ -28,7 +28,7 @@ signs:
 - Pure brights look like they're wearing you
 wearing:
 - Swap black for charcoal, soft navy or cool taupe
-- Choose soft white or cool cream over stark white
+- Choose soft white over stark white
 - 'Keep contrast low: tonal outfits and blended colours look polished'
 - Brushed silver, pewter, rose gold and pearls suit you better than shiny yellow gold
 makeup:
@@ -79,9 +79,9 @@ details:
     | | Soft Summer | Soft Autumn |
     |---|---|---|
     | Undertone | Cool-neutral | Warm-neutral |
-    | Best pinks | Dusty rose, mauve | Peach, salmon, warm coral |
+    | Best pinks | Cool dusty rose, mauve | Salmon, warm dusty rose |
     | Best greens | Sage, sea glass, grey-green | Olive, moss, khaki |
-    | Neutrals | Charcoal, cool taupe, soft navy | Camel, warm taupe, chocolate |
+    | Neutrals | Charcoal, cool taupe, soft navy | Camel, warm taupe, brown |
     | Metals | Brushed silver, pewter | Brushed gold, bronze |
 
     A quick test: hold dusty rose and peach under your face in daylight. If dusty rose evens out your skin and peach makes it look sallow, you're more likely Soft Summer.
@@ -92,17 +92,17 @@ faq:
 - q: Can Soft Summer wear black?
   a: It's one of the hardest colours for Soft Summer, because it adds more contrast and depth than your colouring has. Charcoal, soft navy or deep slate give the same polished effect. If you love black, wear it below the waist or break it up with a soft colour near your face.
 - q: What white should Soft Summer wear?
-  a: A soft white or a cool, slightly grey cream. Stark optic white looks harsh, and yellowish ivory can look warm and dull next to your skin.
+  a: A soft, slightly greyed white. Stark optic white looks harsh, and yellowish ivory can look warm and dull next to your skin.
 - q: Is Soft Summer warm or cool?
   a: Cool-neutral. It's the warmest of the three Summer seasons, which is why it borders Soft Autumn, but its best colours still lean cool.
 - q: Can Soft Summer wear brown?
   a: Yes, if it's cool and greyed. Cocoa, mushroom, taupe and greige all work. Golden, reddish browns like rust and tan are harder to wear.
 - q: What are the best neutrals for Soft Summer?
-  a: Charcoal, soft navy, grey, cool taupe, greige and soft white. Build the base of a capsule wardrobe from these, then add power colours like dusty rose, sage and soft teal.
+  a: Charcoal, soft navy, slate, grey, cool taupe, beige, cool brown and soft white. Build the base of a capsule wardrobe from these, then add power colours like dusty rose, sage and soft teal.
 cta_heading: Check your clothes against the Soft Summer palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Soft Summer pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/soft-summer/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-20
 ---
 
 Soft Summer's leading trait is softness, also called low chroma. Bright, saturated colours look loud next to it, while muted, greyed colours make skin look smooth and even. Its second trait is coolness, which separates it from the warmer Soft Autumn.
