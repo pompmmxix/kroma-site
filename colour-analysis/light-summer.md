@@ -27,8 +27,8 @@ signs:
 - Silver and white gold suit you better than yellow gold
 - Warm oranges and golden yellows are less flattering near your face
 wearing:
-- Swap black for soft navy, slate or light grey
-- Soft white and cream both work; keep them soft rather than stark
+- Swap black for slate, grey or light grey
+- Soft white works best; keep it soft rather than stark
 - 'Keep contrast low: tone-on-tone pastels look polished'
 - Silver, platinum, pearls and rose gold suit you
 makeup:
@@ -80,8 +80,8 @@ details:
     |---|---|---|
     | Undertone | Cool | Warm |
     | Best pinks | Powder pink, soft rose | Peach, warm pink, light coral |
-    | Best blues | Powder blue, periwinkle | Light aqua, warm sky blue |
-    | Best white | Soft white | Cream, warm ivory |
+    | Best blues | Powder blue, periwinkle | Light aqua, warm light blue |
+    | Best white | Soft white | Cream |
     | Metals | Silver, white gold | Yellow and rose gold |
 
     A quick test: hold powder pink and peach under your face in daylight. If powder pink looks fresh and peach looks sallow, you're more likely Light Summer.
@@ -91,7 +91,7 @@ details:
 faq:
 - q: Can Light Summer wear black?
   a: >-
-    It's the hardest colour for Light Summer, because it's far deeper than your colouring. Soft navy, grey and light charcoal give structure without weighing you down.
+    It's the hardest colour for Light Summer, because it's far deeper than your colouring. Slate, grey and cool brown give structure without weighing you down.
 - q: What white should Light Summer wear?
   a: >-
     Soft white or a cool off-white. Stark optic white can be a little harsh, and creamy ivory can look yellow next to cool skin.
@@ -103,11 +103,11 @@ faq:
     Cool, leaning neutral. It borders Light Spring, so it's the least blue of the Summers, but its best colours still lean cool.
 - q: What are the best neutrals for Light Summer?
   a: >-
-    Soft navy, grey, light charcoal, soft white and cool beige. Build a capsule wardrobe from these, then add power colours like powder blue, lavender, soft pink and light teal.
+    Soft white, light grey, grey, slate, cool taupe, cool beige and cool brown. Build a capsule wardrobe from these, then add power colours like powder blue, lavender, soft pink and periwinkle.
 cta_heading: Check your clothes against the Light Summer palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Light Summer pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/light-summer/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-20
 ---
 
 Light Summer's leading trait is lightness, so dark and heavy colours overwhelm it. Its second trait is coolness, which separates it from the golden Light Spring.

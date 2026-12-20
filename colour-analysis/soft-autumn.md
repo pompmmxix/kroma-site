@@ -27,7 +27,6 @@ signs:
 - Gold looks better than silver, but brushed or antique gold beats shiny
 - Bright, clear colours wash you out or look loud
 wearing:
-- 'Your neutrals: beige, cream, navy and charcoal, plus camel, olive and brown from your main colours'
 - Swap white for oatmeal, cream or ecru
 - Keep contrast low and mix textures instead of strong colours
 - Brushed gold, bronze and wood suit you
@@ -79,9 +78,9 @@ details:
     | | Soft Autumn | Soft Summer |
     |---|---|---|
     | Undertone | Warm-neutral | Cool-neutral |
-    | Best pinks | Peach, salmon, warm coral | Dusty rose, mauve |
+    | Best pinks | Salmon, warm dusty rose | Cool dusty rose, mauve |
     | Best greens | Olive, moss, khaki | Sage, sea glass, grey-green |
-    | Neutrals | Camel, warm taupe, chocolate | Charcoal, cool taupe, soft navy |
+    | Neutrals | Camel, warm taupe, brown | Charcoal, cool taupe, soft navy |
     | Metals | Brushed gold, bronze | Brushed silver, pewter |
 
     A quick test: hold peach and dusty rose under your face in daylight. If peach brings colour to your skin and dusty rose looks greyish on you, you're more likely Soft Autumn.
@@ -91,23 +90,23 @@ details:
 faq:
 - q: Can Soft Autumn wear black?
   a: >-
-    It's one of the hardest colours for Soft Autumn, because it's much deeper and starker than your colouring. Chocolate, charcoal, soft navy or deep olive look polished without the harshness.
+    It's one of the hardest colours for Soft Autumn, because it's much deeper and starker than your colouring. Brown, charcoal or deep olive look polished without the harshness.
 - q: What white should Soft Autumn wear?
   a: >-
-    Cream, ivory or oatmeal. Optic white looks harsh, and cool, grey-toned whites can make your skin look sallow.
+    Cream or oatmeal. Optic white looks harsh, and cool, grey-toned whites can make your skin look sallow.
 - q: Is Soft Autumn warm or cool?
   a: >-
     Warm-neutral. It's the coolest of the Autumn seasons because it borders Soft Summer, but its best colours still have a golden base.
 - q: What pinks suit Soft Autumn?
   a: >-
-    Warm, muted pinks: salmon, peach, soft coral, terracotta pink and rose-brown. Bright fuchsia and icy pink are the hardest.
+    Warm, muted pinks: salmon, warm dusty rose, terracotta pink and rose-brown. Bright fuchsia and icy pink are the hardest.
 - q: What are the best neutrals for Soft Autumn?
   a: >-
-    Navy, charcoal, beige, cream, camel, khaki and soft chocolate. Build a capsule wardrobe from these, then add power colours like olive, soft teal, mustard and coral.
+    Taupe, camel, beige, stone, khaki, cream, brown and charcoal. Build a capsule wardrobe from these, then add power colours like olive, soft teal, salmon and dusty rose.
 cta_heading: Check your clothes against the Soft Autumn palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Soft Autumn pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/soft-autumn/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-20
 ---
 
 Soft Autumn's leading trait is softness, so vivid colours look loud on it. Its second trait is warmth, which separates it from the cooler, greyer Soft Summer.

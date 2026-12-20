@@ -27,8 +27,8 @@ signs:
 - Gold jewellery, especially light or rose gold, looks natural
 - You look washed out in dusty, greyed colours
 wearing:
-- Swap black for warm navy, light charcoal or soft camel as your darkest neutral
-- Choose ivory or cream over stark white
+- Swap black for light brown or a clear mid blue as your darkest neutral
+- Choose cream over stark white
 - 'Keep contrast gentle: light top with mid-tone bottoms works better than black and white'
 - Light gold, rose gold and polished brass suit you
 makeup:
@@ -80,8 +80,8 @@ details:
     |---|---|---|
     | Undertone | Warm | Cool |
     | Best pinks | Peach, warm pink, light coral | Powder pink, soft rose |
-    | Best blues | Light aqua, warm sky blue | Powder blue, periwinkle |
-    | Best white | Cream, warm ivory | Soft white |
+    | Best blues | Light aqua, warm light blue | Powder blue, periwinkle |
+    | Best white | Cream | Soft white |
     | Metals | Yellow and rose gold | Silver, white gold |
 
     A quick test: hold peach and powder pink under your face in daylight. If peach makes you look fresh and powder pink looks flat, you're more likely Light Spring.
@@ -91,23 +91,23 @@ details:
 faq:
 - q: Can Light Spring wear black?
   a: >-
-    It's the hardest colour for Light Spring, because it's far deeper than your colouring. Navy, soft charcoal, warm grey or camel give structure without weighing you down.
+    It's the hardest colour for Light Spring, because it's far deeper than your colouring. Light brown, warm light grey or a clear mid blue give structure without weighing you down.
 - q: What white should Light Spring wear?
   a: >-
-    Cream, ivory or a warm soft white. Stark optic white can look a bit cold and harsh.
+    Cream. Stark optic white can look a bit cold and harsh.
 - q: Can Light Spring wear grey?
   a: >-
-    Yes, if it's light and warm, like a warm dove grey or stone. Dark charcoal and blue-grey are harder.
+    Yes, if it's light and warm, like a warm light grey. Dark charcoal and blue-grey are harder.
 - q: Is Light Spring warm or cool?
   a: >-
     Warm, leaning neutral. It borders Light Summer, so it's the least golden of the Springs, but its best colours still have a warm, clear base.
 - q: What are the best neutrals for Light Spring?
   a: >-
-    Cream, beige, camel, light warm grey and soft navy. Build a capsule wardrobe from these, then add power colours like light aqua, buttercup yellow, coral and light green.
+    Cream, beige, warm light grey and light brown, with a clear mid blue as your darkest. Build a capsule wardrobe from these, then add power colours like light aqua, buttercup yellow, coral and mint.
 cta_heading: Check your clothes against the Light Spring palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Light Spring pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/light-spring/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-20
 ---
 
 Light Spring sits between Warm Spring and Light Summer. Its leading trait is lightness, so heavy, dark colours tend to overpower it. Its second trait is warmth, which is what separates it from the cooler, rosier Light Summer.

@@ -23,11 +23,10 @@ breadcrumbs:
   url: /colour-analysis/
 signs:
 - Gold jewellery looks far better than silver
-- Cream and ivory flatter you more than white
+- Cream flatters you more than white
 - Bright warm colours (coral, turquoise, sunflower yellow) bring your face to life
 - Cool pinks and icy blues are less flattering near your face
 wearing:
-- 'Your neutrals: navy, charcoal, chocolate brown, cream and beige'
 - Wear your warmest, clearest colours near your face
 - Gold, brass and copper jewellery suit you best
 - 'Add colour freely: you can carry more saturation than Light Spring'
@@ -82,7 +81,7 @@ details:
     | Best oranges | Tangerine, apricot | Rust, pumpkin, terracotta |
     | Best greens | Grass green, warm turquoise | Olive, moss, deep teal |
     | Best yellows | Golden yellow, buttercup | Mustard, marigold |
-    | Neutrals | Light camel, warm ivory, golden tan | Chocolate, camel, olive |
+    | Neutrals | Light camel, cream, warm beige | Chocolate, camel, olive |
 
     A quick test: hold bright tangerine and rust under your face in daylight. If tangerine makes you glow and rust looks heavy, you're more likely Warm Spring.
 - heading: Warm Spring vs Light Spring and Bright Spring
@@ -94,20 +93,20 @@ faq:
     Yes. Different colour analysis systems use different names for the same season. True Spring and Warm Spring both describe the warmest Spring type.
 - q: Can Warm Spring wear black?
   a: >-
-    It's one of the harder colours for Warm Spring, because it's cool and very dark. Navy, warm brown and charcoal work better. If you love black, wear it below the waist and keep a warm, bright colour near your face.
+    It's one of the harder colours for Warm Spring, because it's cool and very dark. Warm brown and camel work better. If you love black, wear it below the waist and keep a warm, bright colour near your face.
 - q: What white should Warm Spring wear?
   a: >-
-    Cream, ivory or warm white. Stark optic white looks cold next to golden skin.
+    Cream. Stark optic white looks cold next to golden skin.
 - q: Can Warm Spring wear silver?
   a: >-
     Yellow gold usually looks better. If you like silver, mix it with gold, or choose warm-toned mixed-metal pieces.
 - q: What are the best neutrals for Warm Spring?
   a: >-
-    Navy, cream, beige, camel, warm brown and golden tan. Build a capsule wardrobe from these, then add power colours like coral, golden yellow, warm green and turquoise.
+    Cream, beige, camel and warm brown. Build a capsule wardrobe from these, then add power colours like coral, golden yellow, warm green and turquoise.
 cta_heading: Check your clothes against the Warm Spring palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Warm Spring pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/warm-spring/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-20
 ---
 
 Warm Spring's leading trait is warmth, and its second trait is clarity. It sits between Light Spring, Bright Spring and Warm Autumn. Unlike Warm Autumn, its colours are clear and fresh rather than earthy and muted.

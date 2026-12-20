@@ -27,7 +27,6 @@ signs:
 - Silver and white gold suit you, though you can wear both metals
 - Muted, dusty colours make you look tired
 wearing:
-- Your neutrals are black, charcoal, deep navy and pure white
 - 'High contrast works: black and white, or a jewel tone with black'
 - Silver, platinum and white gold suit you
 - Use warm earth tones away from your face, or in deep versions
@@ -79,8 +78,8 @@ details:
     | | Deep Winter | Deep Autumn |
     |---|---|---|
     | Undertone | Cool | Warm |
-    | Best white | Pure white | Cream, ivory |
-    | Best reds | Blue-red, cherry, wine | Brick, tomato, rust-red |
+    | Best white | Pure white | Cream |
+    | Best reds | Blue-red, cherry, burgundy | Brick, tomato, rust-red |
     | Best greens | Emerald, pine | Olive, forest, deep teal |
     | Black | One of your best colours | Wearable; chocolate is softer |
     | Metals | Silver, platinum | Gold, bronze, copper |
@@ -108,7 +107,7 @@ faq:
 cta_heading: Check your clothes against the Deep Winter palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Deep Winter pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/deep-winter/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-20
 ---
 
 Deep Winter's leading trait is depth, and its second trait is coolness. It's the season that suits true black best. Compared with Deep Autumn, its colours are cooler and clearer.

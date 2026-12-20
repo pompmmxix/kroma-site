@@ -27,10 +27,9 @@ signs:
 - Icy pastels and pure jewel tones both suit you
 - Orange, camel and mustard are less flattering near your face
 wearing:
-- Your neutrals are black, pure white, charcoal, navy and cool grey
 - 'High contrast suits you: black and white is your classic'
 - Silver, platinum, white gold and diamonds suit you
-- Swap warm browns for charcoal or cool taupe
+- Swap warm browns for charcoal or cool grey
 makeup:
   lips: True blue-red, fuchsia, cool berry and cool pink.
   cheeks: Cool pink, fuchsia and berry, kept sheer.
@@ -82,7 +81,7 @@ details:
     | Black | One of your best colours | Too harsh; navy or charcoal instead |
     | Best white | Pure white | Soft white |
     | Best pinks | Fuchsia, magenta | Rose, raspberry |
-    | Best blues | Royal, cobalt | Periwinkle, cornflower |
+    | Best blues | Royal, cobalt | Soft blue, light blue |
 
     A quick test: wear pure black and white together, then soft navy and soft white. If black and white looks crisp rather than harsh, you're more likely Cool Winter.
 - heading: Cool Winter vs Deep Winter and Bright Winter
@@ -97,17 +96,17 @@ faq:
     Silver, platinum and white gold usually look better. If you like gold, try a cool, pale white gold, or mix it with silver.
 - q: Can Cool Winter wear brown?
   a: >-
-    Warm browns are among the hardest colours for Cool Winter. If you want a brown, choose a cool, dark one close to charcoal or black-brown, or use cool taupe instead.
+    Warm browns are among the hardest colours for Cool Winter. If you want a brown, choose a cool, dark one close to charcoal or black-brown, or use charcoal instead.
 - q: Can Cool Winter wear pastels?
   a: >-
-    Yes, if they're icy. Icy pink, icy blue, icy lavender and icy mint (pastels with a lot of white in them) suit Cool Winter, especially next to black or navy. Dusty or warm pastels like peach don't.
+    Yes, if they're icy. Icy pink and an icy powder blue (pastels with a lot of white in them) suit Cool Winter, especially next to black or navy. Dusty or warm pastels like peach don't.
 - q: What are the best neutrals for Cool Winter?
   a: >-
     Black, pure white, charcoal, navy and cool grey. Build a capsule wardrobe from these, then add jewel tones like royal blue, emerald, fuchsia and true red.
 cta_heading: Check your clothes against the Cool Winter palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Cool Winter pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/cool-winter/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-20
 ---
 
 Cool Winter's leading trait is coolness, and its second trait is clarity. It sits between Deep Winter, Bright Winter and Cool Summer. Compared with Cool Summer, its colours are sharper and higher-contrast.

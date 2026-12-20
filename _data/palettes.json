@@ -10,34 +10,36 @@
         "role": "primary",
         "colours": [
           {
-            "colour": "Light Blue",
-            "note": "Its light, warm undertone beautifully complements Light Spring's delicate brightness.",
-            "hex": "#97d5ed"
-          },
-          {
-            "colour": "Yellow",
-            "note": "A clear, warm yellow mirrors Light Spring's sunny disposition and light quality.",
-            "hex": "#ffde81"
+            "colour": "Peach",
+            "hex": "#fdb278"
           },
           {
             "colour": "Coral",
-            "note": "This vibrant, warm hue enhances Light Spring's natural glow and fresh appearance.",
-            "hex": "#ffa083"
-          },
-          {
-            "colour": "Light Green",
-            "note": "A fresh, clear green reflects Light Spring's gentle warmth and low depth.",
-            "hex": "#cce796"
+            "hex": "#e47d70"
           },
           {
             "colour": "Pink",
-            "note": "A clear, warm pink brightens the face without overpowering Light Spring's lightness.",
-            "hex": "#ffb9cc"
+            "hex": "#f28eb7"
           },
           {
-            "colour": "Red",
-            "note": "A vibrant, warm red adds joyful energy without appearing too heavy for Light Spring.",
-            "hex": "#ff5537"
+            "colour": "Mint",
+            "hex": "#a6f5a8"
+          },
+          {
+            "colour": "Aqua",
+            "hex": "#5ce6c3"
+          },
+          {
+            "colour": "Lilac",
+            "hex": "#d2a1f8"
+          },
+          {
+            "colour": "Yellow",
+            "hex": "#eae378"
+          },
+          {
+            "colour": "Light Blue",
+            "hex": "#91d1fa"
           }
         ]
       },
@@ -47,71 +49,24 @@
         "role": "foundation",
         "colours": [
           {
-            "colour": "Navy",
-            "note": "A brighter, warmer navy provides depth without overwhelming Light Spring's lightness.",
-            "hex": "#384e73"
-          },
-          {
-            "colour": "Charcoal",
-            "note": "A softer alternative to black, providing subtle depth that respects Light Spring's low contrast.",
-            "hex": "#64615d"
-          },
-          {
             "colour": "Cream",
-            "note": "This soft, warm neutral provides a luminous foundation, ideal for Light Spring's warmth.",
-            "hex": "#f3ecde"
+            "hex": "#fef7c9"
           },
           {
             "colour": "Beige",
-            "note": "A light, warm beige offers a natural, grounding base for Light Spring's palette.",
-            "hex": "#e8cc9c"
+            "hex": "#e6d9ad"
           },
           {
-            "colour": "Camel",
-            "note": "Its rich, warm golden undertone perfectly complements Light Spring's natural warmth.",
-            "hex": "#daad7a"
+            "colour": "Light Grey",
+            "hex": "#d1dacd"
           },
           {
-            "colour": "Grey",
-            "note": "A warm, clear light grey serves as a delicate and balanced neutral for Light Spring.",
-            "hex": "#b7b1a9"
-          }
-        ]
-      },
-      {
-        "name": "Wear with Intention",
-        "description": "Use these colours to add intrigue and accent, pairing them thoughtfully to enhance your overall look.",
-        "role": "accent",
-        "colours": [
-          {
-            "colour": "Orange",
-            "note": "A vibrant, clear orange adds playful warmth, best as an accent for Light Spring.",
-            "hex": "#ff993e"
+            "colour": "Light Brown",
+            "hex": "#a88867"
           },
           {
-            "colour": "Mustard",
-            "note": "Its golden richness adds a touch of earthy warmth, ideal as an intentional accent.",
-            "hex": "#e9ae38"
-          },
-          {
-            "colour": "Burgundy",
-            "note": "A rich, warm burgundy adds depth, best worn as an accent or away from the face.",
-            "hex": "#84393e"
-          },
-          {
-            "colour": "Lavender",
-            "note": "A delicate, warm lavender introduces a sophisticated accent without overpowering Light Spring.",
-            "hex": "#c1ace8"
-          },
-          {
-            "colour": "Brown",
-            "note": "A light, warm brown provides gentle grounding, suitable for intentional, subtle accents.",
-            "hex": "#936a41"
-          },
-          {
-            "colour": "Teal",
-            "note": "A brighter, warmer teal provides a lively accent, enhancing Light Spring's clear, warm features.",
-            "hex": "#43ada0"
+            "colour": "Blue",
+            "hex": "#5e7295"
           }
         ]
       }
@@ -129,33 +84,39 @@
         "colours": [
           {
             "colour": "Coral",
-            "note": "Its vibrant warmth and clarity perfectly harmonize with your radiant Spring glow.",
-            "hex": "#ff6d3d"
+            "hex": "#f86146"
+          },
+          {
+            "colour": "Peach",
+            "hex": "#fab375"
           },
           {
             "colour": "Yellow",
-            "note": "A clear, sunny yellow reflects your golden undertones and brings out your natural brightness.",
-            "hex": "#ffd060"
-          },
-          {
-            "colour": "Green",
-            "note": "This fresh, clear green echoes the vibrancy and warmth of new growth, enhancing your clarity.",
-            "hex": "#497e1b"
-          },
-          {
-            "colour": "Teal",
-            "note": "A bright, warm blue-green that brings a sparkling freshness and enhances your luminous quality.",
-            "hex": "#108c7b"
+            "hex": "#ead400"
           },
           {
             "colour": "Orange",
-            "note": "Its clear, energetic warmth beautifully complements your golden complexion and effervescent spirit.",
-            "hex": "#d38200"
+            "hex": "#ed7e00"
           },
           {
-            "colour": "Light Blue",
-            "note": "A clear, warm sky blue that feels refreshing and adds a lovely luminosity to your face.",
-            "hex": "#74c2d9"
+            "colour": "Red",
+            "hex": "#cd3d00"
+          },
+          {
+            "colour": "Turquoise",
+            "hex": "#21c2a4"
+          },
+          {
+            "colour": "Green",
+            "hex": "#59a906"
+          },
+          {
+            "colour": "Blue",
+            "hex": "#006fd9"
+          },
+          {
+            "colour": "Gold",
+            "hex": "#e3b000"
           }
         ]
       },
@@ -165,61 +126,20 @@
         "role": "foundation",
         "colours": [
           {
-            "colour": "Navy",
-            "note": "A deep, warm-leaning neutral that offers sophisticated contrast without overwhelming your brightness.",
-            "hex": "#14294c"
-          },
-          {
-            "colour": "Charcoal",
-            "note": "A softer, clear dark grey that provides grounding depth while maintaining your clear quality.",
-            "hex": "#3f3a33"
-          },
-          {
             "colour": "Cream",
-            "note": "A rich, warm off-white that perfectly complements your golden undertones, softer than stark white.",
-            "hex": "#f6efe1"
+            "hex": "#fef8bc"
           },
           {
-            "colour": "Beige",
-            "note": "A clear, warm medium neutral that provides a sophisticated base and gentle warmth.",
-            "hex": "#dab881"
+            "colour": "Camel",
+            "hex": "#c49f63"
           },
           {
             "colour": "Brown",
-            "note": "A clear, warm medium brown that adds earthy depth and a rich, grounded feel to your palette.",
-            "hex": "#693f00"
-          }
-        ]
-      },
-      {
-        "name": "Wear with Intention",
-        "description": "These colours add intriguing accents and depth when paired thoughtfully, particularly away from the face.",
-        "role": "accent",
-        "colours": [
-          {
-            "colour": "Red",
-            "note": "A clear, warm tomato red provides an energetic accent, worn with a bright intention.",
-            "hex": "#d92700"
+            "hex": "#643e0f"
           },
           {
-            "colour": "Burgundy",
-            "note": "A deeper, rich, warm burgundy can add sophisticated depth as an accent, ensuring clear warmth.",
-            "hex": "#78212c"
-          },
-          {
-            "colour": "Mustard",
-            "note": "A vibrant, deep warm yellow that adds a unique and earthy accent, complementing your warmth.",
-            "hex": "#cf9400"
-          },
-          {
-            "colour": "Pink",
-            "note": "A clear, warm peachy-pink that provides a gentle and fresh accent, harmonizing with your glow.",
-            "hex": "#fd9cb8"
-          },
-          {
-            "colour": "Purple",
-            "note": "A clear, warm purple, like a rich violet, adds a lively, distinctive touch as an accent.",
-            "hex": "#79258a"
+            "colour": "Beige",
+            "hex": "#e9d9a6"
           }
         ]
       }
@@ -236,34 +156,40 @@
         "role": "primary",
         "colours": [
           {
-            "colour": "Red",
-            "note": "Vibrant, clear, warm red enhances Bright Spring's natural glow.",
-            "hex": "#cb2400"
+            "colour": "Coral",
+            "hex": "#fc5c44"
           },
           {
-            "colour": "Coral",
-            "note": "Its bright, warm, and clear nature perfectly complements a Bright Spring's vibrancy.",
-            "hex": "#ff5d22"
+            "colour": "Red",
+            "hex": "#db2e00"
+          },
+          {
+            "colour": "Fuchsia",
+            "hex": "#c4006f"
+          },
+          {
+            "colour": "Turquoise",
+            "hex": "#00c3a6"
           },
           {
             "colour": "Yellow",
-            "note": "Sunny, clear yellow mirrors the light and bright quality of this season.",
-            "hex": "#ffd346"
+            "hex": "#e2d700"
+          },
+          {
+            "colour": "Lime",
+            "hex": "#abe900"
           },
           {
             "colour": "Green",
-            "note": "A lively, warm, and clear green amplifies the fresh essence of Bright Spring.",
-            "hex": "#367800"
+            "hex": "#40ad00"
           },
           {
-            "colour": "Teal",
-            "note": "This clear, bright, and warm blue-green brings out Bright Spring's sparkle.",
-            "hex": "#008278"
+            "colour": "Blue",
+            "hex": "#005ad0"
           },
           {
-            "colour": "Pink",
-            "note": "A vibrant, clear, and warm pink harmonizes with a Bright Spring's luminous complexion.",
-            "hex": "#ff92b3"
+            "colour": "Purple",
+            "hex": "#8d29a2"
           }
         ]
       },
@@ -273,61 +199,24 @@
         "role": "foundation",
         "colours": [
           {
+            "colour": "Cream",
+            "hex": "#fbf9c4"
+          },
+          {
             "colour": "Navy",
-            "note": "A clear, warm navy offers a sophisticated, grounding foundation without overwhelming Bright Spring.",
-            "hex": "#0e2957"
+            "hex": "#1b244a"
           },
           {
             "colour": "Charcoal",
-            "note": "This softer neutral provides depth while maintaining the clarity a Bright Spring needs.",
-            "hex": "#3f3d3a"
+            "hex": "#484c4b"
           },
           {
-            "colour": "Cream",
-            "note": "Its warm, soft luminescence makes it a perfect, gentle neutral for Bright Spring.",
-            "hex": "#f6efe1"
+            "colour": "Brown",
+            "hex": "#61390c"
           },
           {
             "colour": "Camel",
-            "note": "A clear, warm medium neutral that provides elegant balance for Bright Spring.",
-            "hex": "#cf954c"
-          },
-          {
-            "colour": "Beige",
-            "note": "A warm, clear beige works as a light, foundational neutral that brightens Bright Springs.",
-            "hex": "#dfbb7a"
-          }
-        ]
-      },
-      {
-        "name": "Wear with Intention",
-        "description": "Use these colours as accents or away from the face to add depth and harmonious interest.",
-        "role": "accent",
-        "colours": [
-          {
-            "colour": "Brown",
-            "note": "A clear, medium-warm brown offers earthy depth without being too heavy for Bright Spring.",
-            "hex": "#713f00"
-          },
-          {
-            "colour": "Mustard",
-            "note": "This rich, warm, and clear hue provides an exciting, vibrant accent for Bright Spring.",
-            "hex": "#c28d00"
-          },
-          {
-            "colour": "Light Blue",
-            "note": "A clear, warm light blue offers a refreshing accent to Bright Spring's palette.",
-            "hex": "#70c5e7"
-          },
-          {
-            "colour": "Purple",
-            "note": "A clear, warm, medium-depth purple adds a sophisticated and vibrant touch for Bright Spring.",
-            "hex": "#7f1e9b"
-          },
-          {
-            "colour": "Burgundy",
-            "note": "This rich, warm, and clear hue provides depth as an intentional accent for Bright Spring.",
-            "hex": "#780f23"
+            "hex": "#c4a062"
           }
         ]
       }
@@ -344,34 +233,36 @@
         "role": "primary",
         "colours": [
           {
-            "colour": "Light Blue",
-            "note": "Its delicate coolness enhances the inherent lightness of this season.",
-            "hex": "#a4cdeb"
+            "colour": "Pink",
+            "hex": "#e595c0"
+          },
+          {
+            "colour": "Powder Blue",
+            "hex": "#b4d0fd"
+          },
+          {
+            "colour": "Sky",
+            "hex": "#80b9f9"
+          },
+          {
+            "colour": "Periwinkle",
+            "hex": "#8c90db"
           },
           {
             "colour": "Lavender",
-            "note": "Perfectly captures the cool, muted, and light essence.",
-            "hex": "#acabd1"
+            "hex": "#c1a2ee"
           },
           {
-            "colour": "Pink",
-            "note": "A soft, cool, and light shade that brightens the complexion beautifully.",
-            "hex": "#e1b2cf"
+            "colour": "Lilac",
+            "hex": "#d6aff1"
           },
           {
-            "colour": "Teal",
-            "note": "A muted, cool-leaning shade that adds a touch of sophisticated colour.",
-            "hex": "#60939a"
+            "colour": "Mint",
+            "hex": "#a4f4bb"
           },
           {
-            "colour": "Light Green",
-            "note": "A gentle, cool, and soft hue that harmonizes with the season's lightness.",
-            "hex": "#b7d0a8"
-          },
-          {
-            "colour": "Cream",
-            "note": "A soft, off-white that provides a gentle, light base without harshness.",
-            "hex": "#ebe8de"
+            "colour": "Aqua",
+            "hex": "#6de2cf"
           }
         ]
       },
@@ -381,29 +272,32 @@
         "role": "foundation",
         "colours": [
           {
-            "colour": "Navy",
-            "note": "A grounding, cool neutral that offers depth without overwhelming lightness.",
-            "hex": "#384364"
+            "colour": "White",
+            "hex": "#e4e4e4"
           },
           {
-            "colour": "Charcoal",
-            "note": "Provides cool, muted depth for structure, a great alternative to harsh black.",
-            "hex": "#575d63"
+            "colour": "Light Grey",
+            "hex": "#ccd0ca"
           },
           {
             "colour": "Grey",
-            "note": "A versatile, cool mid-tone that perfectly complements the season's softness.",
-            "hex": "#9da4ab"
+            "hex": "#929591"
           },
           {
-            "colour": "White",
-            "note": "A clean, crisp choice that works best in softer or off-white versions for lightness.",
-            "hex": "#eff3f7"
+            "colour": "Taupe",
+            "hex": "#b9a283"
           },
           {
             "colour": "Beige",
-            "note": "A soft, muted, and light-leaning neutral that provides gentle warmth.",
-            "hex": "#ccc3a3"
+            "hex": "#e6d8b4"
+          },
+          {
+            "colour": "Brown",
+            "hex": "#866448"
+          },
+          {
+            "colour": "Slate",
+            "hex": "#5a6f7c"
           }
         ]
       },
@@ -413,29 +307,16 @@
         "role": "accent",
         "colours": [
           {
-            "colour": "Burgundy",
-            "note": "A richer, muted red that adds depth and sophistication when used as an accent.",
-            "hex": "#87565d"
+            "colour": "Yellow",
+            "hex": "#f8f795"
           },
           {
-            "colour": "Blue",
-            "note": "A deeper, yet still soft and cool, blue that provides versatile accent opportunities.",
-            "hex": "#6d85b1"
+            "colour": "Berry",
+            "hex": "#982643"
           },
           {
-            "colour": "Purple",
-            "note": "A medium, muted purple offering a more saturated cool tone for deliberate use.",
-            "hex": "#7860ad"
-          },
-          {
-            "colour": "Olive",
-            "note": "A cool-leaning, muted olive green that adds earthy depth as an accent.",
-            "hex": "#80946c"
-          },
-          {
-            "colour": "Brown",
-            "note": "A cool, muted brown that works well for grounding elements away from the face.",
-            "hex": "#836253"
+            "colour": "Teal",
+            "hex": "#00928a"
           }
         ]
       }
@@ -452,34 +333,32 @@
         "role": "primary",
         "colours": [
           {
-            "colour": "Light Blue",
-            "note": "A gentle, cool blue mirroring Cool Summer's serene, soft nature.",
-            "hex": "#92adc0"
-          },
-          {
             "colour": "Pink",
-            "note": "A soft, muted cool pink that brightens without overwhelming delicate features.",
-            "hex": "#cfa8c2"
+            "hex": "#e198c0"
           },
           {
-            "colour": "Lavender",
-            "note": "A cool, muted purple enhancing the season's gentle harmony and coolness.",
-            "hex": "#9090b2"
+            "colour": "Dusty Rose",
+            "hex": "#c0737c"
           },
           {
-            "colour": "Teal",
-            "note": "A medium, soft blue-green that subtly complements Cool Summer's cool undertones.",
-            "hex": "#558089"
+            "colour": "Mauve",
+            "hex": "#a97290"
           },
           {
-            "colour": "Burgundy",
-            "note": "A rich, cool-toned red with a purple hint, offering sophisticated depth.",
-            "hex": "#6c343f"
+            "colour": "Plum",
+            "hex": "#6e3562"
+          },
+          {
+            "colour": "Blue",
+            "hex": "#445893"
+          },
+          {
+            "colour": "Light Blue",
+            "hex": "#92c3f4"
           },
           {
             "colour": "Green",
-            "note": "A soft, cool, and slightly muted green that harmonizes naturally with the season.",
-            "hex": "#487c63"
+            "hex": "#6aa26b"
           }
         ]
       },
@@ -490,28 +369,35 @@
         "colours": [
           {
             "colour": "Navy",
-            "note": "A sophisticated cool dark neutral providing excellent depth and foundation for Cool Summers.",
-            "hex": "#252e4a"
-          },
-          {
-            "colour": "Charcoal",
-            "note": "A deep, muted cool grey, a soft alternative to black, complementing cool undertones.",
-            "hex": "#3f4851"
+            "hex": "#1b2444"
           },
           {
             "colour": "Grey",
-            "note": "A versatile medium cool grey that harmonizes with the muted and cool aspects of the season.",
-            "hex": "#848e98"
+            "hex": "#929591"
+          },
+          {
+            "colour": "Light Grey",
+            "hex": "#d5ded1"
+          },
+          {
+            "colour": "Charcoal",
+            "hex": "#484c4b"
           },
           {
             "colour": "White",
-            "note": "A crisp, cool white that brings refreshing brightness without overwhelming the complexion.",
-            "hex": "#e9f2fc"
+            "hex": "#efe6e8"
           },
           {
             "colour": "Brown",
-            "note": "A cool, muted brown that grounds the palette subtly, offering an earthy feel.",
-            "hex": "#705447"
+            "hex": "#583d29"
+          },
+          {
+            "colour": "Taupe",
+            "hex": "#baa184"
+          },
+          {
+            "colour": "Slate",
+            "hex": "#526573"
           }
         ]
       },
@@ -521,29 +407,16 @@
         "role": "accent",
         "colours": [
           {
-            "colour": "Black",
-            "note": "A stark neutral best used for accessories or lower garments to avoid overwhelming the face.",
-            "hex": "#1f2226"
-          },
-          {
-            "colour": "Red",
-            "note": "A cool-leaning, medium-intensity red that can be used sparingly as a vibrant accent.",
-            "hex": "#c73853"
-          },
-          {
-            "colour": "Olive",
-            "note": "A muted, cool-toned olive green, adding earthy sophistication when paired away from the face.",
-            "hex": "#70815e"
-          },
-          {
-            "colour": "Blue",
-            "note": "A deeper, more saturated cool blue, suitable for intentional, controlled use.",
-            "hex": "#566daf"
-          },
-          {
             "colour": "Purple",
-            "note": "A richer, deeper cool purple, excellent for adding depth and luxury as an accent.",
-            "hex": "#5f5099"
+            "hex": "#663582"
+          },
+          {
+            "colour": "Berry",
+            "hex": "#a3294f"
+          },
+          {
+            "colour": "Burgundy",
+            "hex": "#57142e"
           }
         ]
       }
@@ -560,34 +433,32 @@
         "role": "primary",
         "colours": [
           {
-            "colour": "Light Blue",
-            "note": "Soft, cool, and light, perfectly echoing Soft Summer's gentle nature.",
-            "hex": "#91abbf"
+            "colour": "Dusty Rose",
+            "hex": "#b8787d"
           },
           {
-            "colour": "Lavender",
-            "note": "Muted, cool, and delicate, enhancing Soft Summer's soft glow.",
-            "hex": "#9592b4"
+            "colour": "Mauve",
+            "hex": "#a87291"
           },
           {
-            "colour": "Pink",
-            "note": "A dusty, muted rose pink, bringing out the natural flush of Soft Summer.",
-            "hex": "#c499ae"
+            "colour": "Plum",
+            "hex": "#663e5a"
           },
           {
             "colour": "Teal",
-            "note": "A softened, muted teal, providing gentle depth while staying cool and harmonious.",
-            "hex": "#527e83"
+            "hex": "#488d88"
           },
           {
-            "colour": "Green",
-            "note": "A muted, dusty sage green, reflecting Soft Summer's tranquil, cool essence.",
-            "hex": "#4c7a5d"
+            "colour": "Sage",
+            "hex": "#89a27d"
           },
           {
-            "colour": "Burgundy",
-            "note": "A soft, muted berry burgundy, adds gentle richness without being overpowering.",
-            "hex": "#754a50"
+            "colour": "Lavender",
+            "hex": "#baaada"
+          },
+          {
+            "colour": "Dusty Blue",
+            "hex": "#5e86a9"
           }
         ]
       },
@@ -598,28 +469,35 @@
         "colours": [
           {
             "colour": "Navy",
-            "note": "Essential cool neutral, provides depth without harshness, a Soft Summer staple.",
-            "hex": "#3b4258"
+            "hex": "#1b2444"
           },
           {
             "colour": "Charcoal",
-            "note": "A muted, deep grey, perfect cool neutral for Soft Summer's soft depth.",
-            "hex": "#474d52"
+            "hex": "#484c4b"
+          },
+          {
+            "colour": "Slate",
+            "hex": "#526572"
           },
           {
             "colour": "Grey",
-            "note": "A soft, medium grey, wonderfully complements the cool and muted palette.",
-            "hex": "#82888e"
+            "hex": "#929591"
           },
           {
-            "colour": "Cream",
-            "note": "A cool-toned, soft cream, gentler than stark white, ideal for Soft Summer's delicacy.",
-            "hex": "#e3e1db"
+            "colour": "Taupe",
+            "hex": "#b9a284"
           },
           {
             "colour": "Beige",
-            "note": "A cool, muted taupe-beige, providing a subtle, sophisticated neutral base.",
-            "hex": "#afa88c"
+            "hex": "#e4daad"
+          },
+          {
+            "colour": "Brown",
+            "hex": "#583d28"
+          },
+          {
+            "colour": "White",
+            "hex": "#e4e4e4"
           }
         ]
       },
@@ -629,29 +507,20 @@
         "role": "accent",
         "colours": [
           {
-            "colour": "Brown",
-            "note": "A cool, muted taupe-brown, offers grounding without adding unwanted warmth.",
-            "hex": "#715548"
+            "colour": "Berry",
+            "hex": "#a72150"
           },
           {
-            "colour": "White",
-            "note": "A very soft, slightly off-white, used as an accent for gentle, harmonious contrast.",
-            "hex": "#e3e6ea"
+            "colour": "Pink",
+            "hex": "#d7a0b5"
           },
           {
-            "colour": "Yellow",
-            "note": "A soft, cool lemon yellow, used sparingly as a gentle, harmonious accent.",
-            "hex": "#bdc06e"
+            "colour": "Light Blue",
+            "hex": "#a4cdf4"
           },
           {
-            "colour": "Red",
-            "note": "A muted berry red, used as an accent for a gentle pop of cool colour.",
-            "hex": "#aa5861"
-          },
-          {
-            "colour": "Olive",
-            "note": "A soft, desaturated olive, works as an earthy, cool-leaning, muted accent.",
-            "hex": "#6d7e5b"
+            "colour": "Mint",
+            "hex": "#c2f2cd"
           }
         ]
       }
@@ -668,39 +537,28 @@
         "role": "primary",
         "colours": [
           {
+            "colour": "Dusty Rose",
+            "hex": "#ba777a"
+          },
+          {
+            "colour": "Salmon",
+            "hex": "#da9a82"
+          },
+          {
             "colour": "Olive",
-            "note": "A foundational earthy green that perfectly complements Soft Autumn's muted warmth.",
-            "hex": "#757c57"
+            "hex": "#72723c"
           },
           {
             "colour": "Teal",
-            "note": "A deep, soft blue-green that is both warm and gentle, enhancing natural depth.",
-            "hex": "#4a7670"
+            "hex": "#478e80"
           },
           {
-            "colour": "Mustard",
-            "note": "A rich, muted golden yellow that reflects Soft Autumn's warm undertones beautifully.",
-            "hex": "#aa8c54"
+            "colour": "Plum",
+            "hex": "#6b3b54"
           },
           {
-            "colour": "Burgundy",
-            "note": "A sophisticated, deep, and warm red that adds richness without being overpowering.",
-            "hex": "#693f40"
-          },
-          {
-            "colour": "Brown",
-            "note": "An essential warm, earthy neutral that provides grounding and natural harmony.",
-            "hex": "#69523e"
-          },
-          {
-            "colour": "Coral",
-            "note": "A soft, warm, and gentle peachy-pink that brightens without being too vivid.",
-            "hex": "#c6806a"
-          },
-          {
-            "colour": "Camel",
-            "note": "A classic warm tan, offering a sophisticated and natural medium depth.",
-            "hex": "#af967b"
+            "colour": "Dusty Blue",
+            "hex": "#5787aa"
           }
         ]
       },
@@ -710,24 +568,36 @@
         "role": "foundation",
         "colours": [
           {
-            "colour": "Navy",
-            "note": "A soft, muted navy provides depth without being stark, aligning with Soft Autumn's low chroma.",
-            "hex": "#374458"
+            "colour": "Taupe",
+            "hex": "#b7a383"
           },
           {
-            "colour": "Charcoal",
-            "note": "A gentle, muted grey that offers excellent depth without the harshness of true black.",
-            "hex": "#52504d"
+            "colour": "Camel",
+            "hex": "#bd975b"
           },
           {
             "colour": "Beige",
-            "note": "A warm, natural neutral that seamlessly blends with the earthy palette of Soft Autumn.",
-            "hex": "#b4a58c"
+            "hex": "#e7d8b4"
+          },
+          {
+            "colour": "Stone",
+            "hex": "#9f998a"
+          },
+          {
+            "colour": "Brown",
+            "hex": "#573e27"
+          },
+          {
+            "colour": "Khaki",
+            "hex": "#7e7f55"
+          },
+          {
+            "colour": "Charcoal",
+            "hex": "#484c4b"
           },
           {
             "colour": "Cream",
-            "note": "A soft, warm off-white that is much more flattering than pure white for Soft Autumn.",
-            "hex": "#ebe4d6"
+            "hex": "#fff6cf"
           }
         ]
       },
@@ -737,29 +607,28 @@
         "role": "accent",
         "colours": [
           {
-            "colour": "Red",
-            "note": "A muted, earthy red (like brick) works well as a grounding accent, not too bright.",
-            "hex": "#a9594e"
+            "colour": "Terracotta",
+            "hex": "#b87348"
+          },
+          {
+            "colour": "Rust",
+            "hex": "#924f3c"
+          },
+          {
+            "colour": "Sage",
+            "hex": "#7eb079"
+          },
+          {
+            "colour": "Mustard",
+            "hex": "#c8b26a"
+          },
+          {
+            "colour": "Mauve",
+            "hex": "#b76988"
           },
           {
             "colour": "Pink",
-            "note": "A soft, warm, peachy pink can be used sparingly for a gentle touch of colour.",
-            "hex": "#c799a5"
-          },
-          {
-            "colour": "Yellow",
-            "note": "A soft, muted yellow brightens without overpowering, best used in smaller doses.",
-            "hex": "#ceba68"
-          },
-          {
-            "colour": "Green",
-            "note": "A soft, mossy or sage green can add a lighter, delicate touch to an outfit.",
-            "hex": "#60815b"
-          },
-          {
-            "colour": "Light Blue",
-            "note": "A dusty, muted light blue brings a subtle coolness that still harmonises with warmth.",
-            "hex": "#8eacbc"
+            "hex": "#da9fb4"
           }
         ]
       }
@@ -776,34 +645,40 @@
         "role": "primary",
         "colours": [
           {
-            "colour": "Burgundy",
-            "note": "A deep, warm red that harmonizes with Autumn's rich, deep undertones.",
-            "hex": "#652d31"
+            "colour": "Rust",
+            "hex": "#a34213"
           },
           {
-            "colour": "Olive",
-            "note": "An earthy, muted green that perfectly complements Warm Autumn's natural warmth.",
-            "hex": "#6e744f"
+            "colour": "Terracotta",
+            "hex": "#c46b40"
           },
           {
             "colour": "Mustard",
-            "note": "A rich, golden yellow that enhances the warm and deep aspects of the season.",
-            "hex": "#b28632"
+            "hex": "#cc9d00"
           },
           {
-            "colour": "Teal",
-            "note": "A deep, warm blue-green that brings out the glow in warm skin tones.",
-            "hex": "#2c6b61"
-          },
-          {
-            "colour": "Brown",
-            "note": "A rich, warm chocolate brown; a fundamental deep and earthy staple.",
-            "hex": "#5a3f1f"
+            "colour": "Olive",
+            "hex": "#787100"
           },
           {
             "colour": "Orange",
-            "note": "A deep, fiery rust orange; vibrant and perfectly in sync with Autumn's warmth.",
-            "hex": "#af6700"
+            "hex": "#e48431"
+          },
+          {
+            "colour": "Red",
+            "hex": "#c14c1d"
+          },
+          {
+            "colour": "Coral",
+            "hex": "#e67255"
+          },
+          {
+            "colour": "Teal",
+            "hex": "#088f7c"
+          },
+          {
+            "colour": "Green",
+            "hex": "#68a53f"
           }
         ]
       },
@@ -813,24 +688,28 @@
         "role": "foundation",
         "colours": [
           {
-            "colour": "Navy",
-            "note": "A deep, slightly softened blue that serves as a versatile foundation neutral.",
-            "hex": "#1c2c46"
+            "colour": "Camel",
+            "hex": "#c49f63"
           },
           {
-            "colour": "Charcoal",
-            "note": "A soft, deep grey that provides a grounding, sophisticated neutral base.",
-            "hex": "#46413a"
+            "colour": "Brown",
+            "hex": "#613a0a"
           },
           {
-            "colour": "Beige",
-            "note": "A warm, golden-undertoned neutral, excellent for lighter layering.",
-            "hex": "#bfa986"
+            "colour": "Chocolate",
+            "hex": "#3c1d00"
           },
           {
             "colour": "Cream",
-            "note": "A soft, warm off-white that brightens without clashing with warm undertones.",
-            "hex": "#ece5d7"
+            "hex": "#fef8bc"
+          },
+          {
+            "colour": "Beige",
+            "hex": "#e9d9a6"
+          },
+          {
+            "colour": "Khaki",
+            "hex": "#7c7642"
           }
         ]
       },
@@ -840,24 +719,12 @@
         "role": "accent",
         "colours": [
           {
-            "colour": "Red",
-            "note": "A warm, earthy brick red that adds a confident pop of warmth and saturation.",
-            "hex": "#ae412d"
+            "colour": "Gold",
+            "hex": "#e6a124"
           },
           {
-            "colour": "Pink",
-            "note": "A muted, warm rose pink that provides a gentle, flattering accent.",
-            "hex": "#c698a4"
-          },
-          {
-            "colour": "Green",
-            "note": "A rich, deep mossy green that harmonizes as a natural, grounding accent.",
-            "hex": "#406128"
-          },
-          {
-            "colour": "Purple",
-            "note": "A deep, warm plum that adds elegance and depth as a sophisticated accent.",
-            "hex": "#663370"
+            "colour": "Burgundy",
+            "hex": "#62001c"
           }
         ]
       }
@@ -874,39 +741,44 @@
         "role": "primary",
         "colours": [
           {
-            "colour": "Burgundy",
-            "note": "A rich, deep, and warm red that perfectly complements Deep Autumn's intensity.",
-            "hex": "#591b21"
+            "colour": "Rust",
+            "hex": "#a44114"
           },
           {
-            "colour": "Olive",
-            "note": "This deep, earthy green highlights your warm undertones and rich appearance.",
-            "hex": "#4d5414"
-          },
-          {
-            "colour": "Teal",
-            "note": "A saturated, deep blue-green that harmonizes beautifully with your warmth.",
-            "hex": "#005753"
-          },
-          {
-            "colour": "Mustard",
-            "note": "A golden, deep yellow that echoes the rich, earthy warmth of your season.",
-            "hex": "#a27400"
-          },
-          {
-            "colour": "Brown",
-            "note": "Essential deep, warm brown for your powerful, grounded aesthetic.",
-            "hex": "#4e2e08"
+            "colour": "Terracotta",
+            "hex": "#c9663f"
           },
           {
             "colour": "Red",
-            "note": "A strong, warm, deep red that resonates with your natural intensity.",
-            "hex": "#8c1500"
+            "hex": "#c64621"
+          },
+          {
+            "colour": "Burgundy",
+            "hex": "#62001e"
+          },
+          {
+            "colour": "Mustard",
+            "hex": "#9f8400"
+          },
+          {
+            "colour": "Olive",
+            "hex": "#737304"
+          },
+          {
+            "colour": "Forest",
+            "hex": "#0a470a"
+          },
+          {
+            "colour": "Teal",
+            "hex": "#2b9181"
+          },
+          {
+            "colour": "Plum",
+            "hex": "#5a0e3d"
           },
           {
             "colour": "Orange",
-            "note": "A vibrant, deep, and warm orange that reflects your fiery essence.",
-            "hex": "#975600"
+            "hex": "#cb6f00"
           }
         ]
       },
@@ -916,66 +788,42 @@
         "role": "foundation",
         "colours": [
           {
-            "colour": "Navy",
-            "note": "A deep, soft navy that works as a sophisticated, warmer alternative to black.",
-            "hex": "#1f2d44"
+            "colour": "Chocolate",
+            "hex": "#3d1c01"
           },
           {
-            "colour": "Charcoal",
-            "note": "A deep, muted grey that provides a perfect balance of depth and softness.",
-            "hex": "#393632"
-          },
-          {
-            "colour": "Cream",
-            "note": "A rich, warm off-white that is more flattering than stark white for Deep Autumn.",
-            "hex": "#f5eee0"
+            "colour": "Brown",
+            "hex": "#61390c"
           },
           {
             "colour": "Camel",
-            "note": "This deep, golden beige is a true autumn neutral that adds warmth.",
-            "hex": "#967146"
+            "hex": "#c4a062"
           },
           {
-            "colour": "Beige",
-            "note": "A rich, warm, and medium-toned beige providing a versatile foundation.",
-            "hex": "#a38b64"
+            "colour": "Cream",
+            "hex": "#fbf9c4"
+          },
+          {
+            "colour": "Navy",
+            "hex": "#00163c"
+          },
+          {
+            "colour": "Charcoal",
+            "hex": "#484c4b"
+          },
+          {
+            "colour": "Black",
+            "hex": "#121212"
           }
         ]
       },
       {
         "name": "Wear with Intention",
-        "description": "These colours add interest and variety; wear them strategically as accents or away from your face for best effect.",
         "role": "accent",
         "colours": [
           {
-            "colour": "Purple",
-            "note": "A rich, deep, warm purple adds a touch of regal sophistication as an accent.",
-            "hex": "#561d66"
-          },
-          {
-            "colour": "Green",
-            "note": "A true, deep, warm green can brighten an outfit when used thoughtfully.",
-            "hex": "#295009"
-          },
-          {
-            "colour": "Coral",
-            "note": "A deep, warm coral can inject a pop of vibrant warmth, especially away from the face.",
-            "hex": "#bf4214"
-          },
-          {
-            "colour": "Blue",
-            "note": "A clear, deep, warm blue works well to complement your primary palette.",
-            "hex": "#004b72"
-          },
-          {
-            "colour": "Yellow",
-            "note": "A vibrant, golden yellow can be a lively accent, adding warmth and cheer.",
-            "hex": "#dfb100"
-          },
-          {
-            "colour": "Black",
-            "note": "Wear strategically as an accent, especially with other warm, deep colours.",
-            "hex": "#1e1a17"
+            "colour": "Gold",
+            "hex": "#bb8100"
           }
         ]
       }
@@ -992,34 +840,40 @@
         "role": "primary",
         "colours": [
           {
-            "colour": "Red",
-            "note": "Intense, clear, and cool, perfectly matches Deep Winter's high chroma and depth.",
-            "hex": "#8d002d"
+            "colour": "Burgundy",
+            "hex": "#600028"
           },
           {
-            "colour": "Blue",
-            "note": "A deep, clear royal blue enhances the cool and vivid nature of Deep Winters.",
-            "hex": "#1d418a"
+            "colour": "Berry",
+            "hex": "#9f005b"
           },
           {
-            "colour": "Green",
-            "note": "A rich, clear emerald green beautifully complements Deep Winter's striking features.",
-            "hex": "#005126"
+            "colour": "Plum",
+            "hex": "#561045"
           },
           {
             "colour": "Purple",
-            "note": "A deep, vibrant purple adds a regal and sophisticated touch to Deep Winters.",
-            "hex": "#4b1180"
+            "hex": "#772a9c"
           },
           {
-            "colour": "Pink",
-            "note": "A clear, bold fuchsia-like pink provides vivid contrast for Deep Winters.",
-            "hex": "#c1709e"
+            "colour": "Fuchsia",
+            "hex": "#b2327d"
           },
           {
-            "colour": "Burgundy",
-            "note": "A rich, deep, and cool wine red, ideal for Deep Winter's sophisticated depth.",
-            "hex": "#5a1227"
+            "colour": "Emerald",
+            "hex": "#009954"
+          },
+          {
+            "colour": "Forest",
+            "hex": "#004717"
+          },
+          {
+            "colour": "Red",
+            "hex": "#cf403f"
+          },
+          {
+            "colour": "Blue",
+            "hex": "#2f4ebe"
           }
         ]
       },
@@ -1030,28 +884,27 @@
         "colours": [
           {
             "colour": "Black",
-            "note": "The ultimate deep, cool neutral, essential for Deep Winter's striking contrast.",
-            "hex": "#181a1e"
-          },
-          {
-            "colour": "Navy",
-            "note": "A versatile deep cool blue, a softer yet still impactful neutral for Deep Winters.",
-            "hex": "#151e41"
-          },
-          {
-            "colour": "Charcoal",
-            "note": "A rich, deep, cool grey, providing sophisticated depth to Deep Winter palettes.",
-            "hex": "#272c32"
+            "hex": "#121212"
           },
           {
             "colour": "White",
-            "note": "A crisp, clear pure white perfectly mirrors Deep Winter's bright, cool clarity.",
-            "hex": "#eff5fc"
+            "hex": "#f5f5f5"
+          },
+          {
+            "colour": "Charcoal",
+            "hex": "#484c4b"
+          },
+          {
+            "colour": "Navy",
+            "hex": "#061638"
           },
           {
             "colour": "Grey",
-            "note": "A clear, cool medium grey offering versatility and complementing Deep Winter's coolness.",
-            "hex": "#5e636a"
+            "hex": "#929591"
+          },
+          {
+            "colour": "Stone",
+            "hex": "#afa487"
           }
         ]
       },
@@ -1061,29 +914,8 @@
         "role": "accent",
         "colours": [
           {
-            "colour": "Light Blue",
-            "note": "A clear, icy light blue provides a refreshing, cool touch as an accent.",
-            "hex": "#72a9d0"
-          },
-          {
-            "colour": "Lavender",
-            "note": "A delicate yet clear cool purple tone, excellent for accessories or lower body.",
-            "hex": "#837dbf"
-          },
-          {
-            "colour": "Teal",
-            "note": "A deep, clear blue-green, adding depth and a cool vibrancy in small doses.",
-            "hex": "#00565e"
-          },
-          {
-            "colour": "Yellow",
-            "note": "A clear, true lemon yellow used sparingly for a pop of bright, intentional contrast.",
-            "hex": "#c5bd00"
-          },
-          {
-            "colour": "Brown",
-            "note": "A deep, cool-toned brown works well for accessories or shoes, away from the face.",
-            "hex": "#54260f"
+            "colour": "Pink",
+            "hex": "#fc82c7"
           }
         ]
       }
@@ -1100,34 +932,44 @@
         "role": "primary",
         "colours": [
           {
-            "colour": "Red",
-            "note": "A pure, vivid red brings essential high chroma and cool vibrancy.",
-            "hex": "#cf0046"
+            "colour": "Fuchsia",
+            "hex": "#bf0781"
           },
           {
-            "colour": "Green",
-            "note": "This bright, clear emerald green beautifully mirrors Bright Winter's jewel-toned intensity.",
-            "hex": "#007b38"
+            "colour": "Red",
+            "hex": "#e40024"
+          },
+          {
+            "colour": "Cobalt",
+            "hex": "#2045a5"
           },
           {
             "colour": "Blue",
-            "note": "A saturated, deep royal blue enhances Bright Winter's natural depth and clarity.",
-            "hex": "#175cb1"
+            "hex": "#253edf"
           },
           {
-            "colour": "Pink",
-            "note": "A vibrant, clear fuchsia-pink provides exciting contrast and coolness.",
-            "hex": "#f793c9"
+            "colour": "Emerald",
+            "hex": "#009f58"
           },
           {
             "colour": "Purple",
-            "note": "A true, clear purple showcases the season's bold, cool vibrancy.",
-            "hex": "#662db1"
+            "hex": "#7921a1"
           },
           {
             "colour": "Teal",
-            "note": "This rich, bright blue-green resonates with Bright Winter's clear, cool character.",
-            "hex": "#00727b"
+            "hex": "#00928a"
+          },
+          {
+            "colour": "Turquoise",
+            "hex": "#00c1b2"
+          },
+          {
+            "colour": "Yellow",
+            "hex": "#cac400"
+          },
+          {
+            "colour": "Lime",
+            "hex": "#89dd00"
           }
         ]
       },
@@ -1138,28 +980,27 @@
         "colours": [
           {
             "colour": "Black",
-            "note": "Creates essential sharp contrast and depth, perfect for Bright Winter.",
-            "hex": "#191a1c"
+            "hex": "#161616"
           },
           {
             "colour": "White",
-            "note": "Offers crisp, cool purity, highlighting Bright Winter's clear complexion.",
-            "hex": "#f0f5fb"
-          },
-          {
-            "colour": "Navy",
-            "note": "A deep, cool neutral that provides sophisticated depth and versatility.",
-            "hex": "#19234f"
+            "hex": "#f5f5f5"
           },
           {
             "colour": "Charcoal",
-            "note": "A dark, cool-toned grey that supports vibrant colours without dulling them.",
-            "hex": "#33383d"
+            "hex": "#484c4b"
+          },
+          {
+            "colour": "Navy",
+            "hex": "#061638"
           },
           {
             "colour": "Grey",
-            "note": "A medium, clear cool grey for versatile, balanced styling.",
-            "hex": "#858b91"
+            "hex": "#929591"
+          },
+          {
+            "colour": "Light Grey",
+            "hex": "#d5ded1"
           }
         ]
       },
@@ -1169,29 +1010,12 @@
         "role": "accent",
         "colours": [
           {
-            "colour": "Burgundy",
-            "note": "A deep, cool red that adds richness and sophistication when worn thoughtfully.",
-            "hex": "#721934"
+            "colour": "Powder Blue",
+            "hex": "#b3d0ff"
           },
           {
-            "colour": "Lavender",
-            "note": "A soft, clear cool pastel that provides a gentle, harmonious accent.",
-            "hex": "#9d96db"
-          },
-          {
-            "colour": "Light Blue",
-            "note": "An icy, clear cool shade that can refresh an outfit or act as a soft contrast.",
-            "hex": "#87c0e9"
-          },
-          {
-            "colour": "Brown",
-            "note": "A deep, cool-toned brown provides earthy depth when used as an intentional accent.",
-            "hex": "#6c3215"
-          },
-          {
-            "colour": "Cream",
-            "note": "A very light, cool-leaning cream can offer a softer alternative to white, used sparingly.",
-            "hex": "#f2f0e9"
+            "colour": "Plum",
+            "hex": "#5b0048"
           }
         ]
       }
@@ -1267,7 +1091,7 @@
           {
             "colour": "Olive",
             "note": "A muted, sophisticated green, offering a grounding counterpoint to vibrant spring greens.",
-            "hex": "#77833c"
+            "hex": "#7c8239"
           }
         ]
       },
@@ -1284,7 +1108,7 @@
           {
             "colour": "Charcoal",
             "note": "A versatile, sophisticated dark neutral that grounds any spring outfit.",
-            "hex": "#3c3a38"
+            "hex": "#44423f"
           },
           {
             "colour": "Cream",
@@ -1380,7 +1204,7 @@
           {
             "colour": "Olive",
             "note": "A grounded, earthy green that brings a natural, steadying influence.",
-            "hex": "#738444"
+            "hex": "#778341"
           }
         ]
       },
@@ -1417,7 +1241,7 @@
           {
             "colour": "Charcoal",
             "note": "A versatile deep grey, offering a modern alternative to black.",
-            "hex": "#3b3b3b"
+            "hex": "#424242"
           }
         ]
       }
@@ -1478,7 +1302,7 @@
           {
             "colour": "Charcoal",
             "note": "Reflects the dramatic, heavy monsoon clouds, a versatile and elegant neutral.",
-            "hex": "#383736"
+            "hex": "#3f3e3c"
           },
           {
             "colour": "Cream",
@@ -1544,7 +1368,7 @@
           {
             "colour": "Olive",
             "note": "Earthy, grounding green harmonizes with natural landscapes and traditional dyes of Sharad.",
-            "hex": "#6d753e"
+            "hex": "#70753c"
           },
           {
             "colour": "Mustard",
@@ -1618,7 +1442,7 @@
           {
             "colour": "Charcoal",
             "note": "Grounding, deep grey provides elegant structure and depth to complement autumn's warmth.",
-            "hex": "#3b3835"
+            "hex": "#413f3b"
           },
           {
             "colour": "White",
@@ -1662,7 +1486,7 @@
           {
             "colour": "Olive",
             "note": "Captures the earthiness and subdued green tones of the transitioning landscape.",
-            "hex": "#61733e"
+            "hex": "#64723b"
           },
           {
             "colour": "Mustard",
@@ -1704,7 +1528,7 @@
           {
             "colour": "Charcoal",
             "note": "Provides an excellent cool-leaning deep neutral base for the season.",
-            "hex": "#2f3337"
+            "hex": "#35393d"
           },
           {
             "colour": "White",
@@ -1817,7 +1641,7 @@
           {
             "colour": "Charcoal",
             "note": "A deep, cool grey that provides a softer yet commanding alternative to black.",
-            "hex": "#2d3237"
+            "hex": "#33383d"
           },
           {
             "colour": "Grey",
@@ -1854,7 +1678,7 @@
           {
             "colour": "Olive",
             "note": "A deep, cool olive adds earthy, grounded balance when used strategically.",
-            "hex": "#496424"
+            "hex": "#4c6421"
           }
         ]
       }
@@ -1915,7 +1739,7 @@
           {
             "colour": "Charcoal",
             "note": "A muted, sophisticated deep grey that grounds Haru (春)'s vibrant colours beautifully.",
-            "hex": "#3e3b39"
+            "hex": "#454340"
           },
           {
             "colour": "Camel",
@@ -2023,7 +1847,7 @@
           {
             "colour": "Charcoal",
             "note": "A sophisticated, soft dark neutral that complements Natsu's cool undertones beautifully.",
-            "hex": "#43484e"
+            "hex": "#4a4f54"
           },
           {
             "colour": "White",
@@ -2065,7 +1889,7 @@
           {
             "colour": "Olive",
             "note": "A soft, muted green-grey, bringing an earthy, cool tone that complements Natsu's softness.",
-            "hex": "#728360"
+            "hex": "#74835f"
           }
         ]
       }
@@ -2082,39 +1906,48 @@
         "role": "primary",
         "colours": [
           {
-            "colour": "Black",
-            "note": "Its ultimate depth and coolness perfectly harmonize with Cool Winter's strong characteristics.",
-            "hex": "#161a21"
-          },
-          {
-            "colour": "White",
-            "note": "Crisp and pure, this cool white provides stunning contrast and clarity for Cool Winters.",
-            "hex": "#edf6ff"
+            "colour": "Fuchsia",
+            "hex": "#bc0f89"
           },
           {
             "colour": "Red",
-            "note": "A true, clear red complements Cool Winter's natural intensity and cool undertones.",
-            "hex": "#c60043"
+            "hex": "#e30036"
           },
           {
-            "colour": "Green",
-            "note": "Deep emerald green mirrors the cool, jewel-toned vibrancy that enlivens this season.",
-            "hex": "#006645"
+            "colour": "Emerald",
+            "hex": "#009e63"
           },
           {
-            "colour": "Blue",
-            "note": "A clear, vibrant blue echoes the cool clarity and depth found in Cool Winter's features.",
-            "hex": "#4560b3"
+            "colour": "Royal",
+            "hex": "#2300a3"
           },
           {
-            "colour": "Pink",
-            "note": "A bold fuchsia or clear cool pink adds a playful yet sophisticated brightness.",
-            "hex": "#e694cd"
+            "colour": "Cobalt",
+            "hex": "#1e4696"
           },
           {
             "colour": "Purple",
-            "note": "Deep and clear, royal purple enhances the cool, intense glow of a Cool Winter.",
-            "hex": "#4e2a9d"
+            "hex": "#7525a6"
+          },
+          {
+            "colour": "Berry",
+            "hex": "#a11560"
+          },
+          {
+            "colour": "Plum",
+            "hex": "#5a014d"
+          },
+          {
+            "colour": "Forest",
+            "hex": "#004720"
+          },
+          {
+            "colour": "Pink",
+            "hex": "#f8bcdd"
+          },
+          {
+            "colour": "Powder Blue",
+            "hex": "#b8d2ff"
           }
         ]
       },
@@ -2124,24 +1957,28 @@
         "role": "foundation",
         "colours": [
           {
+            "colour": "Black",
+            "hex": "#121212"
+          },
+          {
+            "colour": "White",
+            "hex": "#f5f5f5"
+          },
+          {
             "colour": "Navy",
-            "note": "A classic dark neutral, providing cool depth as a sophisticated alternative to black.",
-            "hex": "#192349"
+            "hex": "#081638"
           },
           {
             "colour": "Charcoal",
-            "note": "This deep, cool grey offers a strong yet versatile foundation, complementing Cool Winter's coolness.",
-            "hex": "#2d363f"
+            "hex": "#484c4b"
+          },
+          {
+            "colour": "Light Grey",
+            "hex": "#d5ded1"
           },
           {
             "colour": "Grey",
-            "note": "A medium, true grey provides a crisp, cool neutral base without warmth.",
-            "hex": "#7c8690"
-          },
-          {
-            "colour": "Light Blue",
-            "note": "A clear, icy light blue provides a fresh, cool, gentle neutral base.",
-            "hex": "#82bde6"
+            "hex": "#929591"
           }
         ]
       },
@@ -2151,19 +1988,8 @@
         "role": "accent",
         "colours": [
           {
-            "colour": "Teal",
-            "note": "This cool, deep blue-green provides a vibrant accent, complementing the depth and coolness.",
-            "hex": "#006b7a"
-          },
-          {
-            "colour": "Lavender",
-            "note": "A clear, cool pale purple offers a delicate accent, harmonizing with cool undertones.",
-            "hex": "#9493d9"
-          },
-          {
-            "colour": "Burgundy",
-            "note": "A deep, rich, cool-toned red-purple, adding sophistication and depth as an accent.",
-            "hex": "#6a1d32"
+            "colour": "Yellow",
+            "hex": "#fbf694"
           }
         ]
       }
@@ -2187,7 +2013,7 @@
           {
             "colour": "Olive",
             "note": "Muted, earthy green, perfect for autumn's natural, grounded essence.",
-            "hex": "#6b724d"
+            "hex": "#6e724c"
           },
           {
             "colour": "Mustard",
@@ -2229,7 +2055,7 @@
           {
             "colour": "Charcoal",
             "note": "Soft, rich dark neutral that anchors autumn's deep tones.",
-            "hex": "#43413e"
+            "hex": "#484543"
           },
           {
             "colour": "Cream",
@@ -2369,7 +2195,7 @@
           {
             "colour": "Charcoal",
             "note": "A strong, cool grey that provides depth and elegant neutrality for Fuyu.",
-            "hex": "#34393e"
+            "hex": "#3b4045"
           },
           {
             "colour": "Black",
@@ -2465,7 +2291,7 @@
           {
             "colour": "Olive",
             "note": "자연 친화적이며 따뜻한 올리브 그린이 차분하면서도 세련된 분위기를 연출합니다.",
-            "hex": "#747e23"
+            "hex": "#777d1f"
           }
         ]
       },
@@ -2482,7 +2308,7 @@
           {
             "colour": "Charcoal",
             "note": "시크하고 안정감 있는 챠콜 그레이가 세련된 베이스 컬러로 활용하기 좋습니다.",
-            "hex": "#423f3b"
+            "hex": "#4a4743"
           },
           {
             "colour": "White",
@@ -2676,7 +2502,7 @@
           {
             "colour": "Charcoal",
             "note": "Gentler than true black for tailoring.",
-            "hex": "#46494c"
+            "hex": "#4c5053"
           },
           {
             "colour": "White",
@@ -2779,7 +2605,7 @@
           {
             "colour": "Charcoal",
             "note": "차가운 회색빛 차콜은 부드러운 카리스마를 더하며 어떤 스타일에도 잘 어울립니다.",
-            "hex": "#505459"
+            "hex": "#585c61"
           },
           {
             "colour": "Grey",
@@ -2850,7 +2676,7 @@
           {
             "colour": "Olive",
             "note": "깊이 있고 차분한 올리브색은 가을 웜톤의 자연스러운 매력을 더합니다.",
-            "hex": "#5b6325"
+            "hex": "#5e6223"
           },
           {
             "colour": "Camel",
@@ -2887,7 +2713,7 @@
           {
             "colour": "Charcoal",
             "note": "부드러운 차콜 그레이는 가을 웜톤의 차분함과 깊이를 더해줍니다.",
-            "hex": "#37332e"
+            "hex": "#3d3934"
           },
           {
             "colour": "Cream",
@@ -2963,7 +2789,7 @@
           {
             "colour": "Olive",
             "note": "Muted and grounding — a signature autumn-mute colour.",
-            "hex": "#747a54"
+            "hex": "#767a53"
           },
           {
             "colour": "Coral",
@@ -3000,7 +2826,7 @@
           {
             "colour": "Charcoal",
             "note": "The gentler dark neutral for tailoring.",
-            "hex": "#45423e"
+            "hex": "#4a4844"
           },
           {
             "colour": "Cream",
@@ -3118,7 +2944,7 @@
           {
             "colour": "Charcoal",
             "note": "블랙에 가까운 차콜 그레이는 도시적이고 시크한 인상을 줍니다.",
-            "hex": "#2f3337"
+            "hex": "#35393d"
           },
           {
             "colour": "White",
@@ -3231,7 +3057,7 @@
           {
             "colour": "Charcoal",
             "note": "깊고 차가운 차콜 그레이는 안정적이면서도 세련된 베이스를 제공합니다.",
-            "hex": "#3a3e41"
+            "hex": "#42464a"
           },
           {
             "colour": "Grey",
@@ -3268,7 +3094,7 @@
           {
             "colour": "Olive",
             "note": "깊고 채도가 높은 올리브는 독특하고 세련된 서브 컬러로 활용됩니다.",
-            "hex": "#5f8033"
+            "hex": "#647f2d"
           }
         ]
       }
@@ -3292,7 +3118,7 @@
           {
             "colour": "Olive",
             "note": "Earthy and grounded, reflecting the deep, rooted aspect of Wood.",
-            "hex": "#5e6f31"
+            "hex": "#626e2e"
           },
           {
             "colour": "Teal",
@@ -3334,7 +3160,7 @@
           {
             "colour": "Charcoal",
             "note": "A softer water-dark for tailoring.",
-            "hex": "#373737"
+            "hex": "#3e3e3e"
           },
           {
             "colour": "Indigo",
@@ -3427,7 +3253,7 @@
           {
             "colour": "Olive",
             "note": "Grounded wood green for everyday wear.",
-            "hex": "#6b7c3e"
+            "hex": "#6f7b3b"
           },
           {
             "colour": "Teal",
@@ -3459,7 +3285,7 @@
           {
             "colour": "Charcoal",
             "note": "A dependable base under any element colour.",
-            "hex": "#3d3d3d"
+            "hex": "#454545"
           },
           {
             "colour": "Black",
@@ -3567,7 +3393,7 @@
           {
             "colour": "Charcoal",
             "note": "A dependable base under any element colour.",
-            "hex": "#3d3d3d"
+            "hex": "#454545"
           },
           {
             "colour": "Black",
@@ -3675,7 +3501,7 @@
           {
             "colour": "Charcoal",
             "note": "A dependable base under any element colour.",
-            "hex": "#3d3d3d"
+            "hex": "#454545"
           },
           {
             "colour": "Black",
@@ -3763,7 +3589,7 @@
           {
             "colour": "Charcoal",
             "note": "A dependable base under any element colour.",
-            "hex": "#3d3d3d"
+            "hex": "#454545"
           },
           {
             "colour": "Cream",

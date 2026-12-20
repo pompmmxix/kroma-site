@@ -1,0 +1,105 @@
+---
+layout: guide
+permalink: /colour-analysis/how-kroma-names-colours/
+last_modified_at: 2026-12-20
+title: "How kroma Names Colours: The Standard Behind Every Swatch"
+short_title: How kroma names colours
+description: "Every colour name in kroma, from navy to dusty rose, is defined against an open colour standard (ISCC-NBS). See the rule and the full list of names."
+image: /images/og-image.jpg
+kicker: Colour analysis
+heading: How kroma names colours
+lede: "Every colour name in kroma means one thing. Here is the open standard we use, the rules each swatch has to pass, and the full list of names."
+breadcrumbs:
+  - { name: Guides, url: /guides/ }
+  - { name: Colour analysis, url: /colour-analysis/ }
+related:
+  - { name: "Free colour analysis quiz (12 seasons)", url: /colour-analysis/ }
+  - { name: "The 12 season palettes", url: "/colour-analysis/#seasons" }
+cta_heading: See your own shade of every colour
+cta_text: kroma finds your palette and shows your shade of each colour full-screen, so you can hold it next to a garment in a shop.
+---
+{%- comment -%}
+  The list of names comes from _data/colour_names.json, written by the app's
+  scripts/sync-palettes.cjs from src/colour-standard.json. Don't edit it here.
+{%- endcomment -%}
+
+<h2>Why a rule is needed</h2>
+<p>
+  Colour names drift. In 1930 an American colour dictionary called khaki a tan,
+  cherry an orange and navy a greyish blue. Ask ten shops for dusty rose today
+  and you'll get ten different pinks. If an app tells you to wear navy, you
+  need to know which navy.
+</p>
+
+<h2>We use an open standard</h2>
+<p>
+  kroma names colours using the ISCC-NBS System of Colour Designation, set in
+  1955 by the Inter-Society Color Council and the US National Bureau of
+  Standards. It divides every colour into 267 categories with plain names such
+  as "dark purplish blue". It is in the public domain, so anyone can check our
+  work.
+</p>
+
+<h2>Everyday names are pinned to it</h2>
+<p>
+  Fashion names like navy, burgundy, mauve and sage aren't in the standard. We
+  define each one as a fixed set of the standard's categories, based on what
+  most people mean by the word today (a public survey of about 200,000 people
+  naming colours) and on the standard's own dictionary of older names. Where
+  British and American usage differ, we use British: our khaki is an olive, not
+  a tan.
+</p>
+
+<h2>Every swatch passes two tests</h2>
+<ul class="checks">
+  <li><strong>The standard.</strong> The swatch must fall in one of its name's categories.</li>
+  <li><strong>People.</strong> The word most people would use for that exact colour must be its name. A navy that most people would just call "dark" is not shown as navy.</li>
+</ul>
+<p>
+  Both are checked automatically each time the app is built, and a swatch that
+  fails either test stops the build. This website takes its colours from the
+  app, so the two always show the same shade.
+</p>
+
+<h2>The colour decides the name</h2>
+<p>
+  Your season might suit a soft, muted rose. We call it dusty rose, not a
+  "soft burgundy", so you know what to look for in a shop. Softening a colour
+  for a season never moves it out of its name.
+</p>
+
+<h2>Palettes follow expert agreement</h2>
+<p>
+  A colour is in a season's palette only when established colour-analysis
+  guidance agrees on it. Colour seasons are a style framework, not a science,
+  so agreement between experts is the best evidence there is. Your shade of
+  each colour is then set by rule from the season's depth and softness, not
+  picked by eye.
+</p>
+
+<h2>What a swatch can't do</h2>
+<p>
+  Screens show colour differently. Use a swatch as a guide and check fabric in
+  daylight. In kroma you can open your shade full-screen and hold it next to
+  the garment.
+</p>
+
+<h2>All {{ site.data.colour_names.names.size }} colour names</h2>
+<p class="muted">Each name, its everyday colour, and the ISCC-NBS categories that define it. Your own shade of a colour depends on your season.</p>
+{%- assign families = "achromatic|Black, white and grey;neutrals|Neutrals;browns|Browns;reds|Reds and pinks;oranges|Oranges;yellows|Yellows;greens|Greens;blues|Blues;purples|Purples" | split: ";" %}
+{%- for fam in families %}
+{%- assign f = fam | split: "|" %}
+{%- assign rows = site.data.colour_names.names | where: "family", f[0] %}
+{%- if rows.size > 0 %}
+<section class="palette-group">
+  <h3>{{ f[1] }}</h3>
+  <ul class="palette-list">
+    {%- for c in rows %}
+    <li id="{{ c.name | slugify }}"><i class="swatch" style="background:{{ c.hex }}" aria-hidden="true"></i><strong>{{ c.name }}</strong><span>{{ c.categories | join: ", " }}</span></li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endif %}
+{%- endfor %}
+
+<p class="back-link"><a href="/colour-analysis/#quiz">Take the free colour analysis quiz</a> · <a href="/colour-analysis/#seasons">All 12 seasons</a></p>

@@ -27,7 +27,6 @@ signs:
 - Cool pinks, icy pastels and pure white are less flattering near your face
 - Earth tones look natural rather than drab
 wearing:
-- 'Your neutrals: navy, charcoal, beige and cream, plus brown and olive from your main colours'
 - Rich textures (suede, wool, corduroy, leather) suit your colouring
 - Gold, brass, copper and amber jewellery suit you
 - Reach for dark brown or deep olive where you'd usually wear black
@@ -82,7 +81,7 @@ details:
     | Best oranges | Rust, pumpkin, terracotta | Tangerine, apricot |
     | Best greens | Olive, moss, deep teal | Grass green, warm turquoise |
     | Best yellows | Mustard, marigold | Golden yellow, buttercup |
-    | Neutrals | Chocolate, camel, olive | Light camel, warm ivory, golden tan |
+    | Neutrals | Chocolate, camel, olive | Light camel, cream, warm beige |
 
     A quick test: hold rust and bright tangerine under your face in daylight. If rust looks natural and tangerine looks loud, you're more likely Warm Autumn.
 - heading: Warm Autumn vs Soft Autumn and Deep Autumn
@@ -94,20 +93,20 @@ faq:
     Yes. Different colour analysis systems use different names for the same season. True Autumn and Warm Autumn both describe the warmest Autumn type.
 - q: Can Warm Autumn wear black?
   a: >-
-    It's one of the harder colours for Warm Autumn, because it's cool and stark. Chocolate brown, deep olive and navy look richer. If you love black, wear it below the waist or add gold jewellery and a warm colour near your face.
+    It's one of the harder colours for Warm Autumn, because it's cool and stark. Chocolate brown and deep olive look richer. If you love black, wear it below the waist or add gold jewellery and a warm colour near your face.
 - q: What white should Warm Autumn wear?
   a: >-
-    Cream, ivory or warm oatmeal. Optic white looks stark against golden skin.
+    Cream or warm oatmeal. Optic white looks stark against golden skin.
 - q: What pinks suit Warm Autumn?
   a: >-
-    Warm pinks with a lot of orange or brown in them: coral, salmon, terracotta pink and peach. Icy pink and fuchsia are the hardest.
+    The warmest ones, with a lot of orange or brown in them: coral and terracotta. Icy pink and fuchsia are the hardest.
 - q: What are the best neutrals for Warm Autumn?
   a: >-
-    Navy, charcoal, beige, cream, camel, chocolate and olive. Build a capsule wardrobe from these, then add power colours like rust, mustard, olive, teal and burgundy.
+    Camel, brown, chocolate, cream, beige and khaki. Build a capsule wardrobe from these, then add power colours like rust, mustard, olive and teal.
 cta_heading: Check your clothes against the Warm Autumn palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Warm Autumn pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/warm-autumn/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-20
 ---
 
 Warm Autumn's leading trait is warmth, and its second trait is softness. It sits between Soft Autumn, Deep Autumn and Warm Spring. Compared with Warm Spring, its colours are richer and more muted.

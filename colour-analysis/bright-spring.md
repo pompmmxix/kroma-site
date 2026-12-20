@@ -27,7 +27,6 @@ signs:
 - You can wear both gold and silver, but bright metal beats brushed
 - Black-and-white looks a little harsh, but black with a bright colour works
 wearing:
-- 'Your neutrals: navy, charcoal, cream, camel and beige'
 - Pair a bright colour with a neutral rather than two muted colours
 - Shiny finishes (satin, polished metal) suit you better than matte
 - 'Keep high-contrast outfits: you can carry them'
@@ -80,9 +79,9 @@ details:
     |---|---|---|
     | Undertone | Warm-neutral | Cool-neutral |
     | Best reds | Tomato, poppy, coral-red | Cherry, true red, blue-red |
-    | Best pinks | Hot coral, warm watermelon | Hot pink, fuchsia |
+    | Best pinks | Hot coral, warm watermelon | Fuchsia, magenta |
     | Best greens | Kelly green, bright turquoise | Emerald, bright jade |
-    | Best white | Bright cream, warm white | Pure white |
+    | Best white | Bright cream | Pure white |
 
     A quick test: hold coral and fuchsia under your face in daylight. If coral brightens your skin and fuchsia looks harsh, you're more likely Bright Spring.
 - heading: Bright Spring vs Warm Spring and Light Spring
@@ -97,17 +96,17 @@ faq:
     Yes, in small doses. Bright Spring has enough contrast to carry black, especially paired with a bright colour near the face. Navy and charcoal are softer alternatives for a full outfit.
 - q: What white should Bright Spring wear?
   a: >-
-    A bright, clean warm white or light cream. It should look crisp rather than yellowed.
+    A bright, clean light cream. It should look crisp rather than yellowed.
 - q: Is Bright Spring warm or cool?
   a: >-
     Warm-neutral. It's the coolest of the Springs because it borders Bright Winter, but its best colours still lean warm.
 - q: What are the best neutrals for Bright Spring?
   a: >-
-    Navy, charcoal, cream, camel and beige, worn with plenty of colour. Build a capsule wardrobe from these, then add power colours like poppy red, coral, kelly green and bright turquoise.
+    Navy, charcoal, cream, camel and warm brown, worn with plenty of colour. Build a capsule wardrobe from these, then add power colours like poppy red, coral, kelly green and bright turquoise.
 cta_heading: Check your clothes against the Bright Spring palette
 cta_text: Photograph what you own and kroma tags each garment's colour and scores it against your palette, so you can see your best Bright Spring pieces at a glance, and check wishlist items before you buy.
 permalink: /colour-analysis/bright-spring/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-20
 ---
 
 Bright Spring's leading trait is clarity, so muted or dusty colours dull it down fast. Its second trait is warmth, which separates it from the cooler, icier Bright Winter.
