@@ -1,5 +1,5 @@
 {
-  "about": "Colours each season card in this folder was drawn with: first six Power Colours, then up to seven Neutrals. Written by the card generator; do not edit.",
+  "about": "Colours each season card in this folder was drawn with: first six Power Colours, then up to seven Neutrals. Written by the app's scripts/site-season-cards.mjs; do not edit.",
   "cards": {
     "twelve-season.light spring": [
       "#fdb278",
