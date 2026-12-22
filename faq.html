@@ -1,13 +1,13 @@
 ---
 layout: guide
 permalink: /faq/
-title: "kroma FAQ: Photos, Privacy and Awkward Wardrobe Questions"
+title: "kroma FAQ: AI Key, Privacy, Photos and Your Colours"
 short_title: FAQ
-description: "Do I have to photograph my underwear? Will kroma tell me what to buy? Can I hide what I spent? Straight answers to the questions people ask about kroma."
+description: "How to add your AI key, what stays private, what kroma costs and how to move to a new phone. Plus the awkward wardrobe questions, such as underwear."
 image: /images/og-image.jpg
 kicker: kroma help
-heading: "Questions people actually ask"
-lede: "Including the ones you might feel silly asking."
+heading: "Frequently asked questions"
+lede: "How kroma works, what stays private, and a few questions you might feel silly asking."
 cta_heading: Ready to try it?
 cta_text: Add a few clothes and see which ones suit you.
 related:
@@ -19,7 +19,146 @@ related:
   url: /colour-analysis/
 last_modified_at: 2026-12-22
 ---
-<h2>What if I don't…</h2>
+<ul class="faq-jump">
+  <li><a href="#start">Getting started</a></li>
+  <li><a href="#ai-key">Your AI key</a></li>
+  <li><a href="#privacy">Privacy and your data</a></li>
+  <li><a href="#colours">Your colours</a></li>
+  <li><a href="#photos">Photos</a></li>
+  <li><a href="#wardrobes">Real-life wardrobes</a></li>
+  <li><a href="#what-if">What if I don't…</a></li>
+</ul>
+
+<h2 id="start">Getting started</h2>
+
+<h3>What does kroma do?</h3>
+<p>It finds the colours that suit you, scores your clothes against them, and suggests outfits from what you already own. You can also check something before you buy it.</p>
+
+<h3>How much does it cost?</h3>
+<p>kroma is free, with no subscription and no ads. The AI features use your own AI key. Google Gemini has a free tier with a daily limit, and some other providers charge you directly.</p>
+
+<h3>Where can I get it?</h3>
+<p>On Android from Google Play, and on iPhone through Apple's TestFlight app. kroma is still in beta. The <a href="/app/">download page</a> has both links.</p>
+
+<h3>Do I need an account?</h3>
+<p>No. There's nothing to sign up for.</p>
+
+<h3>I skipped setup. How do I go back to it?</h3>
+<p>Go to Settings and tap Finish setup.</p>
+
+<h3>Can I bring my clothes over from another app?</h3>
+<p>Yes, if it can export a CSV file. Use Import from CSV in Settings, then add your photos afterwards.</p>
+
+<h2 id="ai-key">Your AI key</h2>
+
+<h3>What is an AI key, and why do I need one?</h3>
+<p>It's like a membership card for an AI service. It lets kroma send your photos straight from your phone to that service, so they never pass through us. You only need one for the AI features, such as reading your colours from a selfie.</p>
+
+<h3>How do I add an AI key?</h3>
+<p>For Google Gemini, which has a free tier:</p>
+<ol>
+<li>In kroma, open Settings, then AI Provider, and choose Gemini.</li>
+<li>Tap the link to Google AI Studio and sign in with your Google account.</li>
+<li>Copy the key if one is listed. If not, tap Create API key, then copy it.</li>
+<li>Go back to kroma, paste the key and save. kroma checks that it works.</li>
+</ol>
+<p>The <a href="/guides/ai-key-setup/">setup guide</a> has a short video and covers other providers.</p>
+
+<h3>Will I be charged?</h3>
+<p>Not on Gemini's free tier if you haven't set up billing with Google. If you turn on billing, or use a paid provider, they charge you directly.</p>
+
+<h3>My key isn't working. What should I do?</h3>
+<p>Copy the whole key again, with no spaces before or after it, and check you've chosen the right provider. If it still fails, see <a href="/guides/ai-key-setup/">the list of common problems</a>.</p>
+
+<h3>It says I've used today's free AI. What now?</h3>
+<p>You've reached Google's daily limit. It resets the next day, and kroma shows you the time. You can still add and edit clothes by hand.</p>
+
+<h3>Why do I have to be 18 to use the AI photo features?</h3>
+<p>Google's terms for Gemini require it, and we apply the same rule to every provider. The rest of kroma works without AI.</p>
+
+<h2 id="privacy">Privacy and your data</h2>
+
+<h3>What stays private?</h3>
+<p>Your clothes, photos, colour results, outfits and prices are stored on your phone. We don't have a server, so we can't see any of it. There are no analytics or trackers in the app.</p>
+
+<h3>What leaves my phone?</h3>
+<ul>
+<li><strong>Photos you use with AI</strong> go to the AI provider you chose. The request can include profile details you've entered, such as measurements. kroma asks before the first one is sent.</li>
+<li><strong>A city or place name</strong> goes to a weather service, if you ask for a forecast.</li>
+<li><strong>Product links you share to kroma</strong> are opened from the shop's website.</li>
+</ul>
+<p>kroma also downloads two public files, a list of AI models and exchange rates, when it needs them. Those requests don't include anything from your wardrobe. The <a href="/privacy/">privacy policy</a> has the full list.</p>
+
+<h3>What does the AI provider do with my photos?</h3>
+<p>That depends on the provider's terms. On Gemini's free tier outside the UK, the EEA and Switzerland, Google may use photos to improve its products, and people may review them. In the UK, the EEA and Switzerland, Google's terms say it doesn't use them that way.</p>
+
+<h3>Does kroma know where I am?</h3>
+<p>No. It never reads your phone's location. If you turn on weather, you type in a city yourself. To tell whether it's summer or winter for you, it uses your phone's time zone setting, and that stays on your phone.</p>
+
+<h3>Can I hide what I spent?</h3>
+<p>Yes. Tap the eye button and prices disappear from view. It isn't a lock: anyone using your phone can tap it again.</p>
+
+<h3>How do I move to a new phone?</h3>
+<p>Go to Settings, then Backup &amp; Restore, and save a backup file. Open it with Restore on the new phone. Your AI key isn't in the backup, so add it again.</p>
+
+<h3>What happens if I delete the app?</h3>
+<p>Your wardrobe goes with it, and we can't recover it because we never had a copy. Make a backup first if you might come back.</p>
+
+<h3>How do I delete my data?</h3>
+<p>Uninstall kroma and everything it stored on your phone is removed. Backup files you saved elsewhere stay until you delete them. For photos sent to an AI provider, check your account with them.</p>
+
+<h2 id="colours">Your colours</h2>
+
+<h3>How accurate is the colour analysis?</h3>
+<p>Treat it as a guide. Lighting, filters and make-up can all change the result, and colour seasons are a style framework, not a science. If it doesn't feel right, try again in daylight or ask a professional colour analyst.</p>
+
+<h3>Why did I get a different result the second time?</h3>
+<p>Usually because the light was different. Add a second selfie taken in different light for a more confident result.</p>
+
+<h3>Does make-up or fake tan change my result?</h3>
+<p>It can, and so can lighting. For the best reading, use natural daylight, no filter and as little make-up as you're happy with.</p>
+
+<h3>Can I change my result?</h3>
+<p>Yes. You can edit your colours by hand on the Style tab, or switch to another colour system.</p>
+
+<h3>What does the fit score mean?</h3>
+<p>It shows how well a garment suits your colours and body type, from 0 to 100. It's a guide, not a rule. If you love something, wear it.</p>
+
+<h2 id="photos">Photos</h2>
+
+<h3>Do I have to photograph my underwear?</h3>
+<p>No. If you'd like it in your wardrobe, you can add it by hand without a photo.</p>
+
+<h3>Do I have to undress for the body photo?</h3>
+<p>No. Wear fitted clothes and stand so you can be seen from head to toe. You can also skip the photo and choose your body type yourself.</p>
+
+<h3>Should I add a photo of the back?</h3>
+<p>Only if the back is worth seeing, such as a print or a low back. Add the front first, then edit the garment to add the back.</p>
+
+<h3>Can I photograph clothes while I'm wearing them?</h3>
+<p>Yes. If kroma spots a face, it asks whether to blur it or crop it out before the photo goes to the AI.</p>
+
+<h3>Can I photograph a pile of clothes in one go?</h3>
+<p>Not as a pile. Take one photo for each garment. You can choose several photos at once with Bulk Upload.</p>
+
+<h2 id="wardrobes">Real-life wardrobes</h2>
+
+<h3>What about my ex's hoodie?</h3>
+<p>Mark it as Sentimental. kroma won't flag it as forgotten, and it won't ask.</p>
+
+<h3>I wore my wedding dress once. Will the cost per wear look terrible?</h3>
+<p>Mark it as a special occasion piece and it won't be flagged for high cost per wear.</p>
+
+<h3>My team's colours don't suit me. Can I still wear the shirt?</h3>
+<p>Of course. The score is a guide to colour, not a rule.</p>
+
+<h3>A friend borrowed my jacket and never gave it back. Where does it go?</h3>
+<p>Put it on a Lent out list, and it stays out of today's outfit ideas until it's back. If you've given up hope, remove it from your wardrobe and choose Lost.</p>
+
+<h3>What about the clothes piled on the chair?</h3>
+<p>Put them on a Laundry list. kroma leaves them out of today's outfit ideas until you tick them off.</p>
+
+<h2 id="what-if">What if I don't…</h2>
 
 <h3>I don't wear underwear. Will kroma tell me to buy some?</h3>
 <p>No. kroma only knows about the clothes you add, and it never suggests underwear.</p>
@@ -38,56 +177,5 @@ last_modified_at: 2026-12-22
 
 <h3>I don't want to use AI, or send a selfie. Can I still use it?</h3>
 <p>Yes. You can choose your colours and add your clothes by hand.</p>
-
-<h2>Photos</h2>
-
-<h3>Do I have to photograph my underwear?</h3>
-<p>No. If you'd like it in your wardrobe, you can add it by hand without a photo.</p>
-
-<h3>Do I have to undress for the body photo?</h3>
-<p>No. Wear fitted clothes and stand so you can be seen from head to toe. You can also skip the photo and choose your body type yourself.</p>
-
-<h3>Should I add a photo of the back?</h3>
-<p>Only if the back is worth seeing, such as a print or a low back. Add the front first, then edit the garment to add the back.</p>
-
-<h3>Can I photograph clothes while I'm wearing them?</h3>
-<p>Yes. If kroma spots a face, it asks whether to blur it or crop it out before the photo goes to the AI.</p>
-
-<h3>Can I photograph a pile of clothes in one go?</h3>
-<p>Not as a pile. Take one photo for each garment. You can choose several photos at once with Bulk Upload.</p>
-
-<h3>Does make-up or fake tan change my result?</h3>
-<p>It can, and so can lighting. For the best reading, use natural daylight, no filter and as little make-up as you're happy with.</p>
-
-<h2>Real-life wardrobes</h2>
-
-<h3>What about my ex's hoodie?</h3>
-<p>Mark it as Sentimental. kroma won't flag it as forgotten, and it won't ask.</p>
-
-<h3>I wore my wedding dress once. Will the cost per wear look terrible?</h3>
-<p>Mark it as a special occasion piece and it won't be flagged for high cost per wear.</p>
-
-<h3>My team's colours don't suit me. Can I still wear the shirt?</h3>
-<p>Of course. The score is a guide to colour, not a rule.</p>
-
-<h3>A friend borrowed my jacket and never gave it back. Where does it go?</h3>
-<p>Put it on a Lent out list, and it stays out of today's outfit ideas until it's back. If you've given up hope, remove it from your wardrobe and choose Lost.</p>
-
-<h3>What about the clothes piled on the chair?</h3>
-<p>Put them on a Laundry list. kroma leaves them out of today's outfit ideas until you tick them off.</p>
-
-<h2>Privacy</h2>
-
-<h3>Can I hide what I spent?</h3>
-<p>Yes. Tap the eye button and prices disappear from view. It isn't a lock: anyone using your phone can tap it again.</p>
-
-<h3>Who sees my photos?</h3>
-<p>Your wardrobe is stored on your phone, and we can't see it. If you use an AI feature, that photo goes straight to the AI provider you chose. On Gemini's free tier outside the UK, the EEA and Switzerland, Google may use photos to improve its products, and people may review them. The <a href="/privacy/">privacy policy</a> has the details.</p>
-
-<h3>Does kroma know where I am?</h3>
-<p>No. It never reads your phone's location. If you turn on weather, you type in a city yourself. To tell whether it's summer or winter for you, it uses your phone's time zone setting, and that stays on your phone.</p>
-
-<h3>Do I need an account?</h3>
-<p>No. There's no sign-up and no subscription.</p>
 
 <p>Something else? <a href="/feedback/">Ask us</a>, however odd it is.</p>
