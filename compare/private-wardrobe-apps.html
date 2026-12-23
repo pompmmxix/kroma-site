@@ -1,0 +1,88 @@
+---
+layout: guide
+permalink: /compare/private-wardrobe-apps/
+title: 'Private Wardrobe Apps Compared: No Account or Self-Hosted'
+short_title: Private wardrobe apps
+description: 'Private wardrobe apps compared: kroma, Wardrowbe, Libre Closet and Stylebook. Which need an account or a server, which work with Ollama, and what each costs.'
+image: /images/og-image.jpg
+kicker: Compare wardrobe apps
+heading: Private wardrobe apps compared
+lede: "kroma keeps your wardrobe on your phone, with no account and no server to run, and lets you choose your own AI. Here's how it compares with two apps you can host yourself, Wardrowbe and Libre Closet, and with Stylebook on iPhone."
+breadcrumbs:
+- name: Guides
+  url: /guides/
+- name: Compare
+  url: /compare/
+related:
+- name: Wardrobe apps compared
+  url: /compare/
+- name: Stylebook alternative
+  url: /compare/stylebook-alternative/
+- name: Colour analysis apps compared
+  url: /compare/colour-analysis-apps/
+- name: Set up your AI key
+  url: /guides/ai-key-setup/
+cta_heading: Keep your wardrobe on your own phone
+cta_text: kroma catalogues your clothes, finds your colours and suggests outfits from what you own, with no account, no ads and no server to run.
+last_modified_at: 2026-12-23
+---
+
+<p class="muted">We make kroma. Details of the other apps come from their own websites, code pages and store listings. We haven't tested them side by side.</p>
+
+<h2>Side by side</h2>
+<div class="table-scroll"><table class="compare" style="min-width:800px"><thead><tr><th></th><th>kroma</th><th>Wardrowbe</th><th>Libre Closet</th><th>Stylebook</th></tr></thead><tbody>
+<tr><th scope="row">Where your wardrobe lives</th><td>On your phone</td><td>Your own server, or Wardrowbe's cloud</td><td>Your own server, or its public site</td><td>Your device and your iCloud</td></tr>
+<tr><th scope="row">Server to run</th><td>None</td><td>Yes if you self-host (Docker); none with its cloud version</td><td>Yes if you self-host (Docker); none on its public site</td><td>None</td></tr>
+<tr><th scope="row">Account</th><td>None</td><td>Yes, a login on your server or its cloud</td><td>Optional on your own server; needed on its public site</td><td>None</td></tr>
+<tr><th scope="row">Choice of AI</th><td>Gemini, Claude, OpenAI, Mistral, OpenRouter or your own Ollama</td><td>Self-hosted: Ollama, OpenAI or any OpenAI-compatible service</td><td>No AI tagging mentioned</td><td>No choice mentioned; it has AI background removal, and Apple Intelligence can create item images</td></tr>
+<tr><th scope="row">Works without AI</th><td>Yes, you can enter everything by hand</td><td>Its setup guide asks for an AI service</td><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">Personal colour analysis</th><td>Yes: 12-season, Korean Tonal and Wu Xing</td><td>Not mentioned</td><td>Not mentioned</td><td>Not offered</td></tr>
+<tr><th scope="row">Body type</th><td>Kibbe, Kitchener essence or proportions</td><td>Not mentioned</td><td>Not mentioned</td><td>Not offered</td></tr>
+<tr><th scope="row">Outfits</th><td>Suggested from your own clothes, for the weather</td><td>Suggested for weather and occasion</td><td>Build and schedule your own, with a forecast</td><td>Build your own, or shuffle</td></tr>
+<tr><th scope="row">Cost per wear</th><td>Yes</td><td>Not mentioned</td><td>Not mentioned</td><td>Yes</td></tr>
+<tr><th scope="row">Use on several devices</th><td>Yes, by backing up on one and restoring on the other; no automatic sync</td><td>Yes</td><td>Yes, in a web browser</td><td>Yes, through iCloud</td></tr>
+<tr><th scope="row">Use on a computer</th><td>No</td><td>Yes, on the web</td><td>Yes, on the web</td><td>No</td></tr>
+<tr><th scope="row">Open source</th><td>No</td><td>Yes (MIT)</td><td>Yes (AGPL-3.0)</td><td>No</td></tr>
+<tr><th scope="row">Platforms</th><td>Android and iPhone (free beta)</td><td>Web, iPhone, Android</td><td>Web, installable on a phone</td><td>iPhone and iPad</td></tr>
+<tr><th scope="row">Price</th><td>Free. AI features use your own AI key; Gemini has a free tier</td><td>Free to self-host; cloud version from $10 a month</td><td>Free</td><td>One-off $4.99 / £4.99</td></tr>
+</tbody></table></div>
+<p class="muted">Prices may differ where you live. Wardrowbe's iPhone app lists its monthly plan at $12.99.</p>
+
+<h2>On your phone or on your own server?</h2>
+<p>Both keep your wardrobe out of a company's database. The difference is who looks after it.</p>
+<p><strong>On your phone</strong>, there's nothing to install or update beyond the app. If you lose the phone, though, you need a backup. In kroma, one file holds everything: clothes, photos, wear history, colour and body type results, outfits and packing lists. Restore it on another device and carry on where you left off, or add only the parts you want. Clothes already there are skipped, so you don't get duplicates.</p>
+<p><strong>On your own server</strong>, you can open your wardrobe from several devices. In return, you run the server, keep it updated and secure, and back it up.</p>
+
+<h2>Where your photos go when you use AI</h2>
+<p>An app can store your wardrobe privately and still send photos elsewhere for AI. It's worth checking both.</p>
+<ul>
+<li><strong>With kroma,</strong> photos go straight from your phone to the AI provider you chose, and never to us. That provider's own terms then apply. For colour analysis, that includes your selfie.</li>
+<li><strong>Garment photos with a face in them:</strong> kroma spots the face on your phone, so you can blur it or crop it out before AI sees the photo.</li>
+<li><strong>With Ollama,</strong> the AI model runs on your own computer, so your photos stay on your own network. This works with kroma and with a self-hosted Wardrowbe.</li>
+</ul>
+
+<h2>Good to know about kroma</h2>
+<p>kroma is in beta. You move between devices with a backup file rather than automatic sync. There's no desktop version, and it isn't open source. Its AI features need your own AI key, which takes a few minutes to <a href="/guides/ai-key-setup/">set up</a>. AI photo features are for adults (18+), or you can enter everything by hand.</p>
+
+<h2>Common questions</h2>
+<h3>Is there a wardrobe app that doesn't need an account?</h3>
+<p>Yes. kroma and Stylebook both work without one. kroma runs on Android and iPhone, while Stylebook is iPhone and iPad only. Libre Closet can also run without accounts on your own server.</p>
+
+<h3>Which wardrobe apps work with Ollama?</h3>
+<p>kroma and Wardrowbe both do. With kroma, you run Ollama on your computer and connect the phone app to it, so your phone needs to be able to reach that computer. With Wardrowbe, you connect Ollama to the server you host.</p>
+
+<h3>Can I use a private wardrobe app without AI?</h3>
+<p>Yes. In kroma, AI is optional: you can add clothes, colours and body type by hand. Libre Closet and Stylebook don't depend on AI either.</p>
+
+<h3>Do I need to self-host to keep my wardrobe private?</h3>
+<p>No. An app that stores your wardrobe on your phone keeps it off company servers too. With kroma there's no server to set up, update or secure.</p>
+
+<h3>Can I use kroma on more than one device?</h3>
+<p>Yes. Save a backup on one device and restore it on the other. Your wardrobe, photos, results and outfits all come with it. You add your AI key again on the new device, because the backup leaves it out for safety. Changes you make afterwards stay on that device until you back up again.</p>
+
+<h3>Can I move to kroma from another wardrobe app?</h3>
+<p>If you have your clothes in a spreadsheet, or your app can export them, save the list as a CSV file and import it into kroma. You match your columns to kroma's, and only the garment type is required. Photos aren't included in a CSV, so you add those afterwards. If your app has no export, you can add clothes from photos, order screenshots or your Gmail order emails.</p>
+
+<h2>Sources</h2>
+<p class="muted">Pages as they stood on the 2026 dates shown. Apps change often. <a href="/feedback/">Tell us if something is out of date</a> and we'll fix it.</p>
+<ul class="sources"><li><a href="https://github.com/Anyesh/wardrowbe" rel="nofollow noopener">Wardrowbe on GitHub</a> (9 November)</li><li><a href="https://wardrowbe-landing.pages.dev/blog/wardrobe-app-comparison-chart-2026/" rel="nofollow noopener">Wardrowbe's comparison chart</a> (22 December)</li><li><a href="https://apps.apple.com/app/wardrowbe/id6759947671" rel="nofollow noopener">Wardrowbe on the App Store</a> (12 December)</li><li><a href="https://github.com/lazztech/Libre-Closet" rel="nofollow noopener">Libre Closet on GitHub</a> (3 December)</li><li><a href="https://apps.apple.com/us/app/stylebook/id335709058" rel="nofollow noopener">Stylebook on the App Store</a> (10 December)</li><li><a href="https://www.stylebookapp.com/features.html" rel="nofollow noopener">Stylebook features</a> (23 December)</li><li><a href="https://www.stylebookapp.com/faq.html" rel="nofollow noopener">Stylebook FAQ</a> (23 December)</li></ul>
