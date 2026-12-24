@@ -57,7 +57,7 @@
       <h1>{{ page.heading | default: page.title }}</h1>
       {%- if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
       {%- unless page.no_top_cta %}
-      {% include test-cta.html where="guide-top" %}
+      {% include test-cta.html where="guide-top" qr=true %}
       {%- endunless %}
     </header>
 
@@ -98,6 +98,9 @@
   </footer>
 
 </div>
+{%- unless page.no_install_bar %}
+{% include install-bar.html after=page.install_bar_after %}
+{%- endunless %}
 {%- if page.scripts %}{% for s in page.scripts %}
 <script src="{{ s }}" defer></script>{% endfor %}{% endif %}
 </body>

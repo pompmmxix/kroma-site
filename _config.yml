@@ -44,8 +44,9 @@ author:
 
 # ───────── App store links ─────────
 # Used by the "Get kroma" buttons on every guide page and the quiz
-# result (_includes/app-buttons.html). Leave a link empty and its
-# button shows as "coming soon" instead of a broken link. Paste the
+# result (_includes/app-buttons.html), and by the phone install bar
+# (_includes/install-bar.html). While a link is empty, its button uses
+# beta_links below. Paste the
 # store URL here on launch day; nothing else needs to change.
 #   android: https://play.google.com/store/apps/details?id=fit.kroma.app
 #   ios:     the App Store URL from App Store Connect → App Information
