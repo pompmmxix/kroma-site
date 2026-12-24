@@ -1,0 +1,28 @@
+{%- comment -%}
+  Slim install bar pinned to the bottom of the screen, phones only.
+  install-bar.js picks the Android or iPhone button to match the phone
+  and shows the bar only once the top install buttons have scrolled away
+  and no other install button is on screen. Without script it stays hidden.
+  On by default for guide pages; set no_install_bar: true in a page's
+  front matter to turn it off.
+  Params:
+    after=  CSS selector of an element that must be un-hidden first
+            (the quiz passes "#quiz-result")
+{%- endcomment -%}
+{%- assign bar_android = site.app_links.android | default: "" -%}
+{%- if bar_android == "" -%}{%- assign bar_android = site.beta_links.android | default: "" -%}{%- endif -%}
+{%- assign bar_ios = site.app_links.ios | default: "" -%}
+{%- if bar_ios == "" -%}{%- assign bar_ios = site.beta_links.ios | default: "" -%}{%- endif -%}
+{%- if bar_android != "" or bar_ios != "" -%}
+<aside class="install-bar" id="install-bar" aria-label="Get the kroma app"{% if include.after %} data-after="{{ include.after }}"{% endif %} hidden>
+  <p><strong>kroma</strong><span>Free beta · No account</span></p>
+  {%- if bar_android != "" %}
+  <a class="cta-btn" data-os="android" href="{{ bar_android }}" rel="noopener" target="_blank" data-umami-event="cta-android-sticky" data-umami-event-page="{{ page.url }}" hidden>Get it on Android</a>
+  {%- endif %}
+  {%- if bar_ios != "" %}
+  <a class="cta-btn" data-os="ios" href="{{ bar_ios }}" rel="noopener" target="_blank" data-umami-event="cta-ios-sticky" data-umami-event-page="{{ page.url }}" hidden>Get it on iPhone</a>
+  {%- endif %}
+  <button type="button" class="install-bar-close" aria-label="Close" data-umami-event="sticky-close" data-umami-event-page="{{ page.url }}">&times;</button>
+</aside>
+<script src="/install-bar.js" defer></script>
+{%- endif %}

@@ -8,6 +8,9 @@
     where=  placement name for Umami, e.g. "guide-top", "hero", "footer"
     lead=   line above the buttons (default below; lead="" hides it)
     note=   small text under the buttons (default below)
+    qr=     true adds a "scan with your phone" code, shown on computers
+            only (style.css). Image: images/qr-app.svg, which opens /app/
+            with utm_source=site&utm_medium=qr so scans show in Umami.
     class=  extra wrapper class, e.g. "hero-cta" on the homepage
   Clicks also record the page they came from (data-umami-event-page).
 {%- endcomment -%}
@@ -15,7 +18,7 @@
 {%- assign beta_ios = site.beta_links.ios | default: "" -%}
 {%- assign cta_where = include.where | default: "inline" -%}
 {%- if include.lead -%}{%- assign cta_lead = include.lead -%}{%- else -%}{%- assign cta_lead = "Get your personalised palette in the kroma app" -%}{%- endif -%}
-<div class="test-cta {{ include.class }}">
+<div class="test-cta {{ include.class }}{% if include.qr %} has-qr{% endif %}">
 {%- if cta_lead != "" %}
   <p class="cta-lead">{{ cta_lead }}</p>
 {%- endif %}
@@ -34,5 +37,11 @@
     <a class="cta-btn" href="/app/" data-umami-event="cta-test-{{ cta_where }}" data-umami-event-page="{{ page.url }}">Test the app</a>
   </p>
   <p class="cta-note">{{ include.note | default: "Free beta on Android and iPhone · No account" }}</p>
+{%- endif %}
+{%- if include.qr %}
+  <div class="cta-qr">
+    <img src="/images/qr-app.svg" width="96" height="96" alt="QR code that opens kroma.fit/app on your phone">
+    <span>On a computer? Scan to get kroma on your phone</span>
+  </div>
 {%- endif %}
 </div>
