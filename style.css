@@ -572,12 +572,12 @@ header.site nav a { white-space: nowrap; }
 .app-shot figcaption { font-size: 0.95rem; color: var(--text-soft); }
 @media (max-width: 560px) { .app-shot { flex-direction: column; align-items: flex-start; } .app-shot img { width: 180px; flex-basis: auto; } }
 
-/* ────────── "Scan with your phone" code beside the top install buttons ──────────
+/* ────────── "Scan with your phone" code by the install buttons ──────────
    Computers only: wide screens with a mouse. */
 .cta-qr { display: none; }
 @media (min-width: 900px) and (hover: hover) and (pointer: fine) {
-  .test-cta.has-qr .cta-qr { display: flex; align-items: center; gap: 14px; margin-top: 18px; font-size: 0.9rem; line-height: 1.4; color: var(--text-soft); }
-  .cta-qr img { flex: none; width: 96px; height: 96px; border: 1px solid var(--border); border-radius: 10px; }
+  .cta-qr { display: flex; align-items: center; gap: 14px; margin-top: 18px; font-size: 0.9rem; line-height: 1.4; color: var(--text-soft); }
+  .cta-qr img { flex: none; width: 112px; height: 112px; border: 1px solid var(--border); border-radius: 10px; }
   .cta-qr span { max-width: 13em; }
 }
 
