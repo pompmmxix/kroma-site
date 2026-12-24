@@ -57,7 +57,7 @@
       <h1>{{ page.heading | default: page.title }}</h1>
       {%- if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
       {%- unless page.no_top_cta %}
-      {% include test-cta.html where="guide-top" qr=true %}
+      {% include test-cta.html where="guide-top" qr="top" %}
       {%- endunless %}
     </header>
 

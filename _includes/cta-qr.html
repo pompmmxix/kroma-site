@@ -1,0 +1,12 @@
+{%- comment -%}
+  "Scan with your phone" code, shown on computers only (style.css).
+  Param:
+    place=  "top" (beside the first install buttons) or "end" (foot of
+            the page). Each has its own image, images/qr-app-<place>.svg,
+            which opens /app/ with utm_source=site, utm_medium=qr and
+            utm_campaign=page-<place>, so Umami shows which was scanned.
+{%- endcomment -%}
+<div class="cta-qr">
+  <img src="/images/qr-app-{{ include.place }}.svg" width="112" height="112" loading="lazy" alt="QR code that opens kroma.fit/app on your phone">
+  <span>On a computer? Scan to get kroma on your phone</span>
+</div>
