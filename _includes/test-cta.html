@@ -1,9 +1,9 @@
 {%- comment -%}
-  Beta call to action: a short lead line, then separate Android and
-  iPhone buttons that go straight to Google Play and TestFlight, so
-  visitors skip the /app/ page. Links come from site.beta_links in
-  _config.yml; if neither is set, it falls back to a single
-  "Test the app" button to /app/.
+  Install call to action: a short lead line, then separate Android and
+  iPhone buttons that go straight to the stores, so visitors skip the
+  /app/ page. For each platform the link is app_links in _config.yml
+  (public release), or beta_links if that is empty. If neither is set,
+  it falls back to a single "Get the app" button to /app/.
   Params:
     where=  placement name for Umami, e.g. "guide-top", "hero", "footer"
     lead=   line above the buttons (default below; lead="" hides it)
@@ -13,29 +13,31 @@
     class=  extra wrapper class, e.g. "hero-cta" on the homepage
   Clicks also record the page they came from (data-umami-event-page).
 {%- endcomment -%}
-{%- assign beta_android = site.beta_links.android | default: "" -%}
-{%- assign beta_ios = site.beta_links.ios | default: "" -%}
+{%- assign get_android = site.app_links.android | default: "" -%}
+{%- if get_android == "" -%}{%- assign get_android = site.beta_links.android | default: "" -%}{%- endif -%}
+{%- assign get_ios = site.app_links.ios | default: "" -%}
+{%- if get_ios == "" -%}{%- assign get_ios = site.beta_links.ios | default: "" -%}{%- endif -%}
 {%- assign cta_where = include.where | default: "inline" -%}
 {%- if include.lead -%}{%- assign cta_lead = include.lead -%}{%- else -%}{%- assign cta_lead = "Get your personalised palette in the kroma app" -%}{%- endif -%}
 <div class="test-cta {{ include.class }}">
 {%- if cta_lead != "" %}
   <p class="cta-lead">{{ cta_lead }}</p>
 {%- endif %}
-{%- if beta_android != "" or beta_ios != "" %}
+{%- if get_android != "" or get_ios != "" %}
   <p class="cta-row">
-    {%- if beta_android != "" %}
-    <a class="cta-btn" href="{{ beta_android }}" rel="noopener" target="_blank" data-umami-event="cta-android-{{ cta_where }}" data-umami-event-page="{{ page.url }}">Get it on Android</a>
+    {%- if get_android != "" %}
+    <a class="cta-btn" href="{{ get_android }}" rel="noopener" target="_blank" data-umami-event="cta-android-{{ cta_where }}" data-umami-event-page="{{ page.url }}">Get it on Android</a>
     {%- endif %}
-    {%- if beta_ios != "" %}
-    <a class="cta-btn" href="{{ beta_ios }}" rel="noopener" target="_blank" data-umami-event="cta-ios-{{ cta_where }}" data-umami-event-page="{{ page.url }}">Get it on iPhone</a>
+    {%- if get_ios != "" %}
+    <a class="cta-btn" href="{{ get_ios }}" rel="noopener" target="_blank" data-umami-event="cta-ios-{{ cta_where }}" data-umami-event-page="{{ page.url }}">Get it on iPhone</a>
     {%- endif %}
   </p>
-  <p class="cta-note">{{ include.note | default: "Free beta · No account" }} · <a href="/app/" data-umami-event="cta-test-{{ cta_where }}" data-umami-event-page="{{ page.url }}">How the beta works</a></p>
+  <p class="cta-note">{{ include.note | default: "Free · No account" }} · <a href="/app/" data-umami-event="cta-test-{{ cta_where }}" data-umami-event-page="{{ page.url }}">{% if site.app_links.android and site.app_links.android != "" %}Install help{% else %}About the Android beta{% endif %}</a></p>
 {%- else %}
   <p class="cta-row">
-    <a class="cta-btn" href="/app/" data-umami-event="cta-test-{{ cta_where }}" data-umami-event-page="{{ page.url }}">Test the app</a>
+    <a class="cta-btn" href="/app/" data-umami-event="cta-test-{{ cta_where }}" data-umami-event-page="{{ page.url }}">Get the app</a>
   </p>
-  <p class="cta-note">{{ include.note | default: "Free beta on Android and iPhone · No account" }}</p>
+  <p class="cta-note">{{ include.note | default: "Free on Android and iPhone · No account" }}</p>
 {%- endif %}
 {%- if include.qr %}
   {% include cta-qr.html place=include.qr %}
