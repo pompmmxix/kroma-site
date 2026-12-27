@@ -52,9 +52,11 @@ author:
 #   ios:     the App Store URL from App Store Connect → App Information
 app_links:
   android: ""
-  ios: ""
+  ios: "https://apps.apple.com/app/id6825976708"
 
 # ───────── Beta test links ─────────
+# iPhone left beta on 27 Dec 2026 (App Store), so ios is empty here and
+# app_links.ios is used instead. Android is still an open test.
 # Public links for the beta, shown as buttons on /app/ (app.html).
 # Leave a link empty and that platform falls back to "ask us for an
 # invite" on the page, so the site is safe to publish at any time.
@@ -67,7 +69,7 @@ app_links:
 #            step with Play Console → Open testing → Countries / regions.
 beta_links:
   android: "https://play.google.com/store/apps/details?id=fit.kroma.app"
-  ios: "https://testflight.apple.com/join/YhzcX99Y"
+  ios: ""
   android_countries: "178 countries and regions"
 
 # ───────── Website analytics ─────────

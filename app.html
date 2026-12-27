@@ -11,11 +11,11 @@ redirect_from:
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="max-image-preview:large">
-<title>Join the kroma beta: Android and iPhone</title>
+<title>Get kroma for iPhone and Android</title>
 <link rel="canonical" href="https://kroma.fit/app/">
-<meta name="description" content="Try kroma before it launches. Join the free beta on Android or iPhone, straight from Google Play or TestFlight.">
-<meta property="og:title" content="Join the kroma beta">
-<meta property="og:description" content="Try kroma, the private wardrobe and colour app, before it launches. Android and iPhone.">
+<meta name="description" content="Get kroma free: on the App Store for iPhone, and in open beta on Google Play for Android. No account needed.">
+<meta property="og:title" content="Get kroma for iPhone and Android">
+<meta property="og:description" content="kroma is the private wardrobe and colour app. Free on the App Store for iPhone, and in open beta on Google Play for Android.">
 <meta property="og:url" content="https://kroma.fit/app/">
 <meta property="og:image" content="https://kroma.fit/images/og-image.jpg">
 <meta property="og:image:width" content="1024">
@@ -45,16 +45,32 @@ redirect_from:
 
   <main>
 
-    <h1>Try kroma before it launches</h1>
+    <h1>Get kroma</h1>
     <p>kroma reads your colouring from a selfie in three colour systems, then scores the clothes you own, and the ones you're thinking of buying, against your palette. It's free, there's no account, and your wardrobe stays on your phone.</p>
-    <p>The beta is open now on <strong>Android</strong> and <strong>iPhone</strong>. We're looking for people who'll use it for a couple of weeks and tell us honestly what works and what doesn't.</p>
+    <p>On <strong>iPhone</strong>, it's on the App Store. On <strong>Android</strong>, it's in open beta: anyone can install it from Google Play.</p>
 
     <hr>
 
     {%- assign beta_android = site.beta_links.android | default: "" %}
     {%- assign beta_ios = site.beta_links.ios | default: "" %}
+    {%- assign store_ios = site.app_links.ios | default: "" %}
 
     <h2>Get the app</h2>
+
+    <h3>iPhone</h3>
+    {%- if store_ios != "" %}
+    <p><a class="cta-btn" href="{{ store_ios }}" rel="noopener" target="_blank" data-umami-event="join-ios">Get kroma on the App Store</a></p>
+    <p>For iPhones on iOS 15 or later.</p>
+    <p class="muted">Been testing kroma through TestFlight? Make a backup in kroma first, then install the App Store version. It replaces the test version.</p>
+    {%- elsif beta_ios != "" %}
+    <p><a class="cta-btn" href="{{ beta_ios }}" rel="noopener" target="_blank" data-umami-event="join-ios">Get kroma on TestFlight</a></p>
+    <ol>
+      <li>Install Apple's free <a href="https://apps.apple.com/app/testflight/id899247664" rel="noopener" target="_blank">TestFlight</a> app from the App Store.</li>
+      <li>Open the link above on your iPhone. TestFlight opens: tap <em>Accept</em>, then <em>Install</em>.</li>
+    </ol>
+    {%- else %}
+    <p>By invite for now. Send a DM that says <strong>TEST</strong> to <a href="https://www.instagram.com/kroma.fit.app" rel="noopener" target="_blank" data-umami-event="join-instagram">@kroma.fit.app</a>, or email <a href="mailto:hello@kroma.fit?subject=kroma%20beta%20on%20iPhone" data-umami-event="join-email">hello@kroma.fit</a>, with the email address for your invite. You'll get an email from Apple's TestFlight (check spam if it's not there), usually within a day.</p>
+    {%- endif %}
 
     <h3>Android</h3>
     {%- if beta_android != "" %}
@@ -68,20 +84,9 @@ redirect_from:
     <p>By invite for now. Send a DM that says <strong>TEST</strong> to <a href="https://www.instagram.com/kroma.fit.app" rel="noopener" target="_blank" data-umami-event="join-instagram">@kroma.fit.app</a>, or email <a href="mailto:hello@kroma.fit?subject=kroma%20beta%20on%20Android" data-umami-event="join-email">hello@kroma.fit</a>, with the Google account email you use on the Play Store. We'll send your link to join on Google Play, usually within a day.</p>
     {%- endif %}
 
-    <h3>iPhone</h3>
-    {%- if beta_ios != "" %}
-    <p><a class="cta-btn" href="{{ beta_ios }}" rel="noopener" target="_blank" data-umami-event="join-ios">Get kroma on TestFlight</a></p>
-    <ol>
-      <li>Install Apple's free <a href="https://apps.apple.com/app/testflight/id899247664" rel="noopener" target="_blank">TestFlight</a> app from the App Store.</li>
-      <li>Open the link above on your iPhone. TestFlight opens: tap <em>Accept</em>, then <em>Install</em>.</li>
-    </ol>
-    {%- else %}
-    <p>By invite for now. Send a DM that says <strong>TEST</strong> to <a href="https://www.instagram.com/kroma.fit.app" rel="noopener" target="_blank" data-umami-event="join-instagram">@kroma.fit.app</a>, or email <a href="mailto:hello@kroma.fit?subject=kroma%20beta%20on%20iPhone" data-umami-event="join-email">hello@kroma.fit</a>, with the email address for your invite. You'll get an email from Apple's TestFlight (check spam if it's not there), usually within a day.</p>
-    {%- endif %}
-
     <hr>
 
-    <h2>What we'd love you to try</h2>
+    <h2>Three things to try first</h2>
     <ol>
       <li>Scan your colours from a selfie.</li>
       <li>Add five things from your wardrobe.</li>
@@ -92,9 +97,9 @@ redirect_from:
     <hr>
 
     <h2>Your details</h2>
-    {%- if beta_android != "" or beta_ios != "" %}
-    <p>Installing from the Google Play or TestFlight link gives us no details about you: we don't receive your name or your email address. Google and Apple show us anonymous figures, such as how many people installed kroma and whether it crashed, plus any feedback you choose to send through them.</p>
-    <p>If you email us or send a DM for an invite instead, we use your email only to invite you and send test updates, and delete it within 30 days of the test ending, or sooner if you ask. The details are in our <a href="/privacy/#beta-testers">privacy policy</a>.</p>
+    {%- if beta_android != "" or beta_ios != "" or store_ios != "" %}
+    <p>Installing from the App Store or Google Play gives us no details about you: we don't receive your name or your email address. Google and Apple show us anonymous figures, such as how many people installed kroma and whether it crashed, plus any feedback you choose to send through them.</p>
+    <p>If you email us or send a DM for an invite to the Android beta instead, we use your email only to invite you and send test updates, and delete it within 30 days of the test ending, or sooner if you ask. The details are in our <a href="/privacy/#beta-testers">privacy policy</a>.</p>
     {%- else %}
     <p>We use your email only to invite you to the test and send test updates. It's shared with Google or Apple solely to send your invite, never sold or used for marketing, and deleted within 30 days of the test ending, or sooner if you ask. Reply <strong>STOP</strong> or email <a href="mailto:hello@kroma.fit">hello@kroma.fit</a> to leave. The details are in our <a href="/privacy/#beta-testers">privacy policy</a>.</p>
     {%- endif %}

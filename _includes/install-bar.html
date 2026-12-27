@@ -15,7 +15,7 @@
 {%- if bar_ios == "" -%}{%- assign bar_ios = site.beta_links.ios | default: "" -%}{%- endif -%}
 {%- if bar_android != "" or bar_ios != "" -%}
 <aside class="install-bar" id="install-bar" aria-label="Get the kroma app"{% if include.after %} data-after="{{ include.after }}"{% endif %} hidden>
-  <p><strong>kroma</strong><span>Free beta · No account</span></p>
+  <p><strong>kroma</strong><span>Free · No account</span></p>
   {%- if bar_android != "" %}
   <a class="cta-btn" data-os="android" href="{{ bar_android }}" rel="noopener" target="_blank" data-umami-event="cta-android-sticky" data-umami-event-page="{{ page.url }}" hidden>Get it on Android</a>
   {%- endif %}
