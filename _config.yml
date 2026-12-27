@@ -52,7 +52,9 @@ author:
 #   ios:     the App Store URL from App Store Connect → App Information
 app_links:
   android: ""
-  ios: "https://apps.apple.com/app/id6825976708"
+  # pt/ct: Apple campaign link, so App Store Connect → Analytics → Campaigns
+  # shows downloads that came from kroma.fit. No code runs on the site.
+  ios: "https://apps.apple.com/app/apple-store/id6825976708?pt=129659794&ct=kroma-site&mt=8"
 
 # ───────── Beta test links ─────────
 # iPhone left beta on 27 Dec 2026 (App Store), so ios is empty here and
