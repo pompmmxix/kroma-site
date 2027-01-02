@@ -48,7 +48,7 @@ author:
 # (_includes/install-bar.html). While a link is empty, its button uses
 # beta_links below. Paste the
 # store URL here on launch day; nothing else needs to change.
-#   android: https://play.google.com/store/apps/details?id=fit.kroma.app
+#   android: the beta_links.android address below, with its referrer tag
 #   ios:     the App Store URL from App Store Connect → App Information
 app_links:
   android: ""
@@ -70,7 +70,10 @@ app_links:
 #   android_countries: where the Play open test is available; keep in
 #            step with Play Console → Open testing → Countries / regions.
 beta_links:
-  android: "https://play.google.com/store/apps/details?id=fit.kroma.app"
+  # referrer: Google Play campaign tag, so Play Console can show visits and
+  # installs that came from kroma.fit (UTM source / campaign). No code runs
+  # on the site, and the app does not read it.
+  android: "https://play.google.com/store/apps/details?id=fit.kroma.app&referrer=utm_source%3Dkroma-site%26utm_medium%3Dwebsite%26utm_campaign%3Dkroma-site"
   ios: ""
   android_countries: "178 countries and regions"
 

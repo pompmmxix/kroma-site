@@ -57,7 +57,12 @@
       <h1>{{ page.heading | default: page.title }}</h1>
       {%- if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
       {%- unless page.no_top_cta %}
-      {% include test-cta.html where="guide-top" qr="top" %}
+      {%- comment -%} Season pages name their season above the buttons. Any guide can set cta_lead itself. {%- endcomment -%}
+      {%- assign top_lead = page.cta_lead -%}
+      {%- if page.layout == "season" and page.short_title -%}
+        {%- unless top_lead -%}{%- capture top_lead -%}Which of your clothes are {{ page.short_title }}? Find out in kroma.{%- endcapture -%}{%- endunless -%}
+      {%- endif %}
+      {% include test-cta.html where="guide-top" qr="top" lead=top_lead %}
       {%- endunless %}
     </header>
 

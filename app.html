@@ -47,7 +47,6 @@ redirect_from:
 
     <h1>Get kroma</h1>
     <p>kroma reads your colouring from a selfie in three colour systems, then scores the clothes you own, and the ones you're thinking of buying, against your palette. It's free, there's no account, and your wardrobe stays on your phone.</p>
-    <p>On <strong>iPhone</strong>, it's on the App Store. On <strong>Android</strong>, it's in open beta: anyone can install it from Google Play.</p>
 
     <hr>
 
@@ -57,6 +56,12 @@ redirect_from:
 
     <h2>Get the app</h2>
 
+    {%- comment -%}
+      iPhone first by default. On an Android phone or tablet the small script
+      below moves the Android section to the top, so nobody has to scroll past
+      the other phone's instructions. Nothing is stored or sent.
+    {%- endcomment %}
+    <div id="get-ios">
     <h3>iPhone</h3>
     {%- if store_ios != "" %}
     <p><a class="cta-btn" href="{{ store_ios }}" rel="noopener" target="_blank" data-umami-event="join-ios">Get kroma on the App Store</a></p>
@@ -71,11 +76,13 @@ redirect_from:
     {%- else %}
     <p>By invite for now. Send a DM that says <strong>TEST</strong> to <a href="https://www.instagram.com/kroma.fit.app" rel="noopener" target="_blank" data-umami-event="join-instagram">@kroma.fit.app</a>, or email <a href="mailto:hello@kroma.fit?subject=kroma%20beta%20on%20iPhone" data-umami-event="join-email">hello@kroma.fit</a>, with the email address for your invite. You'll get an email from Apple's TestFlight (check spam if it's not there), usually within a day.</p>
     {%- endif %}
+    </div>
 
+    <div id="get-android">
     <h3>Android</h3>
     {%- if beta_android != "" %}
     <p><a class="cta-btn" href="{{ beta_android }}" rel="noopener" target="_blank" data-umami-event="join-android">Get kroma on Google Play</a></p>
-    <p>Open this on your Android phone and install kroma as you would any app. It's a test version, so expect updates every week or two.</p>
+    <p>kroma is in open beta on Android, so anyone can install it, like any other app. Expect updates every week or two.</p>
     <p class="muted">Google Play's Data safety section lists photos, approximate location and personal info. They only leave your phone if you use AI (sent to the provider you choose) or turn on weather, which is off by default. They never reach us. <a href="/privacy/#play-data-safety">What the labels mean</a>.</p>
     {%- if site.beta_links.android_countries and site.beta_links.android_countries != "" %}
     <p class="muted">The Android test is open in {{ site.beta_links.android_countries }}. If Google Play says kroma isn't available where you are, email <a href="mailto:hello@kroma.fit?subject=kroma%20beta%20on%20Android">hello@kroma.fit</a> and tell us your country.</p>
@@ -83,6 +90,12 @@ redirect_from:
     {%- else %}
     <p>By invite for now. Send a DM that says <strong>TEST</strong> to <a href="https://www.instagram.com/kroma.fit.app" rel="noopener" target="_blank" data-umami-event="join-instagram">@kroma.fit.app</a>, or email <a href="mailto:hello@kroma.fit?subject=kroma%20beta%20on%20Android" data-umami-event="join-email">hello@kroma.fit</a>, with the Google account email you use on the Play Store. We'll send your link to join on Google Play, usually within a day.</p>
     {%- endif %}
+    </div>
+    <script>
+    if (/Android/i.test(navigator.userAgent)) {
+      document.getElementById("get-ios").before(document.getElementById("get-android"));
+    }
+    </script>
 
     <hr>
 
