@@ -81,6 +81,7 @@
             <a class="cta-btn" href="{{ get_ios }}" rel="noopener" target="_blank" data-umami-event="cta-ios-hero" data-umami-event-page="{{ page.url }}">iPhone</a>
             {%- endif %}
           </p>
+          {% include own-phone-first.html %}
           <p class="cta-note">{{ t.cta_note }}</p>
         </div>
         {%- endif %}
@@ -192,6 +193,7 @@
           <a class="cta-btn" href="{{ get_ios }}" rel="noopener" target="_blank" data-umami-event="cta-ios-footer" data-umami-event-page="{{ page.url }}">iPhone</a>
           {%- endif %}
         </p>
+        {% include own-phone-first.html %}
         <p class="cta-note">{{ t.cta_note }}</p>
       </div>
       {%- endif %}
