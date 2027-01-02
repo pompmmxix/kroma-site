@@ -8,6 +8,11 @@
 {%- endcomment -%}
 {%- assign t = site.data.home[page.lang] -%}
 {%- assign lang = site.data.languages | where: "code", page.lang | first -%}
+{%- comment -%} App store link if set in _config.yml, otherwise the beta link. {%- endcomment -%}
+{%- assign get_android = site.app_links.android | default: "" -%}
+{%- if get_android == "" -%}{%- assign get_android = site.beta_links.android | default: "" -%}{%- endif -%}
+{%- assign get_ios = site.app_links.ios | default: "" -%}
+{%- if get_ios == "" -%}{%- assign get_ios = site.beta_links.ios | default: "" -%}{%- endif -%}
 <!DOCTYPE html>
 <html lang="{{ lang.html }}">
 <head>
@@ -51,6 +56,20 @@
       {%- if page.kicker %}<p class="kicker">{{ page.kicker }}</p>{% endif %}
       <h1>{{ page.heading | default: page.title }}</h1>
       {%- if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
+      {%- if get_android != "" or get_ios != "" %}
+      <div class="test-cta">
+        <p class="cta-lead">{{ t.getapp_h2 }}</p>
+        <p class="cta-row">
+          {%- if get_android != "" %}
+          <a class="cta-btn" href="{{ get_android }}" rel="noopener" target="_blank" data-umami-event="cta-android-landing-top" data-umami-event-page="{{ page.url }}">Android</a>
+          {%- endif %}
+          {%- if get_ios != "" %}
+          <a class="cta-btn" href="{{ get_ios }}" rel="noopener" target="_blank" data-umami-event="cta-ios-landing-top" data-umami-event-page="{{ page.url }}">iPhone</a>
+          {%- endif %}
+        </p>
+        <p class="cta-note">{{ t.cta_note }}</p>
+      </div>
+      {%- endif %}
     </header>
 
     {{ content }}
@@ -58,11 +77,20 @@
     <section class="get-kroma">
       <h2>{{ t.getapp_h2 }}</h2>
       <p>{{ t.getapp_p }}</p>
-      {%- if site.app_links.android != "" and site.app_links.android %}
-      <div class="app-buttons"><a class="app-btn" href="{{ site.app_links.android }}" rel="noopener"><span class="app-btn-small">Android</span><span class="app-btn-big">Google Play</span></a></div>
-      {%- else %}
-      <p><a href="/app/" hreflang="en">{{ t.beta_cta | default: "Get kroma →" }}</a></p>
+      {%- if get_android != "" or get_ios != "" %}
+      <div class="test-cta">
+        <p class="cta-row">
+          {%- if get_android != "" %}
+          <a class="cta-btn" href="{{ get_android }}" rel="noopener" target="_blank" data-umami-event="cta-android-landing-end" data-umami-event-page="{{ page.url }}">Android</a>
+          {%- endif %}
+          {%- if get_ios != "" %}
+          <a class="cta-btn" href="{{ get_ios }}" rel="noopener" target="_blank" data-umami-event="cta-ios-landing-end" data-umami-event-page="{{ page.url }}">iPhone</a>
+          {%- endif %}
+        </p>
+        <p class="cta-note">{{ t.cta_note }}</p>
+      </div>
       {%- endif %}
+      <p><a href="/app/" hreflang="en" data-umami-event="cta-test-landing-end" data-umami-event-page="{{ page.url }}">{{ t.beta_cta | default: "Get kroma →" }}</a></p>
       <p><a href="{{ lang.home }}">{{ t.nav_home }} →</a></p>
     </section>
 
