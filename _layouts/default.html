@@ -6,12 +6,14 @@
 <meta name="robots" content="max-image-preview:large">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/guides.css">
 {% seo %}
 {% include lang-alternates.html %}
 {% include analytics.html %}
 </head>
-<body class="doc">
-<header class="site-hd">
+<body>
+<div class="wrap">
+<header class="site">
 <a href="/" class="brand">kroma</a>
 <nav>
 <a href="/">Home</a>
@@ -20,13 +22,14 @@
 </nav>
 {% include lang-switch.html %}
 </header>
-<main class="prose">
+<main class="guide">
 {{ content }}
 </main>
-<footer class="site-ft">
-<p>© {{ site.time | date: "%Y" }} kroma. Local-first wardrobe tools.</p>
-<p><a href="/">Home</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/press/">Press</a> &middot; <a href="/changelog/">What's new</a></p>
-<p><a href="https://www.linkedin.com/company/kroma-fit/" rel="me noopener" target="_blank" aria-label="kroma on LinkedIn">LinkedIn</a> &middot; <a href="https://x.com/kromafit" rel="me noopener" target="_blank" aria-label="kroma on X">X</a> &middot; <a href="https://www.instagram.com/kroma.fit.app" rel="me noopener" target="_blank" aria-label="kroma on Instagram">Instagram</a> &middot; <a href="mailto:hello@kroma.fit">hello@kroma.fit</a></p>
+<footer class="site">
+<span>© {{ site.time | date: "%Y" }} kroma. Local-first wardrobe tools.</span>
+<span><a href="/">Home</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a> &middot; <a href="/press/">Press</a> &middot; <a href="/changelog/">What's new</a></span>
+<span class="social"><a href="https://www.linkedin.com/company/kroma-fit/" rel="me noopener" target="_blank" aria-label="kroma on LinkedIn">LinkedIn</a> &middot; <a href="https://x.com/kromafit" rel="me noopener" target="_blank" aria-label="kroma on X">X</a> &middot; <a href="https://www.instagram.com/kroma.fit.app" rel="me noopener" target="_blank" aria-label="kroma on Instagram">Instagram</a> &middot; <a href="mailto:hello@kroma.fit">hello@kroma.fit</a></span>
 </footer>
+</div>
 </body>
 </html>
