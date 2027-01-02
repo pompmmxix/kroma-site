@@ -1,7 +1,9 @@
 /* kroma free colour analysis quiz.
-   Runs entirely in the browser: no network requests, no storage,
-   nothing leaves the page. Scores three traits (temperature, depth,
-   chroma) and maps the strongest one to a 12-season result. */
+   Scores three traits (temperature, depth, chroma) and maps the
+   strongest one to a 12-season result. Scoring runs entirely in the
+   browser, with no storage. Umami (the site's cookieless counter) is
+   told only that a quiz was started or finished, once per page view:
+   never add the answers or the season to those events. */
 (function () {
   "use strict";
   var form = document.getElementById("quiz-form");
@@ -51,7 +53,15 @@
     progress.textContent = n + " of " + groups.length + " answered";
     submit.disabled = n < groups.length;
   }
-  form.addEventListener("change", update);
+  // Name only, no data: see the note at the top of this file.
+  var counted = {};
+  function count(name) {
+    if (counted[name]) return;
+    counted[name] = true;
+    try { if (window.umami) window.umami.track(name); } catch (e) { /* counting must never break the quiz */ }
+  }
+
+  form.addEventListener("change", function () { update(); count("quiz-start"); });
   update();
 
   form.addEventListener("submit", function (e) {
@@ -72,6 +82,7 @@
 
     var out = document.getElementById("quiz-result");
     out.querySelector("[data-season]").textContent = SEASONS[main];
+    out.querySelector("[data-season-name]").textContent = SEASONS[main];
     var link = out.querySelector("[data-link]");
     link.href = "/colour-analysis/" + main + "/";
     link.textContent = "See the " + SEASONS[main] + " palette →";
@@ -94,6 +105,7 @@
     place("bar-v", v);
     place("bar-c", c);
 
+    count("quiz-complete");
     out.hidden = false;
     out.scrollIntoView({ behavior: "smooth", block: "start" });
     out.focus({ preventScroll: true });

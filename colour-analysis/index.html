@@ -2,7 +2,7 @@
 layout: guide
 permalink: /colour-analysis/
 title: "Free Colour Analysis Quiz (Color Analysis Test): What Season Am I?"
-last_modified_at: 2026-11-03
+last_modified_at: 2027-01-02
 short_title: Colour analysis
 description: "Find your colour season with a free 10-question colour analysis quiz. No email, no sign-up: it runs in your browser. Then see your 12-season palette."
 image: /images/og-image.jpg
@@ -124,7 +124,7 @@ related:
   </fieldset>
 
   <button type="submit" class="btn" disabled>Show my season</button>
-  <p class="quiz-note">This runs entirely in your browser. No email, nothing stored, nothing sent.</p>
+  <p class="quiz-note">Your answers stay in your browser. No email. We count quizzes started and finished, not your answers or season.</p>
 
   <div id="quiz-result" class="quiz-result" tabindex="-1" hidden aria-live="polite">
     <p class="kicker">Your likely season</p>
@@ -134,12 +134,12 @@ related:
       <li><span>Light</span><span class="quiz-bar"><i id="bar-v"></i></span><span>Deep</span></li>
       <li><span>Soft</span><span class="quiz-bar"><i id="bar-c"></i></span><span>Bright</span></li>
     </ul>
-    <p><a class="btn" data-link href="#"></a></p>
-    <p data-alt-wrap hidden>Close second: <a data-alt href="#"></a>. If your result doesn't feel right, read both pages and see which palette you already reach for.</p>
     <div class="quiz-app">
-      <p><strong>Check this against your selfie, then against your wardrobe.</strong> kroma reads your colouring from a photo and scores every piece you own against your palette. Free, no account.</p>
-      {% include app-buttons.html %}
+      <p><strong>Which of your clothes are <span data-season-name></span>?</strong> Photograph them in kroma and each one gets a score against your palette. Free, no account.</p>
+      {% include app-buttons.html event="quiz-result" %}
     </div>
+    <p><a data-link href="#"></a></p>
+    <p data-alt-wrap hidden>Close second: <a data-alt href="#"></a>. If your result doesn't feel right, read both pages and see which palette you already reach for.</p>
   </div>
 </form>
 
