@@ -1,0 +1,8 @@
+{%- comment -%}
+  Put straight after a row holding an Android and an iPhone button. On an
+  iPhone or iPad it moves the iPhone button to the front, so people don't tap
+  the other phone's button by mistake. Runs while the page is being read, so
+  the buttons don't jump. Android is already first in the markup. Nothing is
+  stored or sent. /app/ has its own version (app.html).
+{%- endcomment -%}
+<script>(function(s){var n=navigator,r=s.previousElementSibling,b;if(/iPhone|iPad|iPod/.test(n.userAgent)||(/Macintosh/.test(n.userAgent)&&n.maxTouchPoints>1)){b=r.querySelector('[data-umami-event*="-ios"]');if(b)r.insertBefore(b,r.firstElementChild)}})(document.currentScript)</script>

@@ -32,6 +32,7 @@
     <a class="cta-btn" href="{{ get_ios }}" rel="noopener" target="_blank" data-umami-event="cta-ios-{{ cta_where }}" data-umami-event-page="{{ page.url }}">Get it on iPhone</a>
     {%- endif %}
   </p>
+  {% include own-phone-first.html %}
   <p class="cta-note">{{ include.note | default: "Free · No account" }} · <a href="/app/" data-umami-event="cta-test-{{ cta_where }}" data-umami-event-page="{{ page.url }}">{% if site.app_links.android and site.app_links.android != "" %}Install help{% else %}About the Android beta{% endif %}</a></p>
 {%- else %}
   <p class="cta-row">
